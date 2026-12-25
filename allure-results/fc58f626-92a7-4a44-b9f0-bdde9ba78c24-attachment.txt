@@ -1,0 +1,7 @@
+Max Rating: 4.8
+Product Name: [
+  'iPhone 18 Pro (256 GB) - Burgundy',
+  'iPhone 18 Pro (256 GB) - Black',
+  'iPhone 18 Pro (1 TB) - Burgundy',
+  'iPhone 18 Pro (256 GB) - Silver'
+]

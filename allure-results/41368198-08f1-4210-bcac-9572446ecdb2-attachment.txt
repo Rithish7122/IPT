@@ -1,0 +1,3 @@
+Checkbox is Enable locator('input[type="checkbox"]').first()
+Checkbox is Enable locator('input[type="checkbox"]').nth(1)
+Checkbox is Enable locator('input[type="checkbox"]').nth(2)

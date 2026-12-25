@@ -1,0 +1,1 @@
+locator('//div[@data-cy="reviews-block"]//div[@class="a-row a-size-small"]/span[@class="a-size-small a-color-base"]')

@@ -1,0 +1,3 @@
+Number of rows: 7
+Number of columns: 4
+Bookname: Learn JS | Author: Animesh | Subject: Javascript | Price: 300

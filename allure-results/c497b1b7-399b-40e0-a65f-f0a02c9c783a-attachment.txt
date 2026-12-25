@@ -1,0 +1,1 @@
+locator('//ul[@class="results-base"]/li[@class="product-base"]//span[@class="product-discountedPrice"]')

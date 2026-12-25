@@ -1,0 +1,13 @@
+{
+    "login_user":{
+        "username_email":"admin@admin.com",
+        "user_password":"admin123"
+    },
+    "registry_form":{
+        "first_name":"Rithish",
+        "last_name":"R",
+        "phone_number":"9894273455",
+        "email":"rithishravi26@gmail.com",
+        "password":"rithishravi26"
+    }
+}

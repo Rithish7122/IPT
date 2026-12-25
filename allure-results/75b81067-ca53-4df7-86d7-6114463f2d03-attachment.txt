@@ -1,0 +1,2 @@
+Number of columns: 5
+number of rows: 4

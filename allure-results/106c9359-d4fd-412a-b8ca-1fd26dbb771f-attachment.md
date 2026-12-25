@@ -1,0 +1,2642 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: xpath.spec.js >> find prod name and highest rating
+- Location: tests\xpath.spec.js:52:6
+
+# Error details
+
+```
+ReferenceError: allRating is not defined
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=f4e1]:
+  - generic [ref=f4e2]:
+    - navigation "Shortcuts menu" [ref=f4e3]:
+      - heading "Skip to" [level=2] [ref=f4e4]
+      - list "Skip to" [ref=f4e5]:
+        - listitem [ref=f4e6]:
+          - link "main content" [ref=f4e7] [cursor=pointer]:
+            - /url: "#skippedLink"
+            - text: Main content
+      - separator [aria-hidden] [ref=f4e8]
+    - banner [ref=f4e9]:
+      - navigation "Primary" [ref=f4e10]:
+        - generic [ref=f4e11]:
+          - generic [ref=f4e12]:
+            - link "Amazon.in" [ref=f4e14] [cursor=pointer]:
+              - /url: /ref=nav_logo
+              - generic: .in
+            - button "Delivering to Chennai 600041 Update location" [ref=f4e17] [cursor=pointer]:
+              - generic [ref=f4e19]:
+                - generic [ref=f4e20]: Delivering to Chennai 600041
+                - generic [ref=f4e21]: Update location
+          - search [ref=f4e24]:
+            - generic [ref=f4e27]:
+              - generic [ref=f4e28]: All
+              - combobox "Select the department you want to search in" [ref=f4e31] [cursor=pointer]:
+                - option "All Categories" [selected]
+                - option "Alexa Skills"
+                - option "Amazon Devices"
+                - option "Amazon Fashion"
+                - option "Amazon Fresh"
+                - option "Amazon Pharmacy"
+                - option "Appliances"
+                - option "Apps & Games"
+                - option "Audible Audiobooks"
+                - option "Baby"
+                - option "Beauty"
+                - option "Books"
+                - option "Car & Motorbike"
+                - option "Clothing & Accessories"
+                - option "Collectibles"
+                - option "Computers & Accessories"
+                - option "Deals"
+                - option "Electronics"
+                - option "Furniture"
+                - option "Garden & Outdoors"
+                - option "Gift Cards"
+                - option "Grocery & Gourmet Foods"
+                - option "Health & Personal Care"
+                - option "Home & Kitchen"
+                - option "Industrial & Scientific"
+                - option "Jewellery"
+                - option "Kindle Store"
+                - option "Luggage & Bags"
+                - option "Luxury Beauty"
+                - option "Movies & TV Shows"
+                - option "MP3 Music"
+                - option "Music"
+                - option "Musical Instruments"
+                - option "Office Products"
+                - option "Pet Supplies"
+                - option "Prime Video"
+                - option "Shoes & Handbags"
+                - option "Software"
+                - option "Sports, Fitness & Outdoors"
+                - option "Subscribe & Save"
+                - option "Tools & Home Improvement"
+                - option "Toys & Games"
+                - option "Under ₹500"
+                - option "Video Games"
+                - option "Watches"
+            - searchbox "Search Amazon.in" [ref=f4e34]: Iphone 18 Pro
+            - generic "Go" [ref=f4e37] [cursor=pointer]:
+              - button "Go" [ref=f4e38]
+          - generic [ref=f4e40]:
+            - link "Choose a language for shopping in Amazon India. The current selection is English (EN)." [ref=f4e42] [cursor=pointer]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang
+              - generic [ref=f4e45]:
+                - img "India" [ref=f4e46]
+                - generic [ref=f4e47]: EN
+            - link "Hello, sign in Account & Lists" [ref=f4e49] [cursor=pointer]:
+              - /url: https://www.amazon.in/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fs%2Fref%3Dnb_sb_noss_1%2F%3F_encoding%3DUTF8%26crid%3D31ZVUJC2TS932%26field-keywords%3DIphone%252018%2520Pro%26sprefix%3Diphone%252018%2520pro%252Caps%252C583%26url%3Dsearch-alias%253Daps%26ref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=inflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+              - generic [ref=f4e50]: Hello, sign in
+              - generic [ref=f4e52]: Account & Lists
+            - link "Returns & Orders" [ref=f4e53] [cursor=pointer]:
+              - /url: /gp/css/order-history?ref_=nav_orders_first
+              - generic [ref=f4e54]: Returns
+              - generic [ref=f4e55]: "& Orders"
+            - link "0 items in cart" [ref=f4e56] [cursor=pointer]:
+              - /url: /gp/cart/view.html?ref_=nav_cart
+              - generic [aria-hidden] [ref=f4e58]: "0"
+              - generic [aria-hidden] [ref=f4e61]: Cart
+        - generic [ref=f4e62]:
+          - button "Open All Categories Menu" [ref=f4e64] [cursor=pointer]:
+            - generic [ref=f4e66]: All
+          - list [ref=f4e70]:
+            - listitem [ref=f4e71]:
+              - link "Amazon Pay" [ref=f4e73] [cursor=pointer]:
+                - /url: /gp/sva/dashboard?ref_=nav_cs_apay
+            - listitem [ref=f4e74]:
+              - link "Mobiles" [ref=f4e76] [cursor=pointer]:
+                - /url: /mobile-phones/b/?ie=UTF8&node=1389401031&ref_=nav_cs_mobiles
+            - listitem [ref=f4e77]:
+              - link "Today's Deals" [ref=f4e79] [cursor=pointer]:
+                - /url: /deals?ref_=nav_cs_gb
+            - listitem [ref=f4e80]:
+              - link "Coupons" [ref=f4e82] [cursor=pointer]:
+                - /url: /coupons?ref_=nav_cs_coupons
+            - listitem [ref=f4e83]:
+              - link "Flights" [ref=f4e85] [cursor=pointer]:
+                - /url: /flights?ref_=nav_cs_apay_desktop_topnav_flights
+            - listitem [ref=f4e86]:
+              - link "Customer Service" [ref=f4e88] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=nav_cs_help
+            - listitem [ref=f4e89]:
+              - link "Bestsellers" [ref=f4e91] [cursor=pointer]:
+                - /url: /gp/bestsellers/?ref_=nav_cs_bestsellers
+            - listitem [ref=f4e92]:
+              - link "Audible" [ref=f4e94] [cursor=pointer]:
+                - /url: /Audible-Books-and-Originals/b/?ie=UTF8&node=17941593031&ref_=nav_cs_audible
+            - listitem [ref=f4e95]:
+              - link "New Releases" [ref=f4e97] [cursor=pointer]:
+                - /url: /gp/new-releases/?ref_=nav_cs_newreleases
+            - listitem [ref=f4e98]:
+              - link "Fashion" [ref=f4e100] [cursor=pointer]:
+                - /url: /gp/browse.html?node=6648217031&ref_=nav_cs_fashion
+            - listitem [ref=f4e101]:
+              - link "Electronics" [ref=f4e103] [cursor=pointer]:
+                - /url: /electronics/b/?ie=UTF8&node=976419031&ref_=nav_cs_electronics
+            - listitem [ref=f4e104]:
+              - link "Computers" [ref=f4e106] [cursor=pointer]:
+                - /url: /computers-and-accessories/b/?ie=UTF8&node=976392031&ref_=nav_cs_pc
+            - listitem [ref=f4e107]:
+              - link "Books" [ref=f4e109] [cursor=pointer]:
+                - /url: /Books/b/?ie=UTF8&node=976389031&ref_=nav_cs_books
+            - listitem [ref=f4e110]:
+              - link "Car & Motorbike" [ref=f4e112] [cursor=pointer]:
+                - /url: /Car-Motorbike-Store/b/?ie=UTF8&node=4772060031&ref_=nav_cs_automotive
+            - listitem [ref=f4e113]:
+              - link "Gift Cards" [ref=f4e115] [cursor=pointer]:
+                - /url: /gift-card-store/b/?ie=UTF8&node=3704982031&ref_=nav_cs_gc
+            - listitem [ref=f4e116]:
+              - link "Sports, Fitness & Outdoors" [ref=f4e118] [cursor=pointer]:
+                - /url: /Sports/b/?ie=UTF8&node=1984443031&ref_=nav_cs_sports
+            - listitem [ref=f4e119]:
+              - link "Fresh" [ref=f4e121] [cursor=pointer]:
+                - /url: /fresh?ref_=nav_cs_grocery
+            - listitem [ref=f4e122]:
+              - link "Grocery & Gourmet Foods" [ref=f4e124] [cursor=pointer]:
+                - /url: /Gourmet-Specialty-Foods/b/?ie=UTF8&node=2454178031&ref_=nav_cs_grocery
+            - listitem [ref=f4e125]:
+              - link "Home & Kitchen" [ref=f4e127] [cursor=pointer]:
+                - /url: /Home-Kitchen/b/?ie=UTF8&node=976442031&ref_=nav_cs_home
+            - listitem [ref=f4e128]:
+              - link "Video Games" [ref=f4e130] [cursor=pointer]:
+                - /url: /video-games/b/?ie=UTF8&node=976460031&ref_=nav_cs_video_games
+            - listitem [ref=f4e131]:
+              - link "Baby" [ref=f4e133] [cursor=pointer]:
+                - /url: /Baby/b/?ie=UTF8&node=1571274031&ref_=nav_cs_baby
+            - listitem [ref=f4e134]:
+              - link "Toys & Games" [ref=f4e136] [cursor=pointer]:
+                - /url: /Toys-Games/b/?ie=UTF8&node=1350380031&ref_=nav_cs_toys
+            - listitem [ref=f4e137]:
+              - link "Pet Supplies" [ref=f4e139] [cursor=pointer]:
+                - /url: /Pet-Supplies/b/?ie=UTF8&node=2454181031&ref_=nav_cs_pets
+            - listitem [ref=f4e140]:
+              - link "Custom Products" [ref=f4e142] [cursor=pointer]:
+                - /url: /Amazon-Custom/b/?ie=UTF8&node=32615889031&ref_=nav_cs_custom
+            - listitem [ref=f4e143]:
+              - link "Home Improvement" [ref=f4e145] [cursor=pointer]:
+                - /url: /Home-Improvement/b/?ie=UTF8&node=4286640031&ref_=nav_cs_hi
+            - listitem [ref=f4e146]:
+              - link "Subscribe & Save" [ref=f4e148] [cursor=pointer]:
+                - /url: /auto-deliveries/landing?ref_=nav_cs_sns
+            - listitem [ref=f4e149]:
+              - link "Beauty & Personal Care" [ref=f4e151] [cursor=pointer]:
+                - /url: /beauty/b/?ie=UTF8&node=1355016031&ref_=nav_cs_beauty
+            - listitem [ref=f4e152]:
+              - link "Prime" [ref=f4e154] [cursor=pointer]:
+                - /url: /prime?ref_=nav_cs_primelink_nonmember
+            - listitem [ref=f4e155]:
+              - link "AmazonBasics" [ref=f4e157] [cursor=pointer]:
+                - /url: /b/?node=6637738031&ref_=nav_cs_amazonbasics
+            - listitem [ref=f4e158]:
+              - link "Health, Household & Personal Care" [ref=f4e160] [cursor=pointer]:
+                - /url: /health-and-personal-care/b/?ie=UTF8&node=1350384031&ref_=nav_cs_hpc
+    - generic [ref=f4e165]:
+      - heading [level=1] [ref=f4e168]:
+        - generic [ref=f4e169]:
+          - heading "1-16 of over 50,000 results for \"Iphone 18 Pro\"" [level=2] [ref=f4e174]
+          - generic [ref=f4e179]:
+            - generic [aria-hidden] [ref=f4e180]: "Sort by:"
+            - combobox "Sort by:" [ref=f4e181]:
+              - option "Featured" [selected]
+              - 'option "Price: Low to High"'
+              - 'option "Price: High to Low"'
+              - option "Avg. Customer Review"
+              - option "Newest Arrivals"
+              - option "Best Sellers"
+            - generic [aria-hidden] [ref=f4e184] [cursor=pointer]: Sort by:Featured
+      - generic [ref=f4e186]:
+        - generic [ref=f4e188]:
+          - generic [ref=f4e190]:
+            - generic [ref=f4e194]:
+              - link "Sponsored ad from Apple. \"iPhone 18 Pro. The ultimate Pro.\" Shop Apple." [ref=f4e195] [cursor=pointer]:
+                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAF1kb9v01AQx9VWQBtAVBlalI1IzVB4je3YsV1kVe_5R-z8cBInaZos1qv9EltNbdfPSVqGTKxMbAjEyt_BisTCxH-D0lRIDHx1w0f3vdPp7nLe7scvn34_zj-HHNuvO4OBzTdq58Ut9vhgQqLw1iVsN71-XRks6Ww5bi_mpweLKkn6I9VW-xfqaCifi0it2V3nKcdXTzbBjLd76HIX6n1Td6xe_jD3xCf0KouT_LOB7ehqu2ZbY10rfNjK7a4dF2eT_B6-xu_i6CSMCi_pJZhH4SQkPqAEp14AEjwlgC0-IpFr2cccvQRZQK6JD7x4NiNeFsYReBgCPJz6FCQ4jDKSAi-OMhJl3CvkQFtz1Xazqat9q2333F4HOo2m7mp6r9Fvd4pnuS1m__P7r99-fdcKh3iexYAmOL2aERBQDDKSpSEtvuAYhpElmZE4TpJ4ltuxbOd0R-2ox-38Ww1BNTEsIMIVutloCleou5iOawz8Vys0XaHuCsF7mBb21al-W6svPBiqZOHwCvdzO_djO8iyhJ6Wy8vl8uTvkco0i1NCy-vDlHmDVQ1Dg4CTOQ3wmsgDJBsQCBVVgoIoSgYnnd03uCmZKD3kQqYqVAVBZMfWhcnqQ5ZlBRlAhuUZWWQqXbM1ggYyGh2RLyW-m_puMgv8VMlKAcWul7qhrzClWeJiGkZUQYxZR1W52h--uUezJUiVDVZ7PDI3qF60xAcURZMfbbJcvWmePxTUbKO1QUEbdtB6wM2cpHeKlQRxRI44hpWOOKaTxmuLzuJM-c-bSqGCE1rC630ntRshkHEjvfsDckzoJg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F4F1CFFDA-292D-4D74-B9FA-53C8A5778F28%3Fstore_ref%3DSB_A06565571ZIXH1EW11159-A01409703QHMYAFBFKP74%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0HJB696TW%2CB0HJBHM583%2CB0HJB6S4BH%2CB0HJBCXM7H%2CB0HJB77H4Y%2CB0HJB2JLHV%2CB0HJBCGNFM%2CB0HJB5DWPB%26lp_query%3DIphone%252018%2520Pro%26lp_slot%3Dauto-sparkle-hsa-tetris%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_bkgd&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+              - generic [ref=f4e196]:
+                - generic [ref=f4e198]:
+                  - link "Apple" [ref=f4e200] [cursor=pointer]:
+                    - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAF1kb9v01AQx9VWQBtAVBlalI1IzVB4je3YsV1kVe_5R-z8cBInaZos1qv9EltNbdfPSVqGTKxMbAjEyt_BisTCxH-D0lRIDHx1w0f3vdPp7nLe7scvn34_zj-HHNuvO4OBzTdq58Ut9vhgQqLw1iVsN71-XRks6Ww5bi_mpweLKkn6I9VW-xfqaCifi0it2V3nKcdXTzbBjLd76HIX6n1Td6xe_jD3xCf0KouT_LOB7ehqu2ZbY10rfNjK7a4dF2eT_B6-xu_i6CSMCi_pJZhH4SQkPqAEp14AEjwlgC0-IpFr2cccvQRZQK6JD7x4NiNeFsYReBgCPJz6FCQ4jDKSAi-OMhJl3CvkQFtz1Xazqat9q2333F4HOo2m7mp6r9Fvd4pnuS1m__P7r99-fdcKh3iexYAmOL2aERBQDDKSpSEtvuAYhpElmZE4TpJ4ltuxbOd0R-2ox-38Ww1BNTEsIMIVutloCleou5iOawz8Vys0XaHuCsF7mBb21al-W6svPBiqZOHwCvdzO_djO8iyhJ6Wy8vl8uTvkco0i1NCy-vDlHmDVQ1Dg4CTOQ3wmsgDJBsQCBVVgoIoSgYnnd03uCmZKD3kQqYqVAVBZMfWhcnqQ5ZlBRlAhuUZWWQqXbM1ggYyGh2RLyW-m_puMgv8VMlKAcWul7qhrzClWeJiGkZUQYxZR1W52h--uUezJUiVDVZ7PDI3qF60xAcURZMfbbJcvWmePxTUbKO1QUEbdtB6wM2cpHeKlQRxRI44hpWOOKaTxmuLzuJM-c-bSqGCE1rC630ntRshkHEjvfsDckzoJg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F4F1CFFDA-292D-4D74-B9FA-53C8A5778F28%3Fstore_ref%3DSB_A06565571ZIXH1EW11159-A01409703QHMYAFBFKP74%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0HJB696TW%2CB0HJBHM583%2CB0HJB6S4BH%2CB0HJBCXM7H%2CB0HJB77H4Y%2CB0HJB2JLHV%2CB0HJBCGNFM%2CB0HJB5DWPB%26lp_query%3DIphone%252018%2520Pro%26lp_slot%3Dauto-sparkle-hsa-tetris%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_logo&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                    - img "Apple" [ref=f4e202]
+                  - generic [ref=f4e204]:
+                    - link "iPhone 18 Pro. The ultimate Pro." [ref=f4e205] [cursor=pointer]:
+                      - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAF1kb9v01AQx9VWQBtAVBlalI1IzVB4je3YsV1kVe_5R-z8cBInaZos1qv9EltNbdfPSVqGTKxMbAjEyt_BisTCxH-D0lRIDHx1w0f3vdPp7nLe7scvn34_zj-HHNuvO4OBzTdq58Ut9vhgQqLw1iVsN71-XRks6Ww5bi_mpweLKkn6I9VW-xfqaCifi0it2V3nKcdXTzbBjLd76HIX6n1Td6xe_jD3xCf0KouT_LOB7ehqu2ZbY10rfNjK7a4dF2eT_B6-xu_i6CSMCi_pJZhH4SQkPqAEp14AEjwlgC0-IpFr2cccvQRZQK6JD7x4NiNeFsYReBgCPJz6FCQ4jDKSAi-OMhJl3CvkQFtz1Xazqat9q2333F4HOo2m7mp6r9Fvd4pnuS1m__P7r99-fdcKh3iexYAmOL2aERBQDDKSpSEtvuAYhpElmZE4TpJ4ltuxbOd0R-2ox-38Ww1BNTEsIMIVutloCleou5iOawz8Vys0XaHuCsF7mBb21al-W6svPBiqZOHwCvdzO_djO8iyhJ6Wy8vl8uTvkco0i1NCy-vDlHmDVQ1Dg4CTOQ3wmsgDJBsQCBVVgoIoSgYnnd03uCmZKD3kQqYqVAVBZMfWhcnqQ5ZlBRlAhuUZWWQqXbM1ggYyGh2RLyW-m_puMgv8VMlKAcWul7qhrzClWeJiGkZUQYxZR1W52h--uUezJUiVDVZ7PDI3qF60xAcURZMfbbJcvWmePxTUbKO1QUEbdtB6wM2cpHeKlQRxRI44hpWOOKaTxmuLzuJM-c-bSqGCE1rC630ntRshkHEjvfsDckzoJg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F4F1CFFDA-292D-4D74-B9FA-53C8A5778F28%3Fstore_ref%3DSB_A06565571ZIXH1EW11159-A01409703QHMYAFBFKP74%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0HJB696TW%2CB0HJBHM583%2CB0HJB6S4BH%2CB0HJBCXM7H%2CB0HJB77H4Y%2CB0HJB2JLHV%2CB0HJBCGNFM%2CB0HJB5DWPB%26lp_query%3DIphone%252018%2520Pro%26lp_slot%3Dauto-sparkle-hsa-tetris%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_hl&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                      - generic [ref=f4e206]:
+                        - generic [ref=f4e207]: iPhone 18 Pro. The ultimate Pro.
+                        - generic [aria-hidden] [ref=f4e208]: iPhone 18 Pro. The ultimate Pro.
+                    - generic [ref=f4e209]:
+                      - button "Leave feedback on Sponsored ad" [ref=f4e213] [cursor=pointer]: Sponsored
+                      - generic [ref=f4e215]: "|"
+                      - link "Shop now" [ref=f4e217] [cursor=pointer]:
+                        - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAF1kb9v01AQx9VWQBtAVBlalI1IzVB4je3YsV1kVe_5R-z8cBInaZos1qv9EltNbdfPSVqGTKxMbAjEyt_BisTCxH-D0lRIDHx1w0f3vdPp7nLe7scvn34_zj-HHNuvO4OBzTdq58Ut9vhgQqLw1iVsN71-XRks6Ww5bi_mpweLKkn6I9VW-xfqaCifi0it2V3nKcdXTzbBjLd76HIX6n1Td6xe_jD3xCf0KouT_LOB7ehqu2ZbY10rfNjK7a4dF2eT_B6-xu_i6CSMCi_pJZhH4SQkPqAEp14AEjwlgC0-IpFr2cccvQRZQK6JD7x4NiNeFsYReBgCPJz6FCQ4jDKSAi-OMhJl3CvkQFtz1Xazqat9q2333F4HOo2m7mp6r9Fvd4pnuS1m__P7r99-fdcKh3iexYAmOL2aERBQDDKSpSEtvuAYhpElmZE4TpJ4ltuxbOd0R-2ox-38Ww1BNTEsIMIVutloCleou5iOawz8Vys0XaHuCsF7mBb21al-W6svPBiqZOHwCvdzO_djO8iyhJ6Wy8vl8uTvkco0i1NCy-vDlHmDVQ1Dg4CTOQ3wmsgDJBsQCBVVgoIoSgYnnd03uCmZKD3kQqYqVAVBZMfWhcnqQ5ZlBRlAhuUZWWQqXbM1ggYyGh2RLyW-m_puMgv8VMlKAcWul7qhrzClWeJiGkZUQYxZR1W52h--uUezJUiVDVZ7PDI3qF60xAcURZMfbbJcvWmePxTUbKO1QUEbdtB6wM2cpHeKlQRxRI44hpWOOKaTxmuLzuJM-c-bSqGCE1rC630ntRshkHEjvfsDckzoJg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F4F1CFFDA-292D-4D74-B9FA-53C8A5778F28%3Fstore_ref%3DSB_A06565571ZIXH1EW11159-A01409703QHMYAFBFKP74%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0HJB696TW%2CB0HJBHM583%2CB0HJB6S4BH%2CB0HJBCXM7H%2CB0HJB77H4Y%2CB0HJB2JLHV%2CB0HJBCGNFM%2CB0HJB5DWPB%26lp_query%3DIphone%252018%2520Pro%26lp_slot%3Dauto-sparkle-hsa-tetris%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_cta&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                        - generic [ref=f4e218]: Shop Apple
+                - group [ref=f4e221]:
+                  - group [ref=f4e225]:
+                    - list [ref=f4e226]:
+                      - listitem [ref=f4e227]:
+                        - generic [ref=f4e229]:
+                          - link [aria-hidden] [ref=f4e230] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkDtv01AAhRUqoAQQVYYWZSNDhqAbP3AcO8iq7BvjOonsxHH6yGJd29cPNbEd35u4MGRiZarEgECs_A7-AhP_BkEREp_OcKRvONKpB4e3Xz79fNB4qvKcO3IWC0sYG-etGtc5jnCW3niYm5Xrl68WFVlVS3u3HRzvRFy4V9CC7iW8upDP-xo0rJnzmBfE7l3Y5b255h-qunumO-a8cVJ_GGJyTfOi8WRhOTq0Dctc6sPmh1r98LfxEI0aj9Aavcuzbpo1nxMfbLM0SnEICEZlkIACxRhwrfs480yrwxMf0ASvcQiCfLXCAU3zDPwdAQEqQwIKlGYUlyDIM4ozyr_QHNUaetCeTHTomrY19-ZT1RlPdG-oz8euPW2d1mvs0ef3X7_9-D5snqAtzQEpUHm9wiAhCFBMy5S0nvEsy8qSzEo8L0kCxx-YljM4gFPYsRuvh5oKizcm6Kt7bXNHrO612S5eGqz6P3st3muzvab-KXHzCMb6jTHaBWoK8c4RFP5jrX5bSygtyIBhqqrq_juJiQsGVUzIaOzZSBNl0b04LUKvDL1ilYSlQtsJQV5QemmosO1NGipcX-6LkiT35TYpFQ5wQBY47OOeDEK-5wNBDlng85wAOD4Ier4oBjIbtVMFFaSNShwpkbHpJTIal29_AYfRsOQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB696TW%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_0_bkgd&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                          - link [ref=f4e232] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkDtv01AAhRUqoAQQVYYWZSNDhqAbP3AcO8iq7BvjOonsxHH6yGJd29cPNbEd35u4MGRiZarEgECs_A7-AhP_BkEREp_OcKRvONKpB4e3Xz79fNB4qvKcO3IWC0sYG-etGtc5jnCW3niYm5Xrl68WFVlVS3u3HRzvRFy4V9CC7iW8upDP-xo0rJnzmBfE7l3Y5b255h-qunumO-a8cVJ_GGJyTfOi8WRhOTq0Dctc6sPmh1r98LfxEI0aj9Aavcuzbpo1nxMfbLM0SnEICEZlkIACxRhwrfs480yrwxMf0ASvcQiCfLXCAU3zDPwdAQEqQwIKlGYUlyDIM4ozyr_QHNUaetCeTHTomrY19-ZT1RlPdG-oz8euPW2d1mvs0ef3X7_9-D5snqAtzQEpUHm9wiAhCFBMy5S0nvEsy8qSzEo8L0kCxx-YljM4gFPYsRuvh5oKizcm6Kt7bXNHrO612S5eGqz6P3st3muzvab-KXHzCMb6jTHaBWoK8c4RFP5jrX5bSygtyIBhqqrq_juJiQsGVUzIaOzZSBNl0b04LUKvDL1ilYSlQtsJQV5QemmosO1NGipcX-6LkiT35TYpFQ5wQBY47OOeDEK-5wNBDlng85wAOD4Ier4oBjIbtVMFFaSNShwpkbHpJTIal29_AYfRsOQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB696TW%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_0_img&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                            - img "iPhone 18 Pro (1 TB) - Burgundy | 15.93 cm (6.3″) Super Retina XDR Display with ProMotion, A20 Pro Chip, 48MP Fusion Main Camera with Variable Aperture" [ref=f4e235]
+                          - generic [ref=f4e237]:
+                            - link [aria-hidden] [ref=f4e238] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkDtv01AAhRUqoAQQVYYWZSNDhqAbP3AcO8iq7BvjOonsxHH6yGJd29cPNbEd35u4MGRiZarEgECs_A7-AhP_BkEREp_OcKRvONKpB4e3Xz79fNB4qvKcO3IWC0sYG-etGtc5jnCW3niYm5Xrl68WFVlVS3u3HRzvRFy4V9CC7iW8upDP-xo0rJnzmBfE7l3Y5b255h-qunumO-a8cVJ_GGJyTfOi8WRhOTq0Dctc6sPmh1r98LfxEI0aj9Aavcuzbpo1nxMfbLM0SnEICEZlkIACxRhwrfs480yrwxMf0ASvcQiCfLXCAU3zDPwdAQEqQwIKlGYUlyDIM4ozyr_QHNUaetCeTHTomrY19-ZT1RlPdG-oz8euPW2d1mvs0ef3X7_9-D5snqAtzQEpUHm9wiAhCFBMy5S0nvEsy8qSzEo8L0kCxx-YljM4gFPYsRuvh5oKizcm6Kt7bXNHrO612S5eGqz6P3st3muzvab-KXHzCMb6jTHaBWoK8c4RFP5jrX5bSygtyIBhqqrq_juJiQsGVUzIaOzZSBNl0b04LUKvDL1ilYSlQtsJQV5QemmosO1NGipcX-6LkiT35TYpFQ5wQBY47OOeDEK-5wNBDlng85wAOD4Ier4oBjIbtVMFFaSNShwpkbHpJTIal29_AYfRsOQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB696TW%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_0_bkgd&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                            - link "iPhone 18 Pro (1 TB) - Burgundy | 15.93 cm (6.3″) Super Retina XDR Display with ProMotion, A20 Pro Chip, 48MP Fusion Main Camera with Variable Aperture" [ref=f4e241] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkDtv01AAhRUqoAQQVYYWZSNDhqAbP3AcO8iq7BvjOonsxHH6yGJd29cPNbEd35u4MGRiZarEgECs_A7-AhP_BkEREp_OcKRvONKpB4e3Xz79fNB4qvKcO3IWC0sYG-etGtc5jnCW3niYm5Xrl68WFVlVS3u3HRzvRFy4V9CC7iW8upDP-xo0rJnzmBfE7l3Y5b255h-qunumO-a8cVJ_GGJyTfOi8WRhOTq0Dctc6sPmh1r98LfxEI0aj9Aavcuzbpo1nxMfbLM0SnEICEZlkIACxRhwrfs480yrwxMf0ASvcQiCfLXCAU3zDPwdAQEqQwIKlGYUlyDIM4ozyr_QHNUaetCeTHTomrY19-ZT1RlPdG-oz8euPW2d1mvs0ef3X7_9-D5snqAtzQEpUHm9wiAhCFBMy5S0nvEsy8qSzEo8L0kCxx-YljM4gFPYsRuvh5oKizcm6Kt7bXNHrO612S5eGqz6P3st3muzvab-KXHzCMb6jTHaBWoK8c4RFP5jrX5bSygtyIBhqqrq_juJiQsGVUzIaOzZSBNl0b04LUKvDL1ilYSlQtsJQV5QemmosO1NGipcX-6LkiT35TYpFQ5wQBY47OOeDEK-5wNBDlng85wAOD4Ier4oBjIbtVMFFaSNShwpkbHpJTIal29_AYfRsOQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB696TW%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_0_title&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                            - link "Rated 4.8 out of 5 stars by 119 reviews. Go to review section." [ref=f4e244] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkDtv01AAhRUqoAQQVYYWZSNDhqAbP3AcO8iq7BvjOonsxHH6yGJd29cPNbEd35u4MGRiZarEgECs_A7-AhP_BkEREp_OcKRvONKpB4e3Xz79fNB4qvKcO3IWC0sYG-etGtc5jnCW3niYm5Xrl68WFVlVS3u3HRzvRFy4V9CC7iW8upDP-xo0rJnzmBfE7l3Y5b255h-qunumO-a8cVJ_GGJyTfOi8WRhOTq0Dctc6sPmh1r98LfxEI0aj9Aavcuzbpo1nxMfbLM0SnEICEZlkIACxRhwrfs480yrwxMf0ASvcQiCfLXCAU3zDPwdAQEqQwIKlGYUlyDIM4ozyr_QHNUaetCeTHTomrY19-ZT1RlPdG-oz8euPW2d1mvs0ef3X7_9-D5snqAtzQEpUHm9wiAhCFBMy5S0nvEsy8qSzEo8L0kCxx-YljM4gFPYsRuvh5oKizcm6Kt7bXNHrO612S5eGqz6P3st3muzvab-KXHzCMb6jTHaBWoK8c4RFP5jrX5bSygtyIBhqqrq_juJiQsGVUzIaOzZSBNl0b04LUKvDL1ilYSlQtsJQV5QemmosO1NGipcX-6LkiT35TYpFQ5wQBY47OOeDEK-5wNBDlng85wAOD4Ier4oBjIbtVMFFaSNShwpkbHpJTIal29_AYfRsOQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB696TW%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_0_rating&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c#customerReviews
+                              - generic [ref=f4e245]:
+                                - generic [ref=f4e246]: "4.8"
+                                - generic [ref=f4e247]: 4.8 out of 5 stars.
+                                - generic [ref=f4e249]: (119)
+                            - link "₹2,29,990.00" [ref=f4e251] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkDtv01AAhRUqoAQQVYYWZSNDhqAbP3AcO8iq7BvjOonsxHH6yGJd29cPNbEd35u4MGRiZarEgECs_A7-AhP_BkEREp_OcKRvONKpB4e3Xz79fNB4qvKcO3IWC0sYG-etGtc5jnCW3niYm5Xrl68WFVlVS3u3HRzvRFy4V9CC7iW8upDP-xo0rJnzmBfE7l3Y5b255h-qunumO-a8cVJ_GGJyTfOi8WRhOTq0Dctc6sPmh1r98LfxEI0aj9Aavcuzbpo1nxMfbLM0SnEICEZlkIACxRhwrfs480yrwxMf0ASvcQiCfLXCAU3zDPwdAQEqQwIKlGYUlyDIM4ozyr_QHNUaetCeTHTomrY19-ZT1RlPdG-oz8euPW2d1mvs0ef3X7_9-D5snqAtzQEpUHm9wiAhCFBMy5S0nvEsy8qSzEo8L0kCxx-YljM4gFPYsRuvh5oKizcm6Kt7bXNHrO612S5eGqz6P3st3muzvab-KXHzCMb6jTHaBWoK8c4RFP5jrX5bSygtyIBhqqrq_juJiQsGVUzIaOzZSBNl0b04LUKvDL1ilYSlQtsJQV5QemmosO1NGipcX-6LkiT35TYpFQ5wQBY47OOeDEK-5wNBDlng85wAOD4Ier4oBjIbtVMFFaSNShwpkbHpJTIal29_AYfRsOQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB696TW%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_0_price&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                              - generic [ref=f4e253]:
+                                - generic [ref=f4e254]: ₹2,29,990.00
+                                - generic [aria-hidden] [ref=f4e255]:
+                                  - text: ₹
+                                  - generic [ref=f4e256]:
+                                    - text: 2,29,990
+                                    - generic [ref=f4e257]: .
+                                  - text: "00"
+                            - generic [ref=f4e258]: "M.R.P: ₹2,39,900.00"
+                      - listitem [ref=f4e261]:
+                        - generic [ref=f4e263]:
+                          - link [aria-hidden] [ref=f4e264] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM2O0lAAhYMTFVHjhMWMYScLFphL2zsFWkwzaUstBWyhlNFh09y2tz8ZaEvvhY4uWLl1NYkLo3Hrc_gKrnwbo2NM_HIWJ_kWJzk1v3rz5dPPe_XHMuScsb1cmvxEv2hWuPZJiNPk2sXcvNg8P1uWZF2urP1ucLLv4dy5VE3VeaNevhYv-oqqm3P7IeR7nduwqzsLxavKmjPSbGNRP63dDzC5ollef7Q0bU21dNNYacPGh0qt-tu4iIb1B2iD3mVpJ0kbT4kHdmkSJjgABKPCj0GOIgy45l2cuobZhsQDNMYbHAA_W6-xT5MsBX9HgI-KgIAcJSnFBfCzlOKUwmeKLZtDV7WmU011DMtcuIuZbE-mmjvUFhPHmjXPaxX2-PP7r99-fB82TtGOZoDkqLhaYxATBCimRUKaTyDLsqIgsgKEgsBz8Mgw7cGROlPbVv3FUJHV_KUB-vJB2d4SyQdlvo9WOiv_z0GJDsr8oMh_StQ4ViPtWh_vfTlR8d7mJfixUrupxJTmZMAwZVl2_p3ERDmDSiZgFHY0VkavusLZeR64ReDm6zgoJNqKCXL9wk0CiW1tk0Di-mK_JwhiX2yRQuIABCLPYQ93RRDArgd4MWCBBzkecND3u16v54ts2EoklJMWKnAohfq2G4toUrz9BX0PsMo&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJBHM583%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_1_bkgd&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                          - link [ref=f4e266] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM2O0lAAhYMTFVHjhMWMYScLFphL2zsFWkwzaUstBWyhlNFh09y2tz8ZaEvvhY4uWLl1NYkLo3Hrc_gKrnwbo2NM_HIWJ_kWJzk1v3rz5dPPe_XHMuScsb1cmvxEv2hWuPZJiNPk2sXcvNg8P1uWZF2urP1ucLLv4dy5VE3VeaNevhYv-oqqm3P7IeR7nduwqzsLxavKmjPSbGNRP63dDzC5ollef7Q0bU21dNNYacPGh0qt-tu4iIb1B2iD3mVpJ0kbT4kHdmkSJjgABKPCj0GOIgy45l2cuobZhsQDNMYbHAA_W6-xT5MsBX9HgI-KgIAcJSnFBfCzlOKUwmeKLZtDV7WmU011DMtcuIuZbE-mmjvUFhPHmjXPaxX2-PP7r99-fB82TtGOZoDkqLhaYxATBCimRUKaTyDLsqIgsgKEgsBz8Mgw7cGROlPbVv3FUJHV_KUB-vJB2d4SyQdlvo9WOiv_z0GJDsr8oMh_StQ4ViPtWh_vfTlR8d7mJfixUrupxJTmZMAwZVl2_p3ERDmDSiZgFHY0VkavusLZeR64ReDm6zgoJNqKCXL9wk0CiW1tk0Di-mK_JwhiX2yRQuIABCLPYQ93RRDArgd4MWCBBzkecND3u16v54ts2EoklJMWKnAohfq2G4toUrz9BX0PsMo&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJBHM583%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_1_img&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                            - img "iPhone 18 Pro (1 TB) - Black | 15.93 cm (6.3″) Super Retina XDR Display with ProMotion, A20 Pro Chip, 48MP Fusion Main Camera with Variable Aperture" [ref=f4e269]
+                          - generic [ref=f4e271]:
+                            - link [aria-hidden] [ref=f4e272] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM2O0lAAhYMTFVHjhMWMYScLFphL2zsFWkwzaUstBWyhlNFh09y2tz8ZaEvvhY4uWLl1NYkLo3Hrc_gKrnwbo2NM_HIWJ_kWJzk1v3rz5dPPe_XHMuScsb1cmvxEv2hWuPZJiNPk2sXcvNg8P1uWZF2urP1ucLLv4dy5VE3VeaNevhYv-oqqm3P7IeR7nduwqzsLxavKmjPSbGNRP63dDzC5ollef7Q0bU21dNNYacPGh0qt-tu4iIb1B2iD3mVpJ0kbT4kHdmkSJjgABKPCj0GOIgy45l2cuobZhsQDNMYbHAA_W6-xT5MsBX9HgI-KgIAcJSnFBfCzlOKUwmeKLZtDV7WmU011DMtcuIuZbE-mmjvUFhPHmjXPaxX2-PP7r99-fB82TtGOZoDkqLhaYxATBCimRUKaTyDLsqIgsgKEgsBz8Mgw7cGROlPbVv3FUJHV_KUB-vJB2d4SyQdlvo9WOiv_z0GJDsr8oMh_StQ4ViPtWh_vfTlR8d7mJfixUrupxJTmZMAwZVl2_p3ERDmDSiZgFHY0VkavusLZeR64ReDm6zgoJNqKCXL9wk0CiW1tk0Di-mK_JwhiX2yRQuIABCLPYQ93RRDArgd4MWCBBzkecND3u16v54ts2EoklJMWKnAohfq2G4toUrz9BX0PsMo&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJBHM583%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_1_bkgd&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                            - link "iPhone 18 Pro (1 TB) - Black | 15.93 cm (6.3″) Super Retina XDR Display with ProMotion, A20 Pro Chip, 48MP Fusion Main Camera with Variable Aperture" [ref=f4e275] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM2O0lAAhYMTFVHjhMWMYScLFphL2zsFWkwzaUstBWyhlNFh09y2tz8ZaEvvhY4uWLl1NYkLo3Hrc_gKrnwbo2NM_HIWJ_kWJzk1v3rz5dPPe_XHMuScsb1cmvxEv2hWuPZJiNPk2sXcvNg8P1uWZF2urP1ucLLv4dy5VE3VeaNevhYv-oqqm3P7IeR7nduwqzsLxavKmjPSbGNRP63dDzC5ollef7Q0bU21dNNYacPGh0qt-tu4iIb1B2iD3mVpJ0kbT4kHdmkSJjgABKPCj0GOIgy45l2cuobZhsQDNMYbHAA_W6-xT5MsBX9HgI-KgIAcJSnFBfCzlOKUwmeKLZtDV7WmU011DMtcuIuZbE-mmjvUFhPHmjXPaxX2-PP7r99-fB82TtGOZoDkqLhaYxATBCimRUKaTyDLsqIgsgKEgsBz8Mgw7cGROlPbVv3FUJHV_KUB-vJB2d4SyQdlvo9WOiv_z0GJDsr8oMh_StQ4ViPtWh_vfTlR8d7mJfixUrupxJTmZMAwZVl2_p3ERDmDSiZgFHY0VkavusLZeR64ReDm6zgoJNqKCXL9wk0CiW1tk0Di-mK_JwhiX2yRQuIABCLPYQ93RRDArgd4MWCBBzkecND3u16v54ts2EoklJMWKnAohfq2G4toUrz9BX0PsMo&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJBHM583%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_1_title&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                            - link "Rated 4.8 out of 5 stars by 119 reviews. Go to review section." [ref=f4e278] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM2O0lAAhYMTFVHjhMWMYScLFphL2zsFWkwzaUstBWyhlNFh09y2tz8ZaEvvhY4uWLl1NYkLo3Hrc_gKrnwbo2NM_HIWJ_kWJzk1v3rz5dPPe_XHMuScsb1cmvxEv2hWuPZJiNPk2sXcvNg8P1uWZF2urP1ucLLv4dy5VE3VeaNevhYv-oqqm3P7IeR7nduwqzsLxavKmjPSbGNRP63dDzC5ollef7Q0bU21dNNYacPGh0qt-tu4iIb1B2iD3mVpJ0kbT4kHdmkSJjgABKPCj0GOIgy45l2cuobZhsQDNMYbHAA_W6-xT5MsBX9HgI-KgIAcJSnFBfCzlOKUwmeKLZtDV7WmU011DMtcuIuZbE-mmjvUFhPHmjXPaxX2-PP7r99-fB82TtGOZoDkqLhaYxATBCimRUKaTyDLsqIgsgKEgsBz8Mgw7cGROlPbVv3FUJHV_KUB-vJB2d4SyQdlvo9WOiv_z0GJDsr8oMh_StQ4ViPtWh_vfTlR8d7mJfixUrupxJTmZMAwZVl2_p3ERDmDSiZgFHY0VkavusLZeR64ReDm6zgoJNqKCXL9wk0CiW1tk0Di-mK_JwhiX2yRQuIABCLPYQ93RRDArgd4MWCBBzkecND3u16v54ts2EoklJMWKnAohfq2G4toUrz9BX0PsMo&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJBHM583%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_1_rating&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c#customerReviews
+                              - generic [ref=f4e279]:
+                                - generic [ref=f4e280]: "4.8"
+                                - generic [ref=f4e281]: 4.8 out of 5 stars.
+                                - generic [ref=f4e283]: (119)
+                            - link "₹2,29,990.00" [ref=f4e285] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM2O0lAAhYMTFVHjhMWMYScLFphL2zsFWkwzaUstBWyhlNFh09y2tz8ZaEvvhY4uWLl1NYkLo3Hrc_gKrnwbo2NM_HIWJ_kWJzk1v3rz5dPPe_XHMuScsb1cmvxEv2hWuPZJiNPk2sXcvNg8P1uWZF2urP1ucLLv4dy5VE3VeaNevhYv-oqqm3P7IeR7nduwqzsLxavKmjPSbGNRP63dDzC5ollef7Q0bU21dNNYacPGh0qt-tu4iIb1B2iD3mVpJ0kbT4kHdmkSJjgABKPCj0GOIgy45l2cuobZhsQDNMYbHAA_W6-xT5MsBX9HgI-KgIAcJSnFBfCzlOKUwmeKLZtDV7WmU011DMtcuIuZbE-mmjvUFhPHmjXPaxX2-PP7r99-fB82TtGOZoDkqLhaYxATBCimRUKaTyDLsqIgsgKEgsBz8Mgw7cGROlPbVv3FUJHV_KUB-vJB2d4SyQdlvo9WOiv_z0GJDsr8oMh_StQ4ViPtWh_vfTlR8d7mJfixUrupxJTmZMAwZVl2_p3ERDmDSiZgFHY0VkavusLZeR64ReDm6zgoJNqKCXL9wk0CiW1tk0Di-mK_JwhiX2yRQuIABCLPYQ93RRDArgd4MWCBBzkecND3u16v54ts2EoklJMWKnAohfq2G4toUrz9BX0PsMo&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJBHM583%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_1_price&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                              - generic [ref=f4e287]:
+                                - generic [ref=f4e288]: ₹2,29,990.00
+                                - generic [aria-hidden] [ref=f4e289]:
+                                  - text: ₹
+                                  - generic [ref=f4e290]:
+                                    - text: 2,29,990
+                                    - generic [ref=f4e291]: .
+                                  - text: "00"
+                            - generic [ref=f4e292]: "M.R.P: ₹2,39,900.00"
+                      - listitem [ref=f4e295]:
+                        - generic [ref=f4e297]:
+                          - link [aria-hidden] [ref=f4e298] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkL1u01AAhRUqIAQQVYYWZSNDhqAb_9Rx7CCrsh3jOInsxHZKm8W6tq9_1MR2fG_iwpCJlakSAwKx8hy8AhNvg6AIiU9nONI3HOk0gvrtl08_HzSfyizjTuzl0uSm-kW7xnRPIpSlNx5iFuXm5dmywutqZe13w5M9jwr3SjVV91K9eiNeDBRVNxf2Y5bje3ehV_ccxa_LmjvWbMNpnjYehghfk7xoPlmatqZaummstFHrQ61R_208SKLmI7iB7_Ksl2at59gHuyyNUhQCjGAZJKCAMQJM-z7KPMPsstgHJEEbFIIgX69RQNI8A39HQADLEIMCphlBJQjyjKCMsC8UWzZHnmrNZprqGpbpeM5ctqczzRtpztS15u3zRo0-_vz-67cf30etU7gjOcAFLK_XCCQYAoJImeL2M5amaVEQaYFlBYFj2CPDtIdH6lztWs1XI0VWi9cGGMgHZXtHLB-UxT5e6bT8PwclPiiLgyL_KXHrWI21G32yD-RURXubk9iPtcZtLSGkwEOKqqqq9-8kKi4oWFEhpdDjicI7nDI-L0KvDL1inYSlRDoJhl5Qemko0Z1tGkrMQBzwgiAOxA4uJQacAZFjkI_6IgjZvg84MaSBzzIcYNgg6Ps8H4h01EklWOAOLFEkRfq2n4hwWr79BYS1sN0&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB6S4BH%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_2_bkgd&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                          - link [ref=f4e300] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkL1u01AAhRUqIAQQVYYWZSNDhqAb_9Rx7CCrsh3jOInsxHZKm8W6tq9_1MR2fG_iwpCJlakSAwKx8hy8AhNvg6AIiU9nONI3HOk0gvrtl08_HzSfyizjTuzl0uSm-kW7xnRPIpSlNx5iFuXm5dmywutqZe13w5M9jwr3SjVV91K9eiNeDBRVNxf2Y5bje3ehV_ccxa_LmjvWbMNpnjYehghfk7xoPlmatqZaummstFHrQ61R_208SKLmI7iB7_Ksl2at59gHuyyNUhQCjGAZJKCAMQJM-z7KPMPsstgHJEEbFIIgX69RQNI8A39HQADLEIMCphlBJQjyjKCMsC8UWzZHnmrNZprqGpbpeM5ctqczzRtpztS15u3zRo0-_vz-67cf30etU7gjOcAFLK_XCCQYAoJImeL2M5amaVEQaYFlBYFj2CPDtIdH6lztWs1XI0VWi9cGGMgHZXtHLB-UxT5e6bT8PwclPiiLgyL_KXHrWI21G32yD-RURXubk9iPtcZtLSGkwEOKqqqq9-8kKi4oWFEhpdDjicI7nDI-L0KvDL1inYSlRDoJhl5Qemko0Z1tGkrMQBzwgiAOxA4uJQacAZFjkI_6IgjZvg84MaSBzzIcYNgg6Ps8H4h01EklWOAOLFEkRfq2n4hwWr79BYS1sN0&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB6S4BH%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_2_img&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                            - img "iPhone 18 Pro (512 GB) - Burgundy | 15.93 cm (6.3″) Super Retina XDR Display with ProMotion, A20 Pro Chip, 48MP Fusion Main Camera with Variable Aperture" [ref=f4e303]
+                          - generic [ref=f4e305]:
+                            - link [aria-hidden] [ref=f4e306] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkL1u01AAhRUqIAQQVYYWZSNDhqAb_9Rx7CCrsh3jOInsxHZKm8W6tq9_1MR2fG_iwpCJlakSAwKx8hy8AhNvg6AIiU9nONI3HOk0gvrtl08_HzSfyizjTuzl0uSm-kW7xnRPIpSlNx5iFuXm5dmywutqZe13w5M9jwr3SjVV91K9eiNeDBRVNxf2Y5bje3ehV_ccxa_LmjvWbMNpnjYehghfk7xoPlmatqZaummstFHrQ61R_208SKLmI7iB7_Ksl2at59gHuyyNUhQCjGAZJKCAMQJM-z7KPMPsstgHJEEbFIIgX69RQNI8A39HQADLEIMCphlBJQjyjKCMsC8UWzZHnmrNZprqGpbpeM5ctqczzRtpztS15u3zRo0-_vz-67cf30etU7gjOcAFLK_XCCQYAoJImeL2M5amaVEQaYFlBYFj2CPDtIdH6lztWs1XI0VWi9cGGMgHZXtHLB-UxT5e6bT8PwclPiiLgyL_KXHrWI21G32yD-RURXubk9iPtcZtLSGkwEOKqqqq9-8kKi4oWFEhpdDjicI7nDI-L0KvDL1inYSlRDoJhl5Qemko0Z1tGkrMQBzwgiAOxA4uJQacAZFjkI_6IgjZvg84MaSBzzIcYNgg6Ps8H4h01EklWOAOLFEkRfq2n4hwWr79BYS1sN0&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB6S4BH%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_2_bkgd&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                            - link "iPhone 18 Pro (512 GB) - Burgundy | 15.93 cm (6.3″) Super Retina XDR Display with ProMotion, A20 Pro Chip, 48MP Fusion Main Camera with Variable Aperture" [ref=f4e309] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkL1u01AAhRUqIAQQVYYWZSNDhqAb_9Rx7CCrsh3jOInsxHZKm8W6tq9_1MR2fG_iwpCJlakSAwKx8hy8AhNvg6AIiU9nONI3HOk0gvrtl08_HzSfyizjTuzl0uSm-kW7xnRPIpSlNx5iFuXm5dmywutqZe13w5M9jwr3SjVV91K9eiNeDBRVNxf2Y5bje3ehV_ccxa_LmjvWbMNpnjYehghfk7xoPlmatqZaummstFHrQ61R_208SKLmI7iB7_Ksl2at59gHuyyNUhQCjGAZJKCAMQJM-z7KPMPsstgHJEEbFIIgX69RQNI8A39HQADLEIMCphlBJQjyjKCMsC8UWzZHnmrNZprqGpbpeM5ctqczzRtpztS15u3zRo0-_vz-67cf30etU7gjOcAFLK_XCCQYAoJImeL2M5amaVEQaYFlBYFj2CPDtIdH6lztWs1XI0VWi9cGGMgHZXtHLB-UxT5e6bT8PwclPiiLgyL_KXHrWI21G32yD-RURXubk9iPtcZtLSGkwEOKqqqq9-8kKi4oWFEhpdDjicI7nDI-L0KvDL1inYSlRDoJhl5Qemko0Z1tGkrMQBzwgiAOxA4uJQacAZFjkI_6IgjZvg84MaSBzzIcYNgg6Ps8H4h01EklWOAOLFEkRfq2n4hwWr79BYS1sN0&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB6S4BH%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_2_title&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                            - link "Rated 4.8 out of 5 stars by 119 reviews. Go to review section." [ref=f4e312] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkL1u01AAhRUqIAQQVYYWZSNDhqAb_9Rx7CCrsh3jOInsxHZKm8W6tq9_1MR2fG_iwpCJlakSAwKx8hy8AhNvg6AIiU9nONI3HOk0gvrtl08_HzSfyizjTuzl0uSm-kW7xnRPIpSlNx5iFuXm5dmywutqZe13w5M9jwr3SjVV91K9eiNeDBRVNxf2Y5bje3ehV_ccxa_LmjvWbMNpnjYehghfk7xoPlmatqZaummstFHrQ61R_208SKLmI7iB7_Ksl2at59gHuyyNUhQCjGAZJKCAMQJM-z7KPMPsstgHJEEbFIIgX69RQNI8A39HQADLEIMCphlBJQjyjKCMsC8UWzZHnmrNZprqGpbpeM5ctqczzRtpztS15u3zRo0-_vz-67cf30etU7gjOcAFLK_XCCQYAoJImeL2M5amaVEQaYFlBYFj2CPDtIdH6lztWs1XI0VWi9cGGMgHZXtHLB-UxT5e6bT8PwclPiiLgyL_KXHrWI21G32yD-RURXubk9iPtcZtLSGkwEOKqqqq9-8kKi4oWFEhpdDjicI7nDI-L0KvDL1inYSlRDoJhl5Qemko0Z1tGkrMQBzwgiAOxA4uJQacAZFjkI_6IgjZvg84MaSBzzIcYNgg6Ps8H4h01EklWOAOLFEkRfq2n4hwWr79BYS1sN0&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB6S4BH%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_2_rating&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c#customerReviews
+                              - generic [ref=f4e313]:
+                                - generic [ref=f4e314]: "4.8"
+                                - generic [ref=f4e315]: 4.8 out of 5 stars.
+                                - generic [ref=f4e317]: (119)
+                            - link "₹1,85,990.00" [ref=f4e319] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkL1u01AAhRUqIAQQVYYWZSNDhqAb_9Rx7CCrsh3jOInsxHZKm8W6tq9_1MR2fG_iwpCJlakSAwKx8hy8AhNvg6AIiU9nONI3HOk0gvrtl08_HzSfyizjTuzl0uSm-kW7xnRPIpSlNx5iFuXm5dmywutqZe13w5M9jwr3SjVV91K9eiNeDBRVNxf2Y5bje3ehV_ccxa_LmjvWbMNpnjYehghfk7xoPlmatqZaummstFHrQ61R_208SKLmI7iB7_Ksl2at59gHuyyNUhQCjGAZJKCAMQJM-z7KPMPsstgHJEEbFIIgX69RQNI8A39HQADLEIMCphlBJQjyjKCMsC8UWzZHnmrNZprqGpbpeM5ctqczzRtpztS15u3zRo0-_vz-67cf30etU7gjOcAFLK_XCCQYAoJImeL2M5amaVEQaYFlBYFj2CPDtIdH6lztWs1XI0VWi9cGGMgHZXtHLB-UxT5e6bT8PwclPiiLgyL_KXHrWI21G32yD-RURXubk9iPtcZtLSGkwEOKqqqq9-8kKi4oWFEhpdDjicI7nDI-L0KvDL1inYSlRDoJhl5Qemko0Z1tGkrMQBzwgiAOxA4uJQacAZFjkI_6IgjZvg84MaSBzzIcYNgg6Ps8H4h01EklWOAOLFEkRfq2n4hwWr79BYS1sN0&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB6S4BH%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_2_price&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                              - generic [ref=f4e321]:
+                                - generic [ref=f4e322]: ₹1,85,990.00
+                                - generic [aria-hidden] [ref=f4e323]:
+                                  - text: ₹
+                                  - generic [ref=f4e324]:
+                                    - text: 1,85,990
+                                    - generic [ref=f4e325]: .
+                                  - text: "00"
+                            - generic [ref=f4e326]: "M.R.P: ₹1,89,900.00"
+                      - listitem [ref=f4e329]:
+                        - generic [ref=f4e331]:
+                          - link [aria-hidden] [ref=f4e332] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM2O0lAAhYMTFVHjhMWMYScLFphLfyy0xTST9lJLAQuUMs6waW7b258MtKX3QkcXrNy6msSF0bj1OXwFV76N0TEmfjmLk3yLk5yaX7358unnvfpjleeckb1cWsLYOG9WuPZJiNPk2sXcvNg8f7EsybpcTfe7_sm-h3PnElrQuYCXb-RzUYOGNbcf8kKvcxt2dWeheVVVd4a6bS7qp7X7ASZXNMvrj5aWrcOpYZkrfdD4UKlVfxsX0bD-AG3QuyztJGnjKfHALk3CBAeAYFT4MchRhAHXvItT17TaPPEAjfEGB8DP1mvs0yRLwd8R4KMiICBHSUpxAfwspTil_DPNVq2BC6eTiQ4dc2ot3MVMtccT3R3oi7EznTXPahX2-PP7r99-fB80TtGOZoDkqLhaYxATBCimRUKaT3iWZWVJZiWelySB449My-4fwRlsT-svB5oK81cmENWDtr0lUg_afB-tDFb9n4MWHbT5QVP_lKhxDCP92hjtfTWBeG8LCv-xUrupxJTmpM8wZVl2_p3ERDmDSiZgNHY40uDFa3F4lgduEbj5Og4KhbZigly_cJNAYVvbJFA4URZ7kiSLcosUCgcEIAsc9nBXBgHf9YAgByzweE4AHO_7Xa_X82U2bCUKykkLFThUQmPbjWU0Lt7-ApLbsP4&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJBCXM7H%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-4-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_3_bkgd&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                          - link [ref=f4e334] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM2O0lAAhYMTFVHjhMWMYScLFphLfyy0xTST9lJLAQuUMs6waW7b258MtKX3QkcXrNy6msSF0bj1OXwFV76N0TEmfjmLk3yLk5yaX7358unnvfpjleeckb1cWsLYOG9WuPZJiNPk2sXcvNg8f7EsybpcTfe7_sm-h3PnElrQuYCXb-RzUYOGNbcf8kKvcxt2dWeheVVVd4a6bS7qp7X7ASZXNMvrj5aWrcOpYZkrfdD4UKlVfxsX0bD-AG3QuyztJGnjKfHALk3CBAeAYFT4MchRhAHXvItT17TaPPEAjfEGB8DP1mvs0yRLwd8R4KMiICBHSUpxAfwspTil_DPNVq2BC6eTiQ4dc2ot3MVMtccT3R3oi7EznTXPahX2-PP7r99-fB80TtGOZoDkqLhaYxATBCimRUKaT3iWZWVJZiWelySB449My-4fwRlsT-svB5oK81cmENWDtr0lUg_afB-tDFb9n4MWHbT5QVP_lKhxDCP92hjtfTWBeG8LCv-xUrupxJTmpM8wZVl2_p3ERDmDSiZgNHY40uDFa3F4lgduEbj5Og4KhbZigly_cJNAYVvbJFA4URZ7kiSLcosUCgcEIAsc9nBXBgHf9YAgByzweE4AHO_7Xa_X82U2bCUKykkLFThUQmPbjWU0Lt7-ApLbsP4&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJBCXM7H%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-4-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_3_img&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                            - img "iPhone 18 Pro (2 TB) - Glacier | 15.93 cm (6.3″) Super Retina XDR Display with ProMotion, A20 Pro Chip, 48MP Fusion Main Camera with Variable Aperture" [ref=f4e337]
+                          - generic [ref=f4e339]:
+                            - link [aria-hidden] [ref=f4e340] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM2O0lAAhYMTFVHjhMWMYScLFphLfyy0xTST9lJLAQuUMs6waW7b258MtKX3QkcXrNy6msSF0bj1OXwFV76N0TEmfjmLk3yLk5yaX7358unnvfpjleeckb1cWsLYOG9WuPZJiNPk2sXcvNg8f7EsybpcTfe7_sm-h3PnElrQuYCXb-RzUYOGNbcf8kKvcxt2dWeheVVVd4a6bS7qp7X7ASZXNMvrj5aWrcOpYZkrfdD4UKlVfxsX0bD-AG3QuyztJGnjKfHALk3CBAeAYFT4MchRhAHXvItT17TaPPEAjfEGB8DP1mvs0yRLwd8R4KMiICBHSUpxAfwspTil_DPNVq2BC6eTiQ4dc2ot3MVMtccT3R3oi7EznTXPahX2-PP7r99-fB80TtGOZoDkqLhaYxATBCimRUKaT3iWZWVJZiWelySB449My-4fwRlsT-svB5oK81cmENWDtr0lUg_afB-tDFb9n4MWHbT5QVP_lKhxDCP92hjtfTWBeG8LCv-xUrupxJTmpM8wZVl2_p3ERDmDSiZgNHY40uDFa3F4lgduEbj5Og4KhbZigly_cJNAYVvbJFA4URZ7kiSLcosUCgcEIAsc9nBXBgHf9YAgByzweE4AHO_7Xa_X82U2bCUKykkLFThUQmPbjWU0Lt7-ApLbsP4&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJBCXM7H%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-4-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_3_bkgd&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                            - link "iPhone 18 Pro (2 TB) - Glacier | 15.93 cm (6.3″) Super Retina XDR Display with ProMotion, A20 Pro Chip, 48MP Fusion Main Camera with Variable Aperture" [ref=f4e343] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM2O0lAAhYMTFVHjhMWMYScLFphLfyy0xTST9lJLAQuUMs6waW7b258MtKX3QkcXrNy6msSF0bj1OXwFV76N0TEmfjmLk3yLk5yaX7358unnvfpjleeckb1cWsLYOG9WuPZJiNPk2sXcvNg8f7EsybpcTfe7_sm-h3PnElrQuYCXb-RzUYOGNbcf8kKvcxt2dWeheVVVd4a6bS7qp7X7ASZXNMvrj5aWrcOpYZkrfdD4UKlVfxsX0bD-AG3QuyztJGnjKfHALk3CBAeAYFT4MchRhAHXvItT17TaPPEAjfEGB8DP1mvs0yRLwd8R4KMiICBHSUpxAfwspTil_DPNVq2BC6eTiQ4dc2ot3MVMtccT3R3oi7EznTXPahX2-PP7r99-fB80TtGOZoDkqLhaYxATBCimRUKaT3iWZWVJZiWelySB449My-4fwRlsT-svB5oK81cmENWDtr0lUg_afB-tDFb9n4MWHbT5QVP_lKhxDCP92hjtfTWBeG8LCv-xUrupxJTmpM8wZVl2_p3ERDmDSiZgNHY40uDFa3F4lgduEbj5Og4KhbZigly_cJNAYVvbJFA4URZ7kiSLcosUCgcEIAsc9nBXBgHf9YAgByzweE4AHO_7Xa_X82U2bCUKykkLFThUQmPbjWU0Lt7-ApLbsP4&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJBCXM7H%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-4-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_3_title&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                            - link "Rated 4.8 out of 5 stars by 119 reviews. Go to review section." [ref=f4e346] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM2O0lAAhYMTFVHjhMWMYScLFphLfyy0xTST9lJLAQuUMs6waW7b258MtKX3QkcXrNy6msSF0bj1OXwFV76N0TEmfjmLk3yLk5yaX7358unnvfpjleeckb1cWsLYOG9WuPZJiNPk2sXcvNg8f7EsybpcTfe7_sm-h3PnElrQuYCXb-RzUYOGNbcf8kKvcxt2dWeheVVVd4a6bS7qp7X7ASZXNMvrj5aWrcOpYZkrfdD4UKlVfxsX0bD-AG3QuyztJGnjKfHALk3CBAeAYFT4MchRhAHXvItT17TaPPEAjfEGB8DP1mvs0yRLwd8R4KMiICBHSUpxAfwspTil_DPNVq2BC6eTiQ4dc2ot3MVMtccT3R3oi7EznTXPahX2-PP7r99-fB80TtGOZoDkqLhaYxATBCimRUKaT3iWZWVJZiWelySB449My-4fwRlsT-svB5oK81cmENWDtr0lUg_afB-tDFb9n4MWHbT5QVP_lKhxDCP92hjtfTWBeG8LCv-xUrupxJTmpM8wZVl2_p3ERDmDSiZgNHY40uDFa3F4lgduEbj5Og4KhbZigly_cJNAYVvbJFA4URZ7kiSLcosUCgcEIAsc9nBXBgHf9YAgByzweE4AHO_7Xa_X82U2bCUKykkLFThUQmPbjWU0Lt7-ApLbsP4&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJBCXM7H%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-4-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_3_rating&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c#customerReviews
+                              - generic [ref=f4e347]:
+                                - generic [ref=f4e348]: "4.8"
+                                - generic [ref=f4e349]: 4.8 out of 5 stars.
+                                - generic [ref=f4e351]: (119)
+                            - link "₹3,00,990.00" [ref=f4e353] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM2O0lAAhYMTFVHjhMWMYScLFphLfyy0xTST9lJLAQuUMs6waW7b258MtKX3QkcXrNy6msSF0bj1OXwFV76N0TEmfjmLk3yLk5yaX7358unnvfpjleeckb1cWsLYOG9WuPZJiNPk2sXcvNg8f7EsybpcTfe7_sm-h3PnElrQuYCXb-RzUYOGNbcf8kKvcxt2dWeheVVVd4a6bS7qp7X7ASZXNMvrj5aWrcOpYZkrfdD4UKlVfxsX0bD-AG3QuyztJGnjKfHALk3CBAeAYFT4MchRhAHXvItT17TaPPEAjfEGB8DP1mvs0yRLwd8R4KMiICBHSUpxAfwspTil_DPNVq2BC6eTiQ4dc2ot3MVMtccT3R3oi7EznTXPahX2-PP7r99-fB80TtGOZoDkqLhaYxATBCimRUKaT3iWZWVJZiWelySB449My-4fwRlsT-svB5oK81cmENWDtr0lUg_afB-tDFb9n4MWHbT5QVP_lKhxDCP92hjtfTWBeG8LCv-xUrupxJTmpM8wZVl2_p3ERDmDSiZgNHY40uDFa3F4lgduEbj5Og4KhbZigly_cJNAYVvbJFA4URZ7kiSLcosUCgcEIAsc9nBXBgHf9YAgByzweE4AHO_7Xa_X82U2bCUKykkLFThUQmPbjWU0Lt7-ApLbsP4&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJBCXM7H%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-4-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_3_price&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                              - generic [ref=f4e355]:
+                                - generic [ref=f4e356]: ₹3,00,990.00
+                                - generic [aria-hidden] [ref=f4e357]:
+                                  - text: ₹
+                                  - generic [ref=f4e358]:
+                                    - text: 3,00,990
+                                    - generic [ref=f4e359]: .
+                                  - text: "00"
+                            - generic [ref=f4e360]: "M.R.P: ₹3,14,900.00"
+                      - listitem [ref=f4e363]:
+                        - generic [ref=f4e365]:
+                          - link [aria-hidden] [ref=f4e366] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM2O0lAAhYMTFVHjhMWMYScLFphLfyy0xTST9lJLgbRQYBQ2zW17-5OBtvRe6OiClVtXk7gwGrc-h6_gyrcxOsbEL2dxkm9xklPzqzdfPv28V3-s8txi5CyXljA2LpsVrn0W4jS5djE3K7bPXyxLsinX9mHfPzv0cL5YQQsu3sDVa_lS1KBhzZyHvNDr3IZd35lrXlXVF0PdMef189r9AJMrmuX1R0vL0aFtWOZaHzQ-VGrV38ZFNKw_QFv0Lks7Sdp4SjywT5MwwQEgGBV-DHIUYcA17-LUNa02TzxAY7zFAfCzzQb7NMlS8HcE-KgICMhRklJcAD9LKU4p_0xzVGvgQnsy0eHCtK25O5-qzniiuwN9Pl7Y0-ZFrcKefn7_9duP74PGOdrTDJAcFVcbDGKCAMW0SEjzCc-yrCzJrMTzkiRw_IlpOf0TOIVtu_5yoKkwf2UCUT1qu1si9ajNDtHaYNX_OWrRUZsdNfVPiRqnMNKvjdHBVxOID46g8B8rtZtKTGlO-gxTlmXn30lMlDOoZAJGY4cjTRSHwuoiD9wicPNNHBQKbcUEuX7hJoHCtnZJoHCiLPYkSRblFikUDnSBLHDYw10ZBHzXA4IcsMDjOQFwvO93vV7Pl9mwlSgoJy1U4FAJjV03ltG4ePsLg0ew2w&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB77H4Y%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-5-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_4_bkgd&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                          - link [ref=f4e368] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM2O0lAAhYMTFVHjhMWMYScLFphLfyy0xTST9lJLgbRQYBQ2zW17-5OBtvRe6OiClVtXk7gwGrc-h6_gyrcxOsbEL2dxkm9xklPzqzdfPv28V3-s8txi5CyXljA2LpsVrn0W4jS5djE3K7bPXyxLsinX9mHfPzv0cL5YQQsu3sDVa_lS1KBhzZyHvNDr3IZd35lrXlXVF0PdMef189r9AJMrmuX1R0vL0aFtWOZaHzQ-VGrV38ZFNKw_QFv0Lks7Sdp4SjywT5MwwQEgGBV-DHIUYcA17-LUNa02TzxAY7zFAfCzzQb7NMlS8HcE-KgICMhRklJcAD9LKU4p_0xzVGvgQnsy0eHCtK25O5-qzniiuwN9Pl7Y0-ZFrcKefn7_9duP74PGOdrTDJAcFVcbDGKCAMW0SEjzCc-yrCzJrMTzkiRw_IlpOf0TOIVtu_5yoKkwf2UCUT1qu1si9ajNDtHaYNX_OWrRUZsdNfVPiRqnMNKvjdHBVxOID46g8B8rtZtKTGlO-gxTlmXn30lMlDOoZAJGY4cjTRSHwuoiD9wicPNNHBQKbcUEuX7hJoHCtnZJoHCiLPYkSRblFikUDnSBLHDYw10ZBHzXA4IcsMDjOQFwvO93vV7Pl9mwlSgoJy1U4FAJjV03ltG4ePsLg0ew2w&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB77H4Y%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-5-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_4_img&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                            - img "iPhone 18 Pro (512 GB) - Black | 15.93 cm (6.3″) Super Retina XDR Display with ProMotion, A20 Pro Chip, 48MP Fusion Main Camera with Variable Aperture" [ref=f4e371]
+                          - generic [ref=f4e373]:
+                            - link [aria-hidden] [ref=f4e374] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM2O0lAAhYMTFVHjhMWMYScLFphLfyy0xTST9lJLgbRQYBQ2zW17-5OBtvRe6OiClVtXk7gwGrc-h6_gyrcxOsbEL2dxkm9xklPzqzdfPv28V3-s8txi5CyXljA2LpsVrn0W4jS5djE3K7bPXyxLsinX9mHfPzv0cL5YQQsu3sDVa_lS1KBhzZyHvNDr3IZd35lrXlXVF0PdMef189r9AJMrmuX1R0vL0aFtWOZaHzQ-VGrV38ZFNKw_QFv0Lks7Sdp4SjywT5MwwQEgGBV-DHIUYcA17-LUNa02TzxAY7zFAfCzzQb7NMlS8HcE-KgICMhRklJcAD9LKU4p_0xzVGvgQnsy0eHCtK25O5-qzniiuwN9Pl7Y0-ZFrcKefn7_9duP74PGOdrTDJAcFVcbDGKCAMW0SEjzCc-yrCzJrMTzkiRw_IlpOf0TOIVtu_5yoKkwf2UCUT1qu1si9ajNDtHaYNX_OWrRUZsdNfVPiRqnMNKvjdHBVxOID46g8B8rtZtKTGlO-gxTlmXn30lMlDOoZAJGY4cjTRSHwuoiD9wicPNNHBQKbcUEuX7hJoHCtnZJoHCiLPYkSRblFikUDnSBLHDYw10ZBHzXA4IcsMDjOQFwvO93vV7Pl9mwlSgoJy1U4FAJjV03ltG4ePsLg0ew2w&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB77H4Y%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-5-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_4_bkgd&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                            - link "iPhone 18 Pro (512 GB) - Black | 15.93 cm (6.3″) Super Retina XDR Display with ProMotion, A20 Pro Chip, 48MP Fusion Main Camera with Variable Aperture" [ref=f4e377] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM2O0lAAhYMTFVHjhMWMYScLFphLfyy0xTST9lJLgbRQYBQ2zW17-5OBtvRe6OiClVtXk7gwGrc-h6_gyrcxOsbEL2dxkm9xklPzqzdfPv28V3-s8txi5CyXljA2LpsVrn0W4jS5djE3K7bPXyxLsinX9mHfPzv0cL5YQQsu3sDVa_lS1KBhzZyHvNDr3IZd35lrXlXVF0PdMef189r9AJMrmuX1R0vL0aFtWOZaHzQ-VGrV38ZFNKw_QFv0Lks7Sdp4SjywT5MwwQEgGBV-DHIUYcA17-LUNa02TzxAY7zFAfCzzQb7NMlS8HcE-KgICMhRklJcAD9LKU4p_0xzVGvgQnsy0eHCtK25O5-qzniiuwN9Pl7Y0-ZFrcKefn7_9duP74PGOdrTDJAcFVcbDGKCAMW0SEjzCc-yrCzJrMTzkiRw_IlpOf0TOIVtu_5yoKkwf2UCUT1qu1si9ajNDtHaYNX_OWrRUZsdNfVPiRqnMNKvjdHBVxOID46g8B8rtZtKTGlO-gxTlmXn30lMlDOoZAJGY4cjTRSHwuoiD9wicPNNHBQKbcUEuX7hJoHCtnZJoHCiLPYkSRblFikUDnSBLHDYw10ZBHzXA4IcsMDjOQFwvO93vV7Pl9mwlSgoJy1U4FAJjV03ltG4ePsLg0ew2w&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB77H4Y%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-5-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_4_title&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                            - link "Rated 4.8 out of 5 stars by 119 reviews. Go to review section." [ref=f4e380] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM2O0lAAhYMTFVHjhMWMYScLFphLfyy0xTST9lJLgbRQYBQ2zW17-5OBtvRe6OiClVtXk7gwGrc-h6_gyrcxOsbEL2dxkm9xklPzqzdfPv28V3-s8txi5CyXljA2LpsVrn0W4jS5djE3K7bPXyxLsinX9mHfPzv0cL5YQQsu3sDVa_lS1KBhzZyHvNDr3IZd35lrXlXVF0PdMef189r9AJMrmuX1R0vL0aFtWOZaHzQ-VGrV38ZFNKw_QFv0Lks7Sdp4SjywT5MwwQEgGBV-DHIUYcA17-LUNa02TzxAY7zFAfCzzQb7NMlS8HcE-KgICMhRklJcAD9LKU4p_0xzVGvgQnsy0eHCtK25O5-qzniiuwN9Pl7Y0-ZFrcKefn7_9duP74PGOdrTDJAcFVcbDGKCAMW0SEjzCc-yrCzJrMTzkiRw_IlpOf0TOIVtu_5yoKkwf2UCUT1qu1si9ajNDtHaYNX_OWrRUZsdNfVPiRqnMNKvjdHBVxOID46g8B8rtZtKTGlO-gxTlmXn30lMlDOoZAJGY4cjTRSHwuoiD9wicPNNHBQKbcUEuX7hJoHCtnZJoHCiLPYkSRblFikUDnSBLHDYw10ZBHzXA4IcsMDjOQFwvO93vV7Pl9mwlSgoJy1U4FAJjV03ltG4ePsLg0ew2w&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB77H4Y%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-5-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_4_rating&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c#customerReviews
+                              - generic [ref=f4e381]:
+                                - generic [ref=f4e382]: "4.8"
+                                - generic [ref=f4e383]: 4.8 out of 5 stars.
+                                - generic [ref=f4e385]: (119)
+                            - link "₹1,84,490.00" [ref=f4e387] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM2O0lAAhYMTFVHjhMWMYScLFphLfyy0xTST9lJLgbRQYBQ2zW17-5OBtvRe6OiClVtXk7gwGrc-h6_gyrcxOsbEL2dxkm9xklPzqzdfPv28V3-s8txi5CyXljA2LpsVrn0W4jS5djE3K7bPXyxLsinX9mHfPzv0cL5YQQsu3sDVa_lS1KBhzZyHvNDr3IZd35lrXlXVF0PdMef189r9AJMrmuX1R0vL0aFtWOZaHzQ-VGrV38ZFNKw_QFv0Lks7Sdp4SjywT5MwwQEgGBV-DHIUYcA17-LUNa02TzxAY7zFAfCzzQb7NMlS8HcE-KgICMhRklJcAD9LKU4p_0xzVGvgQnsy0eHCtK25O5-qzniiuwN9Pl7Y0-ZFrcKefn7_9duP74PGOdrTDJAcFVcbDGKCAMW0SEjzCc-yrCzJrMTzkiRw_IlpOf0TOIVtu_5yoKkwf2UCUT1qu1si9ajNDtHaYNX_OWrRUZsdNfVPiRqnMNKvjdHBVxOID46g8B8rtZtKTGlO-gxTlmXn30lMlDOoZAJGY4cjTRSHwuoiD9wicPNNHBQKbcUEuX7hJoHCtnZJoHCiLPYkSRblFikUDnSBLHDYw10ZBHzXA4IcsMDjOQFwvO93vV7Pl9mwlSgoJy1U4FAJjV03ltG4ePsLg0ew2w&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB77H4Y%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-5-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_4_price&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                              - generic [ref=f4e389]:
+                                - generic [ref=f4e390]: ₹1,84,490.00
+                                - generic [aria-hidden] [ref=f4e391]:
+                                  - text: ₹
+                                  - generic [ref=f4e392]:
+                                    - text: 1,84,490
+                                    - generic [ref=f4e393]: .
+                                  - text: "00"
+                            - generic [ref=f4e394]: "M.R.P: ₹1,89,900.00"
+                      - listitem [ref=f4e397]:
+                        - generic [ref=f4e399]:
+                          - link [aria-hidden] [ref=f4e400] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM2O0lAAhYMTFVHjhMWMYScLFphL22spLaaZtKWWAmmh_OiwaW7b258MtKX3QkcXrNy6msSF0bj1OXwFV76N0TEmfjmLk3yLk5yaX7358unnvfpjBXKLkbNcWvzYWDUrXPssxGly7WJuVmyfv1iWZFOu7cO-f3YQcL641Cxt8Ua7fC2teqpmWDPnIeSFzm3Y9Z256lUVfTHUHXNeP6_dDzC5ollef7S0HF2zDctc64PGh0qt-tu4iIb1B2iL3mVpJ0kbT4kH9mkSJjgABKPCj0GOIgy45l2cuqbVhsQDNMZbHAA_22ywT5MsBX9HgI-KgIAcJSnFBfCzlOKUwmeqo1gDV7MnE11bmLY1d-dTxRlPdHegz8cLe9q8qFXY08_vv3778X3QOEd7mgGSo-Jqg0FMEKCYFglpPoEsy0qixIoQiiLPwRPTcvon2lRr2_WXA1XR8lcm6ClHdXdLpBzV2SFaG6zyP0c1Oqqzo6r8KVHjVIv0a2N08JVEwweHl-HHSu2mElOakz7DlGXZ-XcSE-UMKpmAUdnhSIWjyXB1kQduEbj5Jg4KmbZigly_cJNAZlu7JJC5ntQTRFHqSS1SyBwQgMRz2MNdCQSw6wFeCljgQY4HHPT9ricIvsSGrURGOWmhAodyaOy6sYTGxdtfkoiw_w&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB2JLHV%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-6-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_5_bkgd&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                          - link [ref=f4e402] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM2O0lAAhYMTFVHjhMWMYScLFphL22spLaaZtKWWAmmh_OiwaW7b258MtKX3QkcXrNy6msSF0bj1OXwFV76N0TEmfjmLk3yLk5yaX7358unnvfpjBXKLkbNcWvzYWDUrXPssxGly7WJuVmyfv1iWZFOu7cO-f3YQcL641Cxt8Ua7fC2teqpmWDPnIeSFzm3Y9Z256lUVfTHUHXNeP6_dDzC5ollef7S0HF2zDctc64PGh0qt-tu4iIb1B2iL3mVpJ0kbT4kH9mkSJjgABKPCj0GOIgy45l2cuqbVhsQDNMZbHAA_22ywT5MsBX9HgI-KgIAcJSnFBfCzlOKUwmeqo1gDV7MnE11bmLY1d-dTxRlPdHegz8cLe9q8qFXY08_vv3778X3QOEd7mgGSo-Jqg0FMEKCYFglpPoEsy0qixIoQiiLPwRPTcvon2lRr2_WXA1XR8lcm6ClHdXdLpBzV2SFaG6zyP0c1Oqqzo6r8KVHjVIv0a2N08JVEwweHl-HHSu2mElOakz7DlGXZ-XcSE-UMKpmAUdnhSIWjyXB1kQduEbj5Jg4KmbZigly_cJNAZlu7JJC5ntQTRFHqSS1SyBwQgMRz2MNdCQSw6wFeCljgQY4HHPT9ricIvsSGrURGOWmhAodyaOy6sYTGxdtfkoiw_w&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB2JLHV%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-6-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_5_img&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                            - img "iPhone 18 Pro (2 TB) - Silver | 15.93 cm (6.3″) Super Retina XDR Display with ProMotion, A20 Pro Chip, 48MP Fusion Main Camera with Variable Aperture" [ref=f4e405]
+                          - generic [ref=f4e407]:
+                            - link [aria-hidden] [ref=f4e408] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM2O0lAAhYMTFVHjhMWMYScLFphL22spLaaZtKWWAmmh_OiwaW7b258MtKX3QkcXrNy6msSF0bj1OXwFV76N0TEmfjmLk3yLk5yaX7358unnvfpjBXKLkbNcWvzYWDUrXPssxGly7WJuVmyfv1iWZFOu7cO-f3YQcL641Cxt8Ua7fC2teqpmWDPnIeSFzm3Y9Z256lUVfTHUHXNeP6_dDzC5ollef7S0HF2zDctc64PGh0qt-tu4iIb1B2iL3mVpJ0kbT4kH9mkSJjgABKPCj0GOIgy45l2cuqbVhsQDNMZbHAA_22ywT5MsBX9HgI-KgIAcJSnFBfCzlOKUwmeqo1gDV7MnE11bmLY1d-dTxRlPdHegz8cLe9q8qFXY08_vv3778X3QOEd7mgGSo-Jqg0FMEKCYFglpPoEsy0qixIoQiiLPwRPTcvon2lRr2_WXA1XR8lcm6ClHdXdLpBzV2SFaG6zyP0c1Oqqzo6r8KVHjVIv0a2N08JVEwweHl-HHSu2mElOakz7DlGXZ-XcSE-UMKpmAUdnhSIWjyXB1kQduEbj5Jg4KmbZigly_cJNAZlu7JJC5ntQTRFHqSS1SyBwQgMRz2MNdCQSw6wFeCljgQY4HHPT9ricIvsSGrURGOWmhAodyaOy6sYTGxdtfkoiw_w&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB2JLHV%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-6-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_5_bkgd&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                            - link "iPhone 18 Pro (2 TB) - Silver | 15.93 cm (6.3″) Super Retina XDR Display with ProMotion, A20 Pro Chip, 48MP Fusion Main Camera with Variable Aperture" [ref=f4e411] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM2O0lAAhYMTFVHjhMWMYScLFphL22spLaaZtKWWAmmh_OiwaW7b258MtKX3QkcXrNy6msSF0bj1OXwFV76N0TEmfjmLk3yLk5yaX7358unnvfpjBXKLkbNcWvzYWDUrXPssxGly7WJuVmyfv1iWZFOu7cO-f3YQcL641Cxt8Ua7fC2teqpmWDPnIeSFzm3Y9Z256lUVfTHUHXNeP6_dDzC5ollef7S0HF2zDctc64PGh0qt-tu4iIb1B2iL3mVpJ0kbT4kH9mkSJjgABKPCj0GOIgy45l2cuqbVhsQDNMZbHAA_22ywT5MsBX9HgI-KgIAcJSnFBfCzlOKUwmeqo1gDV7MnE11bmLY1d-dTxRlPdHegz8cLe9q8qFXY08_vv3778X3QOEd7mgGSo-Jqg0FMEKCYFglpPoEsy0qixIoQiiLPwRPTcvon2lRr2_WXA1XR8lcm6ClHdXdLpBzV2SFaG6zyP0c1Oqqzo6r8KVHjVIv0a2N08JVEwweHl-HHSu2mElOakz7DlGXZ-XcSE-UMKpmAUdnhSIWjyXB1kQduEbj5Jg4KmbZigly_cJNAZlu7JJC5ntQTRFHqSS1SyBwQgMRz2MNdCQSw6wFeCljgQY4HHPT9ricIvsSGrURGOWmhAodyaOy6sYTGxdtfkoiw_w&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB2JLHV%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-6-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_5_title&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                            - link "Rated 4.8 out of 5 stars by 119 reviews. Go to review section." [ref=f4e414] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM2O0lAAhYMTFVHjhMWMYScLFphL22spLaaZtKWWAmmh_OiwaW7b258MtKX3QkcXrNy6msSF0bj1OXwFV76N0TEmfjmLk3yLk5yaX7358unnvfpjBXKLkbNcWvzYWDUrXPssxGly7WJuVmyfv1iWZFOu7cO-f3YQcL641Cxt8Ua7fC2teqpmWDPnIeSFzm3Y9Z256lUVfTHUHXNeP6_dDzC5ollef7S0HF2zDctc64PGh0qt-tu4iIb1B2iL3mVpJ0kbT4kH9mkSJjgABKPCj0GOIgy45l2cuqbVhsQDNMZbHAA_22ywT5MsBX9HgI-KgIAcJSnFBfCzlOKUwmeqo1gDV7MnE11bmLY1d-dTxRlPdHegz8cLe9q8qFXY08_vv3778X3QOEd7mgGSo-Jqg0FMEKCYFglpPoEsy0qixIoQiiLPwRPTcvon2lRr2_WXA1XR8lcm6ClHdXdLpBzV2SFaG6zyP0c1Oqqzo6r8KVHjVIv0a2N08JVEwweHl-HHSu2mElOakz7DlGXZ-XcSE-UMKpmAUdnhSIWjyXB1kQduEbj5Jg4KmbZigly_cJNAZlu7JJC5ntQTRFHqSS1SyBwQgMRz2MNdCQSw6wFeCljgQY4HHPT9ricIvsSGrURGOWmhAodyaOy6sYTGxdtfkoiw_w&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB2JLHV%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-6-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_5_rating&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c#customerReviews
+                              - generic [ref=f4e415]:
+                                - generic [ref=f4e416]: "4.8"
+                                - generic [ref=f4e417]: 4.8 out of 5 stars.
+                                - generic [ref=f4e419]: (119)
+                            - link "₹3,00,990.00" [ref=f4e421] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM2O0lAAhYMTFVHjhMWMYScLFphL22spLaaZtKWWAmmh_OiwaW7b258MtKX3QkcXrNy6msSF0bj1OXwFV76N0TEmfjmLk3yLk5yaX7358unnvfpjBXKLkbNcWvzYWDUrXPssxGly7WJuVmyfv1iWZFOu7cO-f3YQcL641Cxt8Ua7fC2teqpmWDPnIeSFzm3Y9Z256lUVfTHUHXNeP6_dDzC5ollef7S0HF2zDctc64PGh0qt-tu4iIb1B2iL3mVpJ0kbT4kH9mkSJjgABKPCj0GOIgy45l2cuqbVhsQDNMZbHAA_22ywT5MsBX9HgI-KgIAcJSnFBfCzlOKUwmeqo1gDV7MnE11bmLY1d-dTxRlPdHegz8cLe9q8qFXY08_vv3778X3QOEd7mgGSo-Jqg0FMEKCYFglpPoEsy0qixIoQiiLPwRPTcvon2lRr2_WXA1XR8lcm6ClHdXdLpBzV2SFaG6zyP0c1Oqqzo6r8KVHjVIv0a2N08JVEwweHl-HHSu2mElOakz7DlGXZ-XcSE-UMKpmAUdnhSIWjyXB1kQduEbj5Jg4KmbZigly_cJNAZlu7JJC5ntQTRFHqSS1SyBwQgMRz2MNdCQSw6wFeCljgQY4HHPT9ricIvsSGrURGOWmhAodyaOy6sYTGxdtfkoiw_w&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB2JLHV%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-6-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_5_price&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                              - generic [ref=f4e423]:
+                                - generic [ref=f4e424]: ₹3,00,990.00
+                                - generic [aria-hidden] [ref=f4e425]:
+                                  - text: ₹
+                                  - generic [ref=f4e426]:
+                                    - text: 3,00,990
+                                    - generic [ref=f4e427]: .
+                                  - text: "00"
+                            - generic [ref=f4e428]: "M.R.P: ₹3,14,900.00"
+                      - listitem [ref=f4e431]:
+                        - generic [ref=f4e433]:
+                          - link [aria-hidden] [ref=f4e434] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkb1u01AAhRUqIAQQVYYWZSNDhqAb_-DEdpBV2Y7rOglO4jgtzWJd29c_amI7997EhSETK1MlBgRi5Tl4BSbeBpUiJD6d4UhnONI5taB68_Xzrwf1pyrPuUNnsbCFkXnerHDtowhl6bWHuBlev3y1KMmqXE522_7RrocK91K3dfetfnkhn4uabtoz5zEv9Dp3Ypf35ppfVQ33zHCsef249jBE5IrmRf3JwnYMfWLa1tIYND5WatXbxIM0qj-Ca_g-zzpp1nhOfLDN0ihFISAI4iABBYwR4Jr3UeZZdpsnPqAJWqMQBPlqhQKa5hn4WwICiEMCCphmFGEQ5BlFGeVfaI5qDzx9Mh4bumtN7Lk3n6rOaGx4A2M-cifT5kmtwh5--fDt-88fg8Yx3NIckALiqxUCCYGAIopT0nzGsywrSzIr8bwkCRx_YNlO_0Cf6u1J_fVAU_Xi1AKiutc2d8TqXpvt4qXJqv-z1-K9Nttr6h8TNw712Lg2h7tATXW0cwSF_1Sp3VQSSgvSZ5iyLDv_RmLigoElEzIaeza8veD0zUkRejj0ilUSYoW2EgK9AHtpqLCtTRoqnCiLPUmSRblFsMIBEcgCh3zUlUHId30gyCELfJ4TAMcHQdfv9QKZjVqpAgvSghhFSmRuuokMR_jdb5UdsQU&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJBCGNFM%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-7-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_6_bkgd&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                          - link [ref=f4e436] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkb1u01AAhRUqIAQQVYYWZSNDhqAb_-DEdpBV2Y7rOglO4jgtzWJd29c_amI7997EhSETK1MlBgRi5Tl4BSbeBpUiJD6d4UhnONI5taB68_Xzrwf1pyrPuUNnsbCFkXnerHDtowhl6bWHuBlev3y1KMmqXE522_7RrocK91K3dfetfnkhn4uabtoz5zEv9Dp3Ypf35ppfVQ33zHCsef249jBE5IrmRf3JwnYMfWLa1tIYND5WatXbxIM0qj-Ca_g-zzpp1nhOfLDN0ihFISAI4iABBYwR4Jr3UeZZdpsnPqAJWqMQBPlqhQKa5hn4WwICiEMCCphmFGEQ5BlFGeVfaI5qDzx9Mh4bumtN7Lk3n6rOaGx4A2M-cifT5kmtwh5--fDt-88fg8Yx3NIckALiqxUCCYGAIopT0nzGsywrSzIr8bwkCRx_YNlO_0Cf6u1J_fVAU_Xi1AKiutc2d8TqXpvt4qXJqv-z1-K9Nttr6h8TNw712Lg2h7tATXW0cwSF_1Sp3VQSSgvSZ5iyLDv_RmLigoElEzIaeza8veD0zUkRejj0ilUSYoW2EgK9AHtpqLCtTRoqnCiLPUmSRblFsMIBEcgCh3zUlUHId30gyCELfJ4TAMcHQdfv9QKZjVqpAgvSghhFSmRuuokMR_jdb5UdsQU&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJBCGNFM%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-7-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_6_img&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                            - img "iPhone 18 Pro (256 GB) - Silver | 15.93 cm (6.3″) Super Retina XDR Display with ProMotion, A20 Pro Chip, 48MP Fusion Main Camera with Variable Aperture" [ref=f4e439]
+                          - generic [ref=f4e441]:
+                            - link [aria-hidden] [ref=f4e442] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkb1u01AAhRUqIAQQVYYWZSNDhqAb_-DEdpBV2Y7rOglO4jgtzWJd29c_amI7997EhSETK1MlBgRi5Tl4BSbeBpUiJD6d4UhnONI5taB68_Xzrwf1pyrPuUNnsbCFkXnerHDtowhl6bWHuBlev3y1KMmqXE522_7RrocK91K3dfetfnkhn4uabtoz5zEv9Dp3Ypf35ppfVQ33zHCsef249jBE5IrmRf3JwnYMfWLa1tIYND5WatXbxIM0qj-Ca_g-zzpp1nhOfLDN0ihFISAI4iABBYwR4Jr3UeZZdpsnPqAJWqMQBPlqhQKa5hn4WwICiEMCCphmFGEQ5BlFGeVfaI5qDzx9Mh4bumtN7Lk3n6rOaGx4A2M-cifT5kmtwh5--fDt-88fg8Yx3NIckALiqxUCCYGAIopT0nzGsywrSzIr8bwkCRx_YNlO_0Cf6u1J_fVAU_Xi1AKiutc2d8TqXpvt4qXJqv-z1-K9Nttr6h8TNw712Lg2h7tATXW0cwSF_1Sp3VQSSgvSZ5iyLDv_RmLigoElEzIaeza8veD0zUkRejj0ilUSYoW2EgK9AHtpqLCtTRoqnCiLPUmSRblFsMIBEcgCh3zUlUHId30gyCELfJ4TAMcHQdfv9QKZjVqpAgvSghhFSmRuuokMR_jdb5UdsQU&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJBCGNFM%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-7-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_6_bkgd&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                            - link "iPhone 18 Pro (256 GB) - Silver | 15.93 cm (6.3″) Super Retina XDR Display with ProMotion, A20 Pro Chip, 48MP Fusion Main Camera with Variable Aperture" [ref=f4e445] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkb1u01AAhRUqIAQQVYYWZSNDhqAb_-DEdpBV2Y7rOglO4jgtzWJd29c_amI7997EhSETK1MlBgRi5Tl4BSbeBpUiJD6d4UhnONI5taB68_Xzrwf1pyrPuUNnsbCFkXnerHDtowhl6bWHuBlev3y1KMmqXE522_7RrocK91K3dfetfnkhn4uabtoz5zEv9Dp3Ypf35ppfVQ33zHCsef249jBE5IrmRf3JwnYMfWLa1tIYND5WatXbxIM0qj-Ca_g-zzpp1nhOfLDN0ihFISAI4iABBYwR4Jr3UeZZdpsnPqAJWqMQBPlqhQKa5hn4WwICiEMCCphmFGEQ5BlFGeVfaI5qDzx9Mh4bumtN7Lk3n6rOaGx4A2M-cifT5kmtwh5--fDt-88fg8Yx3NIckALiqxUCCYGAIopT0nzGsywrSzIr8bwkCRx_YNlO_0Cf6u1J_fVAU_Xi1AKiutc2d8TqXpvt4qXJqv-z1-K9Nttr6h8TNw712Lg2h7tATXW0cwSF_1Sp3VQSSgvSZ5iyLDv_RmLigoElEzIaeza8veD0zUkRejj0ilUSYoW2EgK9AHtpqLCtTRoqnCiLPUmSRblFsMIBEcgCh3zUlUHId30gyCELfJ4TAMcHQdfv9QKZjVqpAgvSghhFSmRuuokMR_jdb5UdsQU&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJBCGNFM%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-7-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_6_title&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                            - link "Rated 4.8 out of 5 stars by 119 reviews. Go to review section." [ref=f4e448] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkb1u01AAhRUqIAQQVYYWZSNDhqAb_-DEdpBV2Y7rOglO4jgtzWJd29c_amI7997EhSETK1MlBgRi5Tl4BSbeBpUiJD6d4UhnONI5taB68_Xzrwf1pyrPuUNnsbCFkXnerHDtowhl6bWHuBlev3y1KMmqXE522_7RrocK91K3dfetfnkhn4uabtoz5zEv9Dp3Ypf35ppfVQ33zHCsef249jBE5IrmRf3JwnYMfWLa1tIYND5WatXbxIM0qj-Ca_g-zzpp1nhOfLDN0ihFISAI4iABBYwR4Jr3UeZZdpsnPqAJWqMQBPlqhQKa5hn4WwICiEMCCphmFGEQ5BlFGeVfaI5qDzx9Mh4bumtN7Lk3n6rOaGx4A2M-cifT5kmtwh5--fDt-88fg8Yx3NIckALiqxUCCYGAIopT0nzGsywrSzIr8bwkCRx_YNlO_0Cf6u1J_fVAU_Xi1AKiutc2d8TqXpvt4qXJqv-z1-K9Nttr6h8TNw712Lg2h7tATXW0cwSF_1Sp3VQSSgvSZ5iyLDv_RmLigoElEzIaeza8veD0zUkRejj0ilUSYoW2EgK9AHtpqLCtTRoqnCiLPUmSRblFsMIBEcgCh3zUlUHId30gyCELfJ4TAMcHQdfv9QKZjVqpAgvSghhFSmRuuokMR_jdb5UdsQU&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJBCGNFM%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-7-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_6_rating&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c#customerReviews
+                              - generic [ref=f4e449]:
+                                - generic [ref=f4e450]: "4.8"
+                                - generic [ref=f4e451]: 4.8 out of 5 stars.
+                                - generic [ref=f4e453]: (119)
+                            - link "₹1,59,900.00" [ref=f4e455] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkb1u01AAhRUqIAQQVYYWZSNDhqAb_-DEdpBV2Y7rOglO4jgtzWJd29c_amI7997EhSETK1MlBgRi5Tl4BSbeBpUiJD6d4UhnONI5taB68_Xzrwf1pyrPuUNnsbCFkXnerHDtowhl6bWHuBlev3y1KMmqXE522_7RrocK91K3dfetfnkhn4uabtoz5zEv9Dp3Ypf35ppfVQ33zHCsef249jBE5IrmRf3JwnYMfWLa1tIYND5WatXbxIM0qj-Ca_g-zzpp1nhOfLDN0ihFISAI4iABBYwR4Jr3UeZZdpsnPqAJWqMQBPlqhQKa5hn4WwICiEMCCphmFGEQ5BlFGeVfaI5qDzx9Mh4bumtN7Lk3n6rOaGx4A2M-cifT5kmtwh5--fDt-88fg8Yx3NIckALiqxUCCYGAIopT0nzGsywrSzIr8bwkCRx_YNlO_0Cf6u1J_fVAU_Xi1AKiutc2d8TqXpvt4qXJqv-z1-K9Nttr6h8TNw712Lg2h7tATXW0cwSF_1Sp3VQSSgvSZ5iyLDv_RmLigoElEzIaeza8veD0zUkRejj0ilUSYoW2EgK9AHtpqLCtTRoqnCiLPUmSRblFsMIBEcgCh3zUlUHId30gyCELfJ4TAMcHQdfv9QKZjVqpAgvSghhFSmRuuokMR_jdb5UdsQU&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJBCGNFM%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-7-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_6_price&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                              - generic [ref=f4e457]:
+                                - generic [ref=f4e458]: ₹1,59,900.00
+                                - generic [aria-hidden] [ref=f4e459]:
+                                  - text: ₹
+                                  - generic [ref=f4e460]:
+                                    - text: 1,59,900
+                                    - generic [ref=f4e461]: .
+                                  - text: "00"
+                            - generic [ref=f4e462]: "M.R.P: ₹1,64,900.00"
+                      - listitem [ref=f4e465]:
+                        - generic [ref=f4e467]:
+                          - link [aria-hidden] [ref=f4e468] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkDtv01AAhRUqoAQQVYYWZSNDhqAb2xcnsYOsyi9cJ5GdOE4fWaxr-_qhJrbjexMXhkysTJUYEIiV38FfYOLfIChC4tMZjvQNRzr14PD2y6efDxpPZci5I2exsPixcd6qcZ3jCGfpjYe5Wbl--WpRkVW1tHfb4fGujwv3SrVU91K9uhDPB4pqWDPnMeT73buwy3tzxT-UdfdMd8x546T-MMTkmuZF48nCcnTVNixzqWvND7X64W_jIRo1HqE1epdn3TRrPic-2GZplOIQEIzKIAEFijHgWvdx5plWBxIf0ASvcQiCfLXCAU3zDPwdAQEqQwIKlGYUlyDIM4ozCl8ojmxpnmpPJrrqmrY19-ZT2RlPdE_T52PXnrZO6zX26PP7r99-fNeaJ2hLc0AKVF6vMEgIAhTTMiWtZ5BlWVEQWQFCQeA5eGBazvBAnaodu_FaU2S1eGOCgbxXNnfE8l6Z7eKlwcr_s1fivTLbK_KfEjeP1Fi_MUa7QE5VvHN4CX6s1W9rCaUFGTJMVVXdfycxccGgigkZhT0bKT3tYqqcFqFXhl6xSsJSou2EIC8ovTSU2PYmDSVuIA76giAOxDYpJQ4IQOQ57OOeCELY8wEvhizwIccDDgZBz-_3A5GN2qmECtJGJY6kyNj0EhGNy7e_AJFosP0&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB5DWPB%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-8-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_7_bkgd&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                          - link [ref=f4e470] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkDtv01AAhRUqoAQQVYYWZSNDhqAb2xcnsYOsyi9cJ5GdOE4fWaxr-_qhJrbjexMXhkysTJUYEIiV38FfYOLfIChC4tMZjvQNRzr14PD2y6efDxpPZci5I2exsPixcd6qcZ3jCGfpjYe5Wbl--WpRkVW1tHfb4fGujwv3SrVU91K9uhDPB4pqWDPnMeT73buwy3tzxT-UdfdMd8x546T-MMTkmuZF48nCcnTVNixzqWvND7X64W_jIRo1HqE1epdn3TRrPic-2GZplOIQEIzKIAEFijHgWvdx5plWBxIf0ASvcQiCfLXCAU3zDPwdAQEqQwIKlGYUlyDIM4ozCl8ojmxpnmpPJrrqmrY19-ZT2RlPdE_T52PXnrZO6zX26PP7r99-fNeaJ2hLc0AKVF6vMEgIAhTTMiWtZ5BlWVEQWQFCQeA5eGBazvBAnaodu_FaU2S1eGOCgbxXNnfE8l6Z7eKlwcr_s1fivTLbK_KfEjeP1Fi_MUa7QE5VvHN4CX6s1W9rCaUFGTJMVVXdfycxccGgigkZhT0bKT3tYqqcFqFXhl6xSsJSou2EIC8ovTSU2PYmDSVuIA76giAOxDYpJQ4IQOQ57OOeCELY8wEvhizwIccDDgZBz-_3A5GN2qmECtJGJY6kyNj0EhGNy7e_AJFosP0&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB5DWPB%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-8-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_7_img&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                            - img "Apple iPhone 18 Pro Silicone Case with MagSafe - Olive" [ref=f4e473]
+                          - generic [ref=f4e475]:
+                            - link [aria-hidden] [ref=f4e476] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkDtv01AAhRUqoAQQVYYWZSNDhqAb2xcnsYOsyi9cJ5GdOE4fWaxr-_qhJrbjexMXhkysTJUYEIiV38FfYOLfIChC4tMZjvQNRzr14PD2y6efDxpPZci5I2exsPixcd6qcZ3jCGfpjYe5Wbl--WpRkVW1tHfb4fGujwv3SrVU91K9uhDPB4pqWDPnMeT73buwy3tzxT-UdfdMd8x546T-MMTkmuZF48nCcnTVNixzqWvND7X64W_jIRo1HqE1epdn3TRrPic-2GZplOIQEIzKIAEFijHgWvdx5plWBxIf0ASvcQiCfLXCAU3zDPwdAQEqQwIKlGYUlyDIM4ozCl8ojmxpnmpPJrrqmrY19-ZT2RlPdE_T52PXnrZO6zX26PP7r99-fNeaJ2hLc0AKVF6vMEgIAhTTMiWtZ5BlWVEQWQFCQeA5eGBazvBAnaodu_FaU2S1eGOCgbxXNnfE8l6Z7eKlwcr_s1fivTLbK_KfEjeP1Fi_MUa7QE5VvHN4CX6s1W9rCaUFGTJMVVXdfycxccGgigkZhT0bKT3tYqqcFqFXhl6xSsJSou2EIC8ovTSU2PYmDSVuIA76giAOxDYpJQ4IQOQ57OOeCELY8wEvhizwIccDDgZBz-_3A5GN2qmECtJGJY6kyNj0EhGNy7e_AJFosP0&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB5DWPB%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-8-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_7_bkgd&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                            - link "Apple iPhone 18 Pro Silicone Case with MagSafe - Olive" [ref=f4e479] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkDtv01AAhRUqoAQQVYYWZSNDhqAb2xcnsYOsyi9cJ5GdOE4fWaxr-_qhJrbjexMXhkysTJUYEIiV38FfYOLfIChC4tMZjvQNRzr14PD2y6efDxpPZci5I2exsPixcd6qcZ3jCGfpjYe5Wbl--WpRkVW1tHfb4fGujwv3SrVU91K9uhDPB4pqWDPnMeT73buwy3tzxT-UdfdMd8x546T-MMTkmuZF48nCcnTVNixzqWvND7X64W_jIRo1HqE1epdn3TRrPic-2GZplOIQEIzKIAEFijHgWvdx5plWBxIf0ASvcQiCfLXCAU3zDPwdAQEqQwIKlGYUlyDIM4ozCl8ojmxpnmpPJrrqmrY19-ZT2RlPdE_T52PXnrZO6zX26PP7r99-fNeaJ2hLc0AKVF6vMEgIAhTTMiWtZ5BlWVEQWQFCQeA5eGBazvBAnaodu_FaU2S1eGOCgbxXNnfE8l6Z7eKlwcr_s1fivTLbK_KfEjeP1Fi_MUa7QE5VvHN4CX6s1W9rCaUFGTJMVVXdfycxccGgigkZhT0bKT3tYqqcFqFXhl6xSsJSou2EIC8ovTSU2PYmDSVuIA76giAOxDYpJQ4IQOQ57OOeCELY8wEvhizwIccDDgZBz-_3A5GN2qmECtJGJY6kyNj0EhGNy7e_AJFosP0&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB5DWPB%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-8-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_7_title&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                            - link "Rated 4.4 out of 5 stars by 20 reviews. Go to review section." [ref=f4e482] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkDtv01AAhRUqoAQQVYYWZSNDhqAb2xcnsYOsyi9cJ5GdOE4fWaxr-_qhJrbjexMXhkysTJUYEIiV38FfYOLfIChC4tMZjvQNRzr14PD2y6efDxpPZci5I2exsPixcd6qcZ3jCGfpjYe5Wbl--WpRkVW1tHfb4fGujwv3SrVU91K9uhDPB4pqWDPnMeT73buwy3tzxT-UdfdMd8x546T-MMTkmuZF48nCcnTVNixzqWvND7X64W_jIRo1HqE1epdn3TRrPic-2GZplOIQEIzKIAEFijHgWvdx5plWBxIf0ASvcQiCfLXCAU3zDPwdAQEqQwIKlGYUlyDIM4ozCl8ojmxpnmpPJrrqmrY19-ZT2RlPdE_T52PXnrZO6zX26PP7r99-fNeaJ2hLc0AKVF6vMEgIAhTTMiWtZ5BlWVEQWQFCQeA5eGBazvBAnaodu_FaU2S1eGOCgbxXNnfE8l6Z7eKlwcr_s1fivTLbK_KfEjeP1Fi_MUa7QE5VvHN4CX6s1W9rCaUFGTJMVVXdfycxccGgigkZhT0bKT3tYqqcFqFXhl6xSsJSou2EIC8ovTSU2PYmDSVuIA76giAOxDYpJQ4IQOQ57OOeCELY8wEvhizwIccDDgZBz-_3A5GN2qmECtJGJY6kyNj0EhGNy7e_AJFosP0&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB5DWPB%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-8-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_7_rating&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c#customerReviews
+                              - generic [ref=f4e483]:
+                                - generic [ref=f4e484]: "4.4"
+                                - generic [ref=f4e485]: 4.4 out of 5 stars.
+                                - generic [ref=f4e487]: (20)
+                            - link "₹5,900.00" [ref=f4e489] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkDtv01AAhRUqoAQQVYYWZSNDhqAb2xcnsYOsyi9cJ5GdOE4fWaxr-_qhJrbjexMXhkysTJUYEIiV38FfYOLfIChC4tMZjvQNRzr14PD2y6efDxpPZci5I2exsPixcd6qcZ3jCGfpjYe5Wbl--WpRkVW1tHfb4fGujwv3SrVU91K9uhDPB4pqWDPnMeT73buwy3tzxT-UdfdMd8x546T-MMTkmuZF48nCcnTVNixzqWvND7X64W_jIRo1HqE1epdn3TRrPic-2GZplOIQEIzKIAEFijHgWvdx5plWBxIf0ASvcQiCfLXCAU3zDPwdAQEqQwIKlGYUlyDIM4ozCl8ojmxpnmpPJrrqmrY19-ZT2RlPdE_T52PXnrZO6zX26PP7r99-fNeaJ2hLc0AKVF6vMEgIAhTTMiWtZ5BlWVEQWQFCQeA5eGBazvBAnaodu_FaU2S1eGOCgbxXNnfE8l6Z7eKlwcr_s1fivTLbK_KfEjeP1Fi_MUa7QE5VvHN4CX6s1W9rCaUFGTJMVVXdfycxccGgigkZhT0bKT3tYqqcFqFXhl6xSsJSou2EIC8ovTSU2PYmDSVuIA76giAOxDYpJQ4IQOQ57OOeCELY8wEvhizwIccDDgZBz-_3A5GN2qmECtJGJY6kyNj0EhGNy7e_AJFosP0&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB5DWPB%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797688979%26sr%3D1-8-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DfGq5h9aKry&ref_=sbx_s_sparkle_sbtcd_asin_7_price&pd_rd_w=GWvXD&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=MCaEQ&pd_rd_r=f6de4e8f-e8bf-4cd5-abdf-cb48cf1dea2c
+                              - generic [ref=f4e491]:
+                                - generic [ref=f4e492]: ₹5,900.00
+                                - generic [aria-hidden] [ref=f4e493]:
+                                  - text: ₹
+                                  - generic [ref=f4e494]:
+                                    - text: 5,900
+                                    - generic [ref=f4e495]: .
+                                  - text: "00"
+            - generic [ref=f4e497]:
+              - generic [ref=f4e500]:
+                - heading "Results" [level=2] [ref=f4e501]
+                - generic [ref=f4e502]: Check each product page for other buying options.
+              - generic:
+                - list
+            - listitem [ref=f4e503]:
+              - generic [ref=f4e511]:
+                - link [aria-hidden] [ref=f4e517] [cursor=pointer]:
+                  - /url: /sspa/click?ie=UTF8&spc=MToyNDQ0MTg5MTkzMjU4OTE0OjE3OTc2ODg5Nzk6c3BfYXRmOjMwMTM1ODM3MTcxOTEzMjo6MDo6&url=%2FiPhone-18-Pro-256-ProMotion%2Fdp%2FB0HJ9W3ZND%2Fref%3Dsr_1_1_sspa%3Fcrid%3D31ZVUJC2TS932%26dib%3DeyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs%26dib_tag%3Dse%26keywords%3DIphone%2B18%2BPro%26qid%3D1797688978%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D8-1-spons%26aref%3DluEYqVcLEi%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=luEYqVcLEi&sp_cr=ZAZ
+                - generic [ref=f4e522]:
+                  - generic [ref=f4e523]:
+                    - button "View Sponsored information or leave ad feedback" [ref=f4e526] [cursor=pointer]:
+                      - generic [ref=f4e527]: Sponsored
+                    - link [ref=f4e529] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MToyNDQ0MTg5MTkzMjU4OTE0OjE3OTc2ODg5Nzk6c3BfYXRmOjMwMTM1ODM3MTcxOTEzMjo6MDo6&url=%2FiPhone-18-Pro-256-ProMotion%2Fdp%2FB0HJ9W3ZND%2Fref%3Dsr_1_1_sspa%3Fcrid%3D31ZVUJC2TS932%26dib%3DeyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs%26dib_tag%3Dse%26keywords%3DIphone%2B18%2BPro%26qid%3D1797688978%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D8-1-spons%26aref%3DluEYqVcLEi%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=luEYqVcLEi&sp_cr=ZAZ
+                      - heading "Sponsored Ad - iPhone 18 Pro (256 GB) - Burgundy" [level=2] [ref=f4e530]: iPhone 18 Pro (256 GB) - Burgundy
+                    - generic "15.93 cm (6.3″) Super Retina XDR Display with ProMotion, A20 Pro Chip, 48MP Fusion Main Camera with Variable Aperture" [ref=f4e532]
+                  - generic [ref=f4e534]:
+                    - text: "4.8"
+                    - button "4.8 out of 5 stars, rating details" [ref=f4e536] [cursor=pointer]:
+                      - generic [ref=f4e538]: 4.8 out of 5 stars
+                    - link "119 ratings" [ref=f4e540] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MToyNDQ0MTg5MTkzMjU4OTE0OjE3OTc2ODg5Nzk6c3BfYXRmOjMwMTM1ODM3MTcxOTEzMjo6MDo6&url=%2FiPhone-18-Pro-256-ProMotion%2Fdp%2FB0HJ9W3ZND%2Fref%3Dsr_1_1_sspa%3Fcrid%3D31ZVUJC2TS932%26dib%3DeyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs%26dib_tag%3Dse%26keywords%3DIphone%2B18%2BPro%26qid%3D1797688978%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D8-1-spons%26aref%3DluEYqVcLEi%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=luEYqVcLEi&sp_cr=ZAZ#customerReviews
+                      - text: (119)
+                  - generic [ref=f4e543]:
+                    - generic [ref=f4e544]:
+                      - generic [ref=f4e546]:
+                        - generic [ref=f4e547]: Price, product page
+                        - link "₹1,64,900" [ref=f4e548] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MToyNDQ0MTg5MTkzMjU4OTE0OjE3OTc2ODg5Nzk6c3BfYXRmOjMwMTM1ODM3MTcxOTEzMjo6MDo6&url=%2FiPhone-18-Pro-256-ProMotion%2Fdp%2FB0HJ9W3ZND%2Fref%3Dsr_1_1_sspa%3Fcrid%3D31ZVUJC2TS932%26dib%3DeyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs%26dib_tag%3Dse%26keywords%3DIphone%2B18%2BPro%26qid%3D1797688978%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D8-1-spons%26aref%3DluEYqVcLEi%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=luEYqVcLEi&sp_cr=ZAZ
+                          - generic [ref=f4e549]:
+                            - generic [ref=f4e550]: ₹1,64,900
+                            - generic [aria-hidden] [ref=f4e551]: ₹1,64,900
+                      - generic [ref=f4e552]: Save extra with No Cost EMI
+                    - generic [ref=f4e559]:
+                      - generic [ref=f4e560]: FREE delivery Mon, 21 Dec
+                      - generic [ref=f4e562]: Or fastest delivery Tomorrow 8 am - 12 pm
+                    - generic [ref=f4e577] [cursor=pointer]:
+                      - button "Add to cart" [ref=f4e578]
+                      - generic [aria-hidden] [ref=f4e579]: Add to cart
+                    - group "colours available" [ref=f4e581]:
+                      - list
+                      - link "+3 other colors/patterns" [ref=f4e583] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MToyNDQ0MTg5MTkzMjU4OTE0OjE3OTc2ODg5Nzk6c3BfYXRmOjMwMTM1ODM3MTcxOTEzMjo6MDo6&url=%2FiPhone-18-Pro-256-ProMotion%2Fdp%2FB0HJ9W3ZND%2Fref%3Dsr_1_1_sspa%3Fcrid%3D31ZVUJC2TS932%26dib%3DeyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs%26dib_tag%3Dse%26keywords%3DIphone%2B18%2BPro%26qid%3D1797688978%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D8-1-spons%26aref%3DluEYqVcLEi%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=luEYqVcLEi&sp_cr=ZAZ
+            - listitem [ref=f4e586]:
+              - generic [ref=f4e594]:
+                - link [aria-hidden] [ref=f4e600] [cursor=pointer]:
+                  - /url: /sspa/click?ie=UTF8&spc=MToyNDQ0MTg5MTkzMjU4OTE0OjE3OTc2ODg5Nzk6c3BfYXRmOjMwMTM1ODM3MTcyMTIzMjo6MDo6&url=%2FiPhone-Pro-Max-256-ProMotion%2Fdp%2FB0HJBHVTPN%2Fref%3Dsr_1_2_sspa%3Fcrid%3D31ZVUJC2TS932%26dib%3DeyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs%26dib_tag%3Dse%26keywords%3DIphone%2B18%2BPro%26qid%3D1797688978%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D8-2-spons%26aref%3DM2Ar4E7Zpf%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=M2Ar4E7Zpf&sp_cr=ZAZ
+                - generic [ref=f4e605]:
+                  - generic [ref=f4e606]:
+                    - button "View Sponsored information or leave ad feedback" [ref=f4e609] [cursor=pointer]:
+                      - generic [ref=f4e610]: Sponsored
+                    - link [ref=f4e612] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MToyNDQ0MTg5MTkzMjU4OTE0OjE3OTc2ODg5Nzk6c3BfYXRmOjMwMTM1ODM3MTcyMTIzMjo6MDo6&url=%2FiPhone-Pro-Max-256-ProMotion%2Fdp%2FB0HJBHVTPN%2Fref%3Dsr_1_2_sspa%3Fcrid%3D31ZVUJC2TS932%26dib%3DeyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs%26dib_tag%3Dse%26keywords%3DIphone%2B18%2BPro%26qid%3D1797688978%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D8-2-spons%26aref%3DM2Ar4E7Zpf%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=M2Ar4E7Zpf&sp_cr=ZAZ
+                      - heading "Sponsored Ad - iPhone 18 Pro Max (256 GB) - Burgundy" [level=2] [ref=f4e613]: iPhone 18 Pro Max (256 GB) - Burgundy
+                    - generic "17.42 cm (6.9″) Super Retina XDR Display with ProMotion, A20 Pro Chip, 48MP Fusion Main Camera with Variable Aperture" [ref=f4e615]
+                  - generic [ref=f4e617]:
+                    - text: "4.7"
+                    - button "4.7 out of 5 stars, rating details" [ref=f4e619] [cursor=pointer]:
+                      - generic [ref=f4e621]: 4.7 out of 5 stars
+                    - link "98 ratings" [ref=f4e623] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MToyNDQ0MTg5MTkzMjU4OTE0OjE3OTc2ODg5Nzk6c3BfYXRmOjMwMTM1ODM3MTcyMTIzMjo6MDo6&url=%2FiPhone-Pro-Max-256-ProMotion%2Fdp%2FB0HJBHVTPN%2Fref%3Dsr_1_2_sspa%3Fcrid%3D31ZVUJC2TS932%26dib%3DeyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs%26dib_tag%3Dse%26keywords%3DIphone%2B18%2BPro%26qid%3D1797688978%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D8-2-spons%26aref%3DM2Ar4E7Zpf%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=M2Ar4E7Zpf&sp_cr=ZAZ#customerReviews
+                      - text: (98)
+                  - generic [ref=f4e626]:
+                    - generic [ref=f4e627]:
+                      - generic [ref=f4e629]:
+                        - generic [ref=f4e630]: Price, product page
+                        - 'link "₹1,75,990 M.R.P: ₹1,79,900 M.R.P: ₹1,79,900" [ref=f4e631] [cursor=pointer]':
+                          - /url: /sspa/click?ie=UTF8&spc=MToyNDQ0MTg5MTkzMjU4OTE0OjE3OTc2ODg5Nzk6c3BfYXRmOjMwMTM1ODM3MTcyMTIzMjo6MDo6&url=%2FiPhone-Pro-Max-256-ProMotion%2Fdp%2FB0HJBHVTPN%2Fref%3Dsr_1_2_sspa%3Fcrid%3D31ZVUJC2TS932%26dib%3DeyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs%26dib_tag%3Dse%26keywords%3DIphone%2B18%2BPro%26qid%3D1797688978%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D8-2-spons%26aref%3DM2Ar4E7Zpf%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=M2Ar4E7Zpf&sp_cr=ZAZ
+                          - generic [ref=f4e632]:
+                            - generic [ref=f4e633]: ₹1,75,990
+                            - generic [aria-hidden] [ref=f4e634]: ₹1,75,990
+                          - generic [ref=f4e635]: "M.R.P: ₹1,79,900"
+                          - generic [ref=f4e636]:
+                            - text: "M.R.P:"
+                            - generic [ref=f4e637]:
+                              - generic [ref=f4e638]: ₹1,79,900
+                              - text: ₹1,79,900
+                        - text: (2% off)
+                      - generic [ref=f4e639]: Save extra with No Cost EMI
+                    - generic [ref=f4e646]:
+                      - generic [ref=f4e647]: FREE delivery Mon, 21 Dec
+                      - generic [ref=f4e649]: Or fastest delivery Tomorrow 8 am - 12 pm
+                    - generic [ref=f4e664] [cursor=pointer]:
+                      - button "Add to cart" [ref=f4e665]
+                      - generic [aria-hidden] [ref=f4e666]: Add to cart
+                    - group "colours available" [ref=f4e668]:
+                      - list
+                      - link "+3 other colors/patterns" [ref=f4e670] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MToyNDQ0MTg5MTkzMjU4OTE0OjE3OTc2ODg5Nzk6c3BfYXRmOjMwMTM1ODM3MTcyMTIzMjo6MDo6&url=%2FiPhone-Pro-Max-256-ProMotion%2Fdp%2FB0HJBHVTPN%2Fref%3Dsr_1_2_sspa%3Fcrid%3D31ZVUJC2TS932%26dib%3DeyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs%26dib_tag%3Dse%26keywords%3DIphone%2B18%2BPro%26qid%3D1797688978%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D8-2-spons%26aref%3DM2Ar4E7Zpf%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=M2Ar4E7Zpf&sp_cr=ZAZ
+            - listitem [ref=f4e673]:
+              - generic [ref=f4e679]:
+                - generic [ref=f4e681]:
+                  - generic "Amazon's Choice" [ref=f4e684]:
+                    - group "Amazon's Choice for \"Iphone 18 Pro\"" [ref=f4e687]:
+                      - generic [ref=f4e689]: Amazon's Choice
+                  - link [aria-hidden] [ref=f4e693] [cursor=pointer]:
+                    - /url: /iPhone-18-Pro-256-ProMotion/dp/B0HJB7MQ97/ref=sr_1_3?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-3
+                - generic [ref=f4e698]:
+                  - generic [ref=f4e699]:
+                    - link [ref=f4e700] [cursor=pointer]:
+                      - /url: /iPhone-18-Pro-256-ProMotion/dp/B0HJB7MQ97/ref=sr_1_3?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-3
+                      - heading "iPhone 18 Pro (256 GB) - Black" [level=2] [ref=f4e701]
+                    - generic "15.93 cm (6.3″) Super Retina XDR Display with ProMotion, A20 Pro Chip, 48MP Fusion Main Camera with Variable Aperture" [ref=f4e703]
+                  - generic [ref=f4e704]:
+                    - generic [ref=f4e705]:
+                      - text: "4.8"
+                      - button "4.8 out of 5 stars, rating details" [ref=f4e707] [cursor=pointer]:
+                        - generic [ref=f4e709]: 4.8 out of 5 stars
+                      - link "119 ratings" [ref=f4e711] [cursor=pointer]:
+                        - /url: /iPhone-18-Pro-256-ProMotion/dp/B0HJB7MQ97/ref=sr_1_3?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-3#customerReviews
+                        - text: (119)
+                    - generic [ref=f4e712]: 200+ bought in past month
+                  - generic [ref=f4e715]:
+                    - generic [ref=f4e716]:
+                      - generic [ref=f4e718]:
+                        - generic [ref=f4e719]: Price, product page
+                        - 'link "₹1,59,900 M.R.P: ₹1,64,900 M.R.P: ₹1,64,900" [ref=f4e720] [cursor=pointer]':
+                          - /url: /iPhone-18-Pro-256-ProMotion/dp/B0HJB7MQ97/ref=sr_1_3?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-3
+                          - generic [ref=f4e721]:
+                            - generic [ref=f4e722]: ₹1,59,900
+                            - generic [aria-hidden] [ref=f4e723]: ₹1,59,900
+                          - generic [ref=f4e724]: "M.R.P: ₹1,64,900"
+                          - generic [ref=f4e725]:
+                            - text: "M.R.P:"
+                            - generic [ref=f4e726]:
+                              - generic [ref=f4e727]: ₹1,64,900
+                              - text: ₹1,64,900
+                        - text: (3% off)
+                      - generic [ref=f4e728]: Save extra with No Cost EMI
+                    - generic [ref=f4e733]: FREE delivery Thu, 24 Dec
+                    - generic [ref=f4e751] [cursor=pointer]:
+                      - button "Add to cart" [ref=f4e752]
+                      - generic [aria-hidden] [ref=f4e753]: Add to cart
+                    - group "colours available" [ref=f4e755]:
+                      - list [ref=f4e756]:
+                        - generic [ref=f4e757]:
+                          - listitem:
+                            - link "Black":
+                              - /url: /iPhone-18-Pro-256-ProMotion/dp/B0HJB7MQ97/ref=cs_sr_dp_1?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-3
+                              - generic [ref=f4e758] [cursor=pointer]
+                        - generic [ref=f4e760]:
+                          - listitem:
+                            - link "Burgundy":
+                              - /url: /iPhone-18-Pro-256-ProMotion/dp/B0HJ9W3ZND/ref=cs_sr_dp_2?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-3
+                              - generic [ref=f4e761] [cursor=pointer]
+                        - generic [ref=f4e763]:
+                          - listitem:
+                            - link "Glacier":
+                              - /url: /iPhone-18-Pro-256-ProMotion/dp/B0HJ9TY8LW/ref=cs_sr_dp_3?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-3
+                              - generic [ref=f4e764] [cursor=pointer]
+                        - generic [ref=f4e766]:
+                          - listitem:
+                            - link "Silver":
+                              - /url: /iPhone-18-Pro-256-ProMotion/dp/B0HJBCGNFM/ref=cs_sr_dp_4?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-3
+                              - generic [ref=f4e767] [cursor=pointer]
+            - listitem [ref=f4e771]:
+              - generic [ref=f4e777]:
+                - link [aria-hidden] [ref=f4e783] [cursor=pointer]:
+                  - /url: /iPhone-18-Pro-TB-ProMotion/dp/B0HJB696TW/ref=sr_1_4?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-4
+                - generic [ref=f4e788]:
+                  - generic [ref=f4e789]:
+                    - link [ref=f4e790] [cursor=pointer]:
+                      - /url: /iPhone-18-Pro-TB-ProMotion/dp/B0HJB696TW/ref=sr_1_4?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-4
+                      - heading "iPhone 18 Pro (1 TB) - Burgundy" [level=2] [ref=f4e791]
+                    - generic "15.93 cm (6.3″) Super Retina XDR Display with ProMotion, A20 Pro Chip, 48MP Fusion Main Camera with Variable Aperture" [ref=f4e793]
+                  - generic [ref=f4e795]:
+                    - text: "4.8"
+                    - button "4.8 out of 5 stars, rating details" [ref=f4e797] [cursor=pointer]:
+                      - generic [ref=f4e799]: 4.8 out of 5 stars
+                    - link "119 ratings" [ref=f4e801] [cursor=pointer]:
+                      - /url: /iPhone-18-Pro-TB-ProMotion/dp/B0HJB696TW/ref=sr_1_4?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-4#customerReviews
+                      - text: (119)
+                  - generic [ref=f4e804]:
+                    - generic [ref=f4e805]:
+                      - generic [ref=f4e807]:
+                        - generic [ref=f4e808]: Price, product page
+                        - 'link "₹2,29,990 M.R.P: ₹2,39,900 M.R.P: ₹2,39,900" [ref=f4e809] [cursor=pointer]':
+                          - /url: /iPhone-18-Pro-TB-ProMotion/dp/B0HJB696TW/ref=sr_1_4?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-4
+                          - generic [ref=f4e810]:
+                            - generic [ref=f4e811]: ₹2,29,990
+                            - generic [aria-hidden] [ref=f4e812]: ₹2,29,990
+                          - generic [ref=f4e813]: "M.R.P: ₹2,39,900"
+                          - generic [ref=f4e814]:
+                            - text: "M.R.P:"
+                            - generic [ref=f4e815]:
+                              - generic [ref=f4e816]: ₹2,39,900
+                              - text: ₹2,39,900
+                        - text: (4% off)
+                      - generic [ref=f4e817]: Save extra with No Cost EMI
+                    - generic [ref=f4e822]: FREE delivery Thu, 24 Dec
+                    - generic [ref=f4e840] [cursor=pointer]:
+                      - button "Add to cart" [ref=f4e841]
+                      - generic [aria-hidden] [ref=f4e842]: Add to cart
+                    - group "colours available" [ref=f4e844]:
+                      - list [ref=f4e845]:
+                        - generic [ref=f4e846]:
+                          - listitem:
+                            - link "Burgundy":
+                              - /url: /iPhone-18-Pro-TB-ProMotion/dp/B0HJB696TW/ref=cs_sr_dp_1?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-4
+                              - generic [ref=f4e847] [cursor=pointer]
+                        - generic [ref=f4e849]:
+                          - listitem:
+                            - link "Black":
+                              - /url: /iPhone-18-Pro-TB-ProMotion/dp/B0HJBHM583/ref=cs_sr_dp_2?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-4
+                              - generic [ref=f4e850] [cursor=pointer]
+                        - generic [ref=f4e852]:
+                          - listitem:
+                            - link "Glacier":
+                              - /url: /iPhone-18-Pro-TB-ProMotion/dp/B0HJ9TY8LW/ref=cs_sr_dp_3?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-4
+                              - generic [ref=f4e853] [cursor=pointer]
+                        - generic [ref=f4e855]:
+                          - listitem:
+                            - link "Silver":
+                              - /url: /iPhone-18-Pro-TB-ProMotion/dp/B0HJB5VFFX/ref=cs_sr_dp_4?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-4
+                              - generic [ref=f4e856] [cursor=pointer]
+            - listitem [ref=f4e860]:
+              - generic [ref=f4e866]:
+                - link [aria-hidden] [ref=f4e872] [cursor=pointer]:
+                  - /url: /iPhone-Pro-Max-512-ProMotion/dp/B0HJB3M4B8/ref=sr_1_5?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-5
+                - generic [ref=f4e877]:
+                  - generic [ref=f4e878]:
+                    - link [ref=f4e879] [cursor=pointer]:
+                      - /url: /iPhone-Pro-Max-512-ProMotion/dp/B0HJB3M4B8/ref=sr_1_5?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-5
+                      - heading "iPhone 18 Pro Max (512 GB) - Glacier" [level=2] [ref=f4e880]
+                    - generic "17.42 cm (6.9″) Super Retina XDR Display with ProMotion, A20 Pro Chip, 48MP Fusion Main Camera with Variable Aperture" [ref=f4e882]
+                  - generic [ref=f4e883]:
+                    - generic [ref=f4e884]:
+                      - text: "4.7"
+                      - button "4.7 out of 5 stars, rating details" [ref=f4e886] [cursor=pointer]:
+                        - generic [ref=f4e888]: 4.7 out of 5 stars
+                      - link "98 ratings" [ref=f4e890] [cursor=pointer]:
+                        - /url: /iPhone-Pro-Max-512-ProMotion/dp/B0HJB3M4B8/ref=sr_1_5?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-5#customerReviews
+                        - text: (98)
+                    - generic [ref=f4e891]: 50+ bought in past month
+                  - generic [ref=f4e894]:
+                    - generic [ref=f4e895]:
+                      - generic [ref=f4e897]:
+                        - generic [ref=f4e898]: Price, product page
+                        - 'link "₹1,94,990 M.R.P: ₹2,04,900 M.R.P: ₹2,04,900" [ref=f4e899] [cursor=pointer]':
+                          - /url: /iPhone-Pro-Max-512-ProMotion/dp/B0HJB3M4B8/ref=sr_1_5?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-5
+                          - generic [ref=f4e900]:
+                            - generic [ref=f4e901]: ₹1,94,990
+                            - generic [aria-hidden] [ref=f4e902]: ₹1,94,990
+                          - generic [ref=f4e903]: "M.R.P: ₹2,04,900"
+                          - generic [ref=f4e904]:
+                            - text: "M.R.P:"
+                            - generic [ref=f4e905]:
+                              - generic [ref=f4e906]: ₹2,04,900
+                              - text: ₹2,04,900
+                        - text: (5% off)
+                      - generic [ref=f4e907]: Save extra with No Cost EMI
+                    - generic [ref=f4e912]: FREE delivery Thu, 24 Dec
+                    - generic [ref=f4e930] [cursor=pointer]:
+                      - button "Add to cart" [ref=f4e931]
+                      - generic [aria-hidden] [ref=f4e932]: Add to cart
+                    - group "colours available" [ref=f4e934]:
+                      - list [ref=f4e935]:
+                        - generic [ref=f4e936]:
+                          - listitem:
+                            - link "Glacier":
+                              - /url: /iPhone-Pro-Max-512-ProMotion/dp/B0HJB3M4B8/ref=cs_sr_dp_1?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-5
+                              - generic [ref=f4e937] [cursor=pointer]
+                        - generic [ref=f4e939]:
+                          - listitem:
+                            - link "Black":
+                              - /url: /iPhone-Pro-Max-512-ProMotion/dp/B0HJB9ZFKS/ref=cs_sr_dp_2?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-5
+                              - generic [ref=f4e940] [cursor=pointer]
+                        - generic [ref=f4e942]:
+                          - listitem:
+                            - link "Burgundy":
+                              - /url: /iPhone-Pro-Max-512-ProMotion/dp/B0HJB7WKZ9/ref=cs_sr_dp_3?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-5
+                              - generic [ref=f4e943] [cursor=pointer]
+                        - generic [ref=f4e945]:
+                          - listitem:
+                            - link "Silver":
+                              - /url: /iPhone-Pro-Max-512-ProMotion/dp/B0HJB7NNZY/ref=cs_sr_dp_4?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-5
+                              - generic [ref=f4e946] [cursor=pointer]
+            - listitem [ref=f4e950]:
+              - generic [ref=f4e956]:
+                - link [aria-hidden] [ref=f4e962] [cursor=pointer]:
+                  - /url: /iPhone-18-Pro-256-ProMotion/dp/B0HJBCGNFM/ref=sr_1_6?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-6
+                - generic [ref=f4e967]:
+                  - generic [ref=f4e968]:
+                    - link [ref=f4e969] [cursor=pointer]:
+                      - /url: /iPhone-18-Pro-256-ProMotion/dp/B0HJBCGNFM/ref=sr_1_6?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-6
+                      - heading "iPhone 18 Pro (256 GB) - Silver" [level=2] [ref=f4e970]
+                    - generic "15.93 cm (6.3″) Super Retina XDR Display with ProMotion, A20 Pro Chip, 48MP Fusion Main Camera with Variable Aperture" [ref=f4e972]
+                  - generic [ref=f4e973]:
+                    - generic [ref=f4e974]:
+                      - text: "4.8"
+                      - button "4.8 out of 5 stars, rating details" [ref=f4e976] [cursor=pointer]:
+                        - generic [ref=f4e978]: 4.8 out of 5 stars
+                      - link "119 ratings" [ref=f4e980] [cursor=pointer]:
+                        - /url: /iPhone-18-Pro-256-ProMotion/dp/B0HJBCGNFM/ref=sr_1_6?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-6#customerReviews
+                        - text: (119)
+                    - generic [ref=f4e981]: 300+ bought in past month
+                  - generic [ref=f4e984]:
+                    - generic [ref=f4e985]:
+                      - generic [ref=f4e987]:
+                        - generic [ref=f4e988]: Price, product page
+                        - 'link "₹1,59,900 M.R.P: ₹1,64,900 M.R.P: ₹1,64,900" [ref=f4e989] [cursor=pointer]':
+                          - /url: /iPhone-18-Pro-256-ProMotion/dp/B0HJBCGNFM/ref=sr_1_6?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-6
+                          - generic [ref=f4e990]:
+                            - generic [ref=f4e991]: ₹1,59,900
+                            - generic [aria-hidden] [ref=f4e992]: ₹1,59,900
+                          - generic [ref=f4e993]: "M.R.P: ₹1,64,900"
+                          - generic [ref=f4e994]:
+                            - text: "M.R.P:"
+                            - generic [ref=f4e995]:
+                              - generic [ref=f4e996]: ₹1,64,900
+                              - text: ₹1,64,900
+                        - text: (3% off)
+                      - generic [ref=f4e997]: Save extra with No Cost EMI
+                    - generic [ref=f4e1004]:
+                      - generic [ref=f4e1005]: FREE delivery Tue, 22 Dec
+                      - generic [ref=f4e1007]: Or fastest delivery Mon, 21 Dec
+                    - generic [ref=f4e1022] [cursor=pointer]:
+                      - button "Add to cart" [ref=f4e1023]
+                      - generic [aria-hidden] [ref=f4e1024]: Add to cart
+                    - group "colours available" [ref=f4e1026]:
+                      - list [ref=f4e1027]:
+                        - generic [ref=f4e1028]:
+                          - listitem:
+                            - link "Silver":
+                              - /url: /iPhone-18-Pro-256-ProMotion/dp/B0HJBCGNFM/ref=cs_sr_dp_1?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-6
+                              - generic [ref=f4e1029] [cursor=pointer]
+                        - generic [ref=f4e1031]:
+                          - listitem:
+                            - link "Black":
+                              - /url: /iPhone-18-Pro-256-ProMotion/dp/B0HJB7MQ97/ref=cs_sr_dp_2?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-6
+                              - generic [ref=f4e1032] [cursor=pointer]
+                        - generic [ref=f4e1034]:
+                          - listitem:
+                            - link "Burgundy":
+                              - /url: /iPhone-18-Pro-256-ProMotion/dp/B0HJ9W3ZND/ref=cs_sr_dp_3?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-6
+                              - generic [ref=f4e1035] [cursor=pointer]
+                        - generic [ref=f4e1037]:
+                          - listitem:
+                            - link "Glacier":
+                              - /url: /iPhone-18-Pro-256-ProMotion/dp/B0HJ9TY8LW/ref=cs_sr_dp_4?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-6
+                              - generic [ref=f4e1038] [cursor=pointer]
+            - listitem [ref=f4e1042]:
+              - generic [ref=f4e1048]:
+                - link [aria-hidden] [ref=f4e1054] [cursor=pointer]:
+                  - /url: /iPhone-Pro-Max-256-Promotion/dp/B0FQFNQ5LX/ref=sr_1_7?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-7
+                - generic [ref=f4e1059]:
+                  - generic [ref=f4e1060]:
+                    - heading "Apple" [level=2] [ref=f4e1063]
+                    - link [ref=f4e1064] [cursor=pointer]:
+                      - /url: /iPhone-Pro-Max-256-Promotion/dp/B0FQFNQ5LX/ref=sr_1_7?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-7
+                      - 'heading "iPhone 17 Pro Max 256 GB: 17.42 cm (6.9″) Display with Promotion, A19 Pro Chip, Best Battery Life in Any iPhone Ever, Pro Fusion Camera System, Center Stage Front Camera; Cosmic Orange" [level=2] [ref=f4e1065]'
+                  - generic [ref=f4e1067]:
+                    - text: "4.7"
+                    - button "4.7 out of 5 stars, rating details" [ref=f4e1069] [cursor=pointer]:
+                      - generic [ref=f4e1071]: 4.7 out of 5 stars
+                    - link "781 ratings" [ref=f4e1073] [cursor=pointer]:
+                      - /url: /iPhone-Pro-Max-256-Promotion/dp/B0FQFNQ5LX/ref=sr_1_7?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-7#customerReviews
+                      - text: (781)
+                  - generic [ref=f4e1076]:
+                    - generic [ref=f4e1077]:
+                      - generic [ref=f4e1079]:
+                        - generic [ref=f4e1080]: Price, product page
+                        - 'link "₹1,45,900 M.R.P: ₹1,49,900 M.R.P: ₹1,49,900" [ref=f4e1081] [cursor=pointer]':
+                          - /url: /iPhone-Pro-Max-256-Promotion/dp/B0FQFNQ5LX/ref=sr_1_7?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-7
+                          - generic [ref=f4e1082]:
+                            - generic [ref=f4e1083]: ₹1,45,900
+                            - generic [aria-hidden] [ref=f4e1084]: ₹1,45,900
+                          - generic [ref=f4e1085]: "M.R.P: ₹1,49,900"
+                          - generic [ref=f4e1086]:
+                            - text: "M.R.P:"
+                            - generic [ref=f4e1087]:
+                              - generic [ref=f4e1088]: ₹1,49,900
+                              - text: ₹1,49,900
+                        - text: (3% off)
+                      - generic [ref=f4e1089]: Up to 5% back with Amazon Pay ICICI card
+                    - generic [ref=f4e1096]:
+                      - generic [ref=f4e1097]: FREE delivery Tue, 22 Dec
+                      - generic [ref=f4e1099]: Or fastest delivery Tomorrow 6 am - 10 am
+                    - generic [ref=f4e1114] [cursor=pointer]:
+                      - button "Add to cart" [ref=f4e1115]
+                      - generic [aria-hidden] [ref=f4e1116]: Add to cart
+                    - group "colours available" [ref=f4e1118]:
+                      - list [ref=f4e1119]:
+                        - generic [ref=f4e1120]:
+                          - listitem:
+                            - link "Cosmic Orange":
+                              - /url: /iPhone-Pro-Max-256-Promotion/dp/B0FQFNQ5LX/ref=cs_sr_dp_1?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-7
+                              - generic [ref=f4e1121] [cursor=pointer]
+                        - generic [ref=f4e1123]:
+                          - listitem:
+                            - link "Deep Blue":
+                              - /url: /iPhone-Pro-Max-256-Promotion/dp/B0FQFVX9ZZ/ref=cs_sr_dp_2?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-7
+                              - generic [ref=f4e1124] [cursor=pointer]
+                        - generic [ref=f4e1126]:
+                          - listitem:
+                            - link "Silver":
+                              - /url: /iPhone-Pro-Max-256-Promotion/dp/B0FQFW4MVJ/ref=cs_sr_dp_3?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-7
+                              - generic [ref=f4e1127] [cursor=pointer]
+            - listitem [ref=f4e1131]:
+              - generic [ref=f4e1137]:
+                - link [aria-hidden] [ref=f4e1143] [cursor=pointer]:
+                  - /url: /iPhone-Pro-256-Promotion-Breakthrough/dp/B0FQG1LPVF/ref=sr_1_8?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-8
+                - generic [ref=f4e1148]:
+                  - generic [ref=f4e1149]:
+                    - heading "Apple" [level=2] [ref=f4e1152]
+                    - link [ref=f4e1153] [cursor=pointer]:
+                      - /url: /iPhone-Pro-256-Promotion-Breakthrough/dp/B0FQG1LPVF/ref=sr_1_8?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-8
+                      - 'heading "iPhone 17 Pro 256 GB: 15.93 cm (6.3″) Display with Promotion up to 120Hz, A19 Pro Chip, Breakthrough Battery Life, Pro Fusion Camera System with Center Stage Front Camera; Cosmic Orange" [level=2] [ref=f4e1154]'
+                  - generic [ref=f4e1155]:
+                    - generic [ref=f4e1156]:
+                      - text: "4.6"
+                      - button "4.6 out of 5 stars, rating details" [ref=f4e1158] [cursor=pointer]:
+                        - generic [ref=f4e1160]: 4.6 out of 5 stars
+                      - link "860 ratings" [ref=f4e1162] [cursor=pointer]:
+                        - /url: /iPhone-Pro-256-Promotion-Breakthrough/dp/B0FQG1LPVF/ref=sr_1_8?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-8#customerReviews
+                        - text: (860)
+                    - generic [ref=f4e1163]: 200+ bought in past month
+                  - generic [ref=f4e1166]:
+                    - generic [ref=f4e1167]:
+                      - generic [ref=f4e1169]:
+                        - generic [ref=f4e1170]: Price, product page
+                        - 'link "₹1,30,900 M.R.P: ₹1,34,900 M.R.P: ₹1,34,900" [ref=f4e1171] [cursor=pointer]':
+                          - /url: /iPhone-Pro-256-Promotion-Breakthrough/dp/B0FQG1LPVF/ref=sr_1_8?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-8
+                          - generic [ref=f4e1172]:
+                            - generic [ref=f4e1173]: ₹1,30,900
+                            - generic [aria-hidden] [ref=f4e1174]: ₹1,30,900
+                          - generic [ref=f4e1175]: "M.R.P: ₹1,34,900"
+                          - generic [ref=f4e1176]:
+                            - text: "M.R.P:"
+                            - generic [ref=f4e1177]:
+                              - generic [ref=f4e1178]: ₹1,34,900
+                              - text: ₹1,34,900
+                        - text: (3% off)
+                      - generic [ref=f4e1179]: Up to 5% back with Amazon Pay ICICI card
+                    - generic [ref=f4e1186]:
+                      - generic [ref=f4e1187]: FREE delivery Mon, 21 Dec
+                      - generic [ref=f4e1189]: Or fastest delivery Tomorrow 6 am - 10 am
+                    - generic [ref=f4e1204] [cursor=pointer]:
+                      - button "Add to cart" [ref=f4e1205]
+                      - generic [aria-hidden] [ref=f4e1206]: Add to cart
+                    - group "colours available" [ref=f4e1208]:
+                      - list [ref=f4e1209]:
+                        - generic [ref=f4e1210]:
+                          - listitem:
+                            - link "Cosmic Orange":
+                              - /url: /iPhone-Pro-256-Promotion-Breakthrough/dp/B0FQG1LPVF/ref=cs_sr_dp_1?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-8
+                              - generic [ref=f4e1211] [cursor=pointer]
+                        - generic [ref=f4e1213]:
+                          - listitem:
+                            - link "Deep Blue":
+                              - /url: /iPhone-Pro-256-Promotion-Breakthrough/dp/B0FQF5DG3P/ref=cs_sr_dp_2?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-8
+                              - generic [ref=f4e1214] [cursor=pointer]
+            - listitem [ref=f4e1218]:
+              - generic [ref=f4e1224]:
+                - link [aria-hidden] [ref=f4e1230] [cursor=pointer]:
+                  - /url: /Samsung-Smartphone-Storage-Powerful-Snapdragon/dp/B0FDL3VZR8/ref=sr_1_9?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-9
+                - generic [ref=f4e1235]:
+                  - generic [ref=f4e1236]:
+                    - heading "Samsung" [level=2] [ref=f4e1239]
+                    - link [ref=f4e1240] [cursor=pointer]:
+                      - /url: /Samsung-Smartphone-Storage-Powerful-Snapdragon/dp/B0FDL3VZR8/ref=sr_1_9?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-9
+                      - heading "Galaxy Z Fold7 5G Mobile with Galaxy AI (Blue Shadow, 12GB RAM, 256GB Storage), Ultra Sleek Design with 200MP Camera, Ultra-Smooth Gaming with Powerful Snapdragon 8 Elite, Google Gemini" [level=2] [ref=f4e1241]
+                  - generic [ref=f4e1242]:
+                    - generic [ref=f4e1243]:
+                      - text: "4.5"
+                      - button "4.5 out of 5 stars, rating details" [ref=f4e1245] [cursor=pointer]:
+                        - generic [ref=f4e1247]: 4.5 out of 5 stars
+                      - link "358 ratings" [ref=f4e1249] [cursor=pointer]:
+                        - /url: /Samsung-Smartphone-Storage-Powerful-Snapdragon/dp/B0FDL3VZR8/ref=sr_1_9?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-9#customerReviews
+                        - text: (358)
+                    - generic [ref=f4e1250]: 500+ bought in past month
+                  - generic [ref=f4e1253]:
+                    - generic [ref=f4e1254]:
+                      - generic [ref=f4e1256]:
+                        - generic [ref=f4e1257]: Price, product page
+                        - 'link "₹1,28,999 M.R.P: ₹1,74,999 M.R.P: ₹1,74,999" [ref=f4e1258] [cursor=pointer]':
+                          - /url: /Samsung-Smartphone-Storage-Powerful-Snapdragon/dp/B0FDL3VZR8/ref=sr_1_9?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-9
+                          - generic [ref=f4e1259]:
+                            - generic [ref=f4e1260]: ₹1,28,999
+                            - generic [aria-hidden] [ref=f4e1261]: ₹1,28,999
+                          - generic [ref=f4e1262]: "M.R.P: ₹1,74,999"
+                          - generic [ref=f4e1263]:
+                            - text: "M.R.P:"
+                            - generic [ref=f4e1264]:
+                              - generic [ref=f4e1265]: ₹1,74,999
+                              - text: ₹1,74,999
+                        - text: (26% off)
+                      - generic [ref=f4e1266]: Save extra with No Cost EMI
+                    - generic [ref=f4e1273]:
+                      - generic [ref=f4e1274]: FREE delivery Mon, 21 Dec
+                      - generic [ref=f4e1276]: Or fastest delivery Tomorrow 8 am - 12 pm
+                    - generic [ref=f4e1291] [cursor=pointer]:
+                      - button "Add to cart" [ref=f4e1292]
+                      - generic [aria-hidden] [ref=f4e1293]: Add to cart
+                    - group "colours available" [ref=f4e1295]:
+                      - list [ref=f4e1296]:
+                        - generic [ref=f4e1297]:
+                          - listitem:
+                            - link "Blue Shadow":
+                              - /url: /Samsung-Smartphone-Storage-Powerful-Snapdragon/dp/B0FDL3VZR8/ref=cs_sr_dp_1?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-9
+                              - generic [ref=f4e1298] [cursor=pointer]
+                        - generic [ref=f4e1300]:
+                          - listitem:
+                            - link "JetBlack":
+                              - /url: /Samsung-Smartphone-Storage-Powerful-Snapdragon/dp/B0FDL5K6SV/ref=cs_sr_dp_2?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-9
+                              - generic [ref=f4e1301] [cursor=pointer]
+                        - generic [ref=f4e1303]:
+                          - listitem:
+                            - link "Silver Shadow":
+                              - /url: /Samsung-Smartphone-Storage-Powerful-Snapdragon/dp/B0FDL5T1PF/ref=cs_sr_dp_3?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-9
+                              - generic [ref=f4e1304] [cursor=pointer]
+            - listitem [ref=f4e1308]:
+              - generic [ref=f4e1314]:
+                - link [aria-hidden] [ref=f4e1320] [cursor=pointer]:
+                  - /url: /iPhone-18-Pro-Max-ProMotion/dp/B0HJ9VKHDM/ref=sr_1_10?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-10
+                - generic [ref=f4e1325]:
+                  - generic [ref=f4e1326]:
+                    - link [ref=f4e1327] [cursor=pointer]:
+                      - /url: /iPhone-18-Pro-Max-ProMotion/dp/B0HJ9VKHDM/ref=sr_1_10?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-10
+                      - heading "iPhone 18 Pro Max (2 TB) - Black" [level=2] [ref=f4e1328]
+                    - generic "17.42 cm (6.9″) Super Retina XDR Display with ProMotion, A20 Pro Chip, 48MP Fusion Main Camera with Variable Aperture" [ref=f4e1330]
+                  - generic [ref=f4e1332]:
+                    - text: "4.7"
+                    - button "4.7 out of 5 stars, rating details" [ref=f4e1334] [cursor=pointer]:
+                      - generic [ref=f4e1336]: 4.7 out of 5 stars
+                    - link "98 ratings" [ref=f4e1338] [cursor=pointer]:
+                      - /url: /iPhone-18-Pro-Max-ProMotion/dp/B0HJ9VKHDM/ref=sr_1_10?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-10#customerReviews
+                      - text: (98)
+                  - generic [ref=f4e1341]:
+                    - generic [ref=f4e1342]:
+                      - generic [ref=f4e1344]:
+                        - generic [ref=f4e1345]: Price, product page
+                        - 'link "₹3,14,990 M.R.P: ₹3,29,900 M.R.P: ₹3,29,900" [ref=f4e1346] [cursor=pointer]':
+                          - /url: /iPhone-18-Pro-Max-ProMotion/dp/B0HJ9VKHDM/ref=sr_1_10?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-10
+                          - generic [ref=f4e1347]:
+                            - generic [ref=f4e1348]: ₹3,14,990
+                            - generic [aria-hidden] [ref=f4e1349]: ₹3,14,990
+                          - generic [ref=f4e1350]: "M.R.P: ₹3,29,900"
+                          - generic [ref=f4e1351]:
+                            - text: "M.R.P:"
+                            - generic [ref=f4e1352]:
+                              - generic [ref=f4e1353]: ₹3,29,900
+                              - text: ₹3,29,900
+                        - text: (5% off)
+                      - generic [ref=f4e1354]: Save extra with No Cost EMI
+                    - generic [ref=f4e1361]:
+                      - generic [ref=f4e1362]: FREE delivery Mon, 21 Dec
+                      - generic [ref=f4e1364]: Or fastest delivery Tomorrow 8 am - 12 pm
+                    - generic [ref=f4e1379] [cursor=pointer]:
+                      - button "Add to cart" [ref=f4e1380]
+                      - generic [aria-hidden] [ref=f4e1381]: Add to cart
+                    - group "colours available" [ref=f4e1383]:
+                      - list [ref=f4e1384]:
+                        - generic [ref=f4e1385]:
+                          - listitem:
+                            - link "Black":
+                              - /url: /iPhone-18-Pro-Max-ProMotion/dp/B0HJ9VKHDM/ref=cs_sr_dp_1?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-10
+                              - generic [ref=f4e1386] [cursor=pointer]
+                        - generic [ref=f4e1388]:
+                          - listitem:
+                            - link "Burgundy":
+                              - /url: /iPhone-18-Pro-Max-ProMotion/dp/B0HJ9YRMZY/ref=cs_sr_dp_2?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-10
+                              - generic [ref=f4e1389] [cursor=pointer]
+                        - generic [ref=f4e1391]:
+                          - listitem:
+                            - link "Glacier":
+                              - /url: /iPhone-18-Pro-Max-ProMotion/dp/B0HJB6MC2S/ref=cs_sr_dp_3?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-10
+                              - generic [ref=f4e1392] [cursor=pointer]
+                        - generic [ref=f4e1394]:
+                          - listitem:
+                            - link "Silver":
+                              - /url: /iPhone-18-Pro-Max-ProMotion/dp/B0HJ9S6L5N/ref=cs_sr_dp_4?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-10
+                              - generic [ref=f4e1395] [cursor=pointer]
+            - listitem [ref=f4e1399]:
+              - generic [ref=f4e1405]:
+                - link [aria-hidden] [ref=f4e1411] [cursor=pointer]:
+                  - /url: /iPhone-18-Pro-Max-ProMotion/dp/B0HJB6MC2S/ref=sr_1_11?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-11
+                - generic [ref=f4e1416]:
+                  - generic [ref=f4e1417]:
+                    - link [ref=f4e1418] [cursor=pointer]:
+                      - /url: /iPhone-18-Pro-Max-ProMotion/dp/B0HJB6MC2S/ref=sr_1_11?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-11
+                      - heading "iPhone 18 Pro Max (2 TB) - Glacier" [level=2] [ref=f4e1419]
+                    - generic "17.42 cm (6.9″) Super Retina XDR Display with ProMotion, A20 Pro Chip, 48MP Fusion Main Camera with Variable Aperture" [ref=f4e1421]
+                  - generic [ref=f4e1423]:
+                    - text: "4.7"
+                    - button "4.7 out of 5 stars, rating details" [ref=f4e1425] [cursor=pointer]:
+                      - generic [ref=f4e1427]: 4.7 out of 5 stars
+                    - link "98 ratings" [ref=f4e1429] [cursor=pointer]:
+                      - /url: /iPhone-18-Pro-Max-ProMotion/dp/B0HJB6MC2S/ref=sr_1_11?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-11#customerReviews
+                      - text: (98)
+                  - generic [ref=f4e1432]:
+                    - generic [ref=f4e1433]:
+                      - generic [ref=f4e1435]:
+                        - generic [ref=f4e1436]: Price, product page
+                        - 'link "₹3,14,990 M.R.P: ₹3,29,900 M.R.P: ₹3,29,900" [ref=f4e1437] [cursor=pointer]':
+                          - /url: /iPhone-18-Pro-Max-ProMotion/dp/B0HJB6MC2S/ref=sr_1_11?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-11
+                          - generic [ref=f4e1438]:
+                            - generic [ref=f4e1439]: ₹3,14,990
+                            - generic [aria-hidden] [ref=f4e1440]: ₹3,14,990
+                          - generic [ref=f4e1441]: "M.R.P: ₹3,29,900"
+                          - generic [ref=f4e1442]:
+                            - text: "M.R.P:"
+                            - generic [ref=f4e1443]:
+                              - generic [ref=f4e1444]: ₹3,29,900
+                              - text: ₹3,29,900
+                        - text: (5% off)
+                      - generic [ref=f4e1445]: Save extra with No Cost EMI
+                    - generic [ref=f4e1452]:
+                      - generic [ref=f4e1453]: FREE delivery Mon, 21 Dec
+                      - generic [ref=f4e1455]: Or fastest delivery Tomorrow 8 am - 12 pm
+                    - generic [ref=f4e1470] [cursor=pointer]:
+                      - button "Add to cart" [ref=f4e1471]
+                      - generic [aria-hidden] [ref=f4e1472]: Add to cart
+                    - group "colours available" [ref=f4e1474]:
+                      - list [ref=f4e1475]:
+                        - generic [ref=f4e1476]:
+                          - listitem:
+                            - link "Glacier":
+                              - /url: /iPhone-18-Pro-Max-ProMotion/dp/B0HJB6MC2S/ref=cs_sr_dp_1?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-11
+                              - generic [ref=f4e1477] [cursor=pointer]
+                        - generic [ref=f4e1479]:
+                          - listitem:
+                            - link "Black":
+                              - /url: /iPhone-18-Pro-Max-ProMotion/dp/B0HJ9VKHDM/ref=cs_sr_dp_2?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-11
+                              - generic [ref=f4e1480] [cursor=pointer]
+                        - generic [ref=f4e1482]:
+                          - listitem:
+                            - link "Burgundy":
+                              - /url: /iPhone-18-Pro-Max-ProMotion/dp/B0HJ9YRMZY/ref=cs_sr_dp_3?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-11
+                              - generic [ref=f4e1483] [cursor=pointer]
+                        - generic [ref=f4e1485]:
+                          - listitem:
+                            - link "Silver":
+                              - /url: /iPhone-18-Pro-Max-ProMotion/dp/B0HJ9S6L5N/ref=cs_sr_dp_4?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-11
+                              - generic [ref=f4e1486] [cursor=pointer]
+            - generic [ref=f4e1493]:
+              - generic [ref=f4e1498]:
+                - heading "Trending now" [level=2] [ref=f4e1500]
+                - button "View Sponsored information or leave ad feedback" [ref=f4e1503] [cursor=pointer]: Sponsored
+              - region "Trending now" [ref=f4e1505]:
+                - list [ref=f4e1511]:
+                  - listitem "1 of 5" [ref=f4e1512]:
+                    - generic [ref=f4e1519]:
+                      - link [aria-hidden] [ref=f4e1522] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MToyMjcyNDA5MjE5MjE4Nzg3OjE3OTc2ODg5Nzk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcxNDEyOTAyNDczMjo6MDo6&url=%2FiPhone-Pro-256-Promotion-Breakthrough%2Fdp%2FB0FQG1LPVF%2Fref%3Dsxin_20_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%253Aamzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%26crid%3D31ZVUJC2TS932%26cv_ct_cx%3DIphone%2B18%2BPro%26keywords%3DIphone%2B18%2BPro%26pd_rd_i%3DB0FQG1LPVF%26pd_rd_r%3De54a41c6-e725-433f-adfe-c610e6a850f7%26pd_rd_w%3DfKL5p%26pd_rd_wg%3D5urc6%26pf_rd_p%3Dc0aab773-0319-4698-80e9-aa6aa69ab4cf%26pf_rd_r%3DHZFQDJR7N3MSPN7VB5EW%26qid%3D1797688978%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D1-1-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DQtLHym9213%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=QtLHym9213&sp_cr=ZAZ
+                      - generic [ref=f4e1525]:
+                        - group "colours available" [ref=f4e1527]:
+                          - list
+                          - link "+1 other color/pattern" [ref=f4e1529] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MToyMjcyNDA5MjE5MjE4Nzg3OjE3OTc2ODg5Nzk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcxNDEyOTAyNDczMjo6MDo6&url=%2FiPhone-Pro-256-Promotion-Breakthrough%2Fdp%2FB0FQG1LPVF%2Fref%3Dsxin_20_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%253Aamzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%26crid%3D31ZVUJC2TS932%26cv_ct_cx%3DIphone%2B18%2BPro%26keywords%3DIphone%2B18%2BPro%26pd_rd_i%3DB0FQG1LPVF%26pd_rd_r%3De54a41c6-e725-433f-adfe-c610e6a850f7%26pd_rd_w%3DfKL5p%26pd_rd_wg%3D5urc6%26pf_rd_p%3Dc0aab773-0319-4698-80e9-aa6aa69ab4cf%26pf_rd_r%3DHZFQDJR7N3MSPN7VB5EW%26qid%3D1797688978%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D1-1-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DQtLHym9213%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=QtLHym9213&sp_cr=ZAZ
+                        - link [ref=f4e1531] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MToyMjcyNDA5MjE5MjE4Nzg3OjE3OTc2ODg5Nzk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcxNDEyOTAyNDczMjo6MDo6&url=%2FiPhone-Pro-256-Promotion-Breakthrough%2Fdp%2FB0FQG1LPVF%2Fref%3Dsxin_20_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%253Aamzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%26crid%3D31ZVUJC2TS932%26cv_ct_cx%3DIphone%2B18%2BPro%26keywords%3DIphone%2B18%2BPro%26pd_rd_i%3DB0FQG1LPVF%26pd_rd_r%3De54a41c6-e725-433f-adfe-c610e6a850f7%26pd_rd_w%3DfKL5p%26pd_rd_wg%3D5urc6%26pf_rd_p%3Dc0aab773-0319-4698-80e9-aa6aa69ab4cf%26pf_rd_r%3DHZFQDJR7N3MSPN7VB5EW%26qid%3D1797688978%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D1-1-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DQtLHym9213%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=QtLHym9213&sp_cr=ZAZ
+                          - 'heading "Sponsored Ad - Apple iPhone 17 Pro 256 GB: 15.93 cm (6.3″) Display with Promotion up to 120Hz, A19 Pro Chip, Breakthrough Battery Life, Pro Fusion Camera System with Center Stage Front Camera; Cosmic Orange" [level=2] [ref=f4e1532]': "Apple iPhone 17 Pro 256 GB: 15.93 cm (6.3″) Display with Promotion up to 120Hz, A19 Pro Chip, Breakthrough Battery Life, Pro Fusion Camera System with Center Stage Front Camera; Cosmic Orange"
+                        - generic [ref=f4e1533]:
+                          - generic [ref=f4e1534]:
+                            - text: "4.6"
+                            - button "4.6 out of 5 stars, rating details" [ref=f4e1536] [cursor=pointer]:
+                              - generic [ref=f4e1538]: 4.6 out of 5 stars
+                            - link "860 ratings" [ref=f4e1540] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MToyMjcyNDA5MjE5MjE4Nzg3OjE3OTc2ODg5Nzk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcxNDEyOTAyNDczMjo6MDo6&url=%2FiPhone-Pro-256-Promotion-Breakthrough%2Fdp%2FB0FQG1LPVF%2Fref%3Dsxin_20_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%253Aamzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%26crid%3D31ZVUJC2TS932%26cv_ct_cx%3DIphone%2B18%2BPro%26keywords%3DIphone%2B18%2BPro%26pd_rd_i%3DB0FQG1LPVF%26pd_rd_r%3De54a41c6-e725-433f-adfe-c610e6a850f7%26pd_rd_w%3DfKL5p%26pd_rd_wg%3D5urc6%26pf_rd_p%3Dc0aab773-0319-4698-80e9-aa6aa69ab4cf%26pf_rd_r%3DHZFQDJR7N3MSPN7VB5EW%26qid%3D1797688978%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D1-1-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DQtLHym9213%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=QtLHym9213&sp_cr=ZAZ#customerReviews
+                              - text: (860)
+                          - generic [ref=f4e1541]: 200+ bought in past month
+                        - generic [ref=f4e1542]:
+                          - generic [ref=f4e1544]:
+                            - generic [ref=f4e1545]: Price, product page
+                            - 'link "₹1,30,900 M.R.P: ₹1,34,900 M.R.P: ₹1,34,900" [ref=f4e1546] [cursor=pointer]':
+                              - /url: /sspa/click?ie=UTF8&spc=MToyMjcyNDA5MjE5MjE4Nzg3OjE3OTc2ODg5Nzk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcxNDEyOTAyNDczMjo6MDo6&url=%2FiPhone-Pro-256-Promotion-Breakthrough%2Fdp%2FB0FQG1LPVF%2Fref%3Dsxin_20_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%253Aamzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%26crid%3D31ZVUJC2TS932%26cv_ct_cx%3DIphone%2B18%2BPro%26keywords%3DIphone%2B18%2BPro%26pd_rd_i%3DB0FQG1LPVF%26pd_rd_r%3De54a41c6-e725-433f-adfe-c610e6a850f7%26pd_rd_w%3DfKL5p%26pd_rd_wg%3D5urc6%26pf_rd_p%3Dc0aab773-0319-4698-80e9-aa6aa69ab4cf%26pf_rd_r%3DHZFQDJR7N3MSPN7VB5EW%26qid%3D1797688978%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D1-1-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DQtLHym9213%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=QtLHym9213&sp_cr=ZAZ
+                              - generic [ref=f4e1547]:
+                                - generic [ref=f4e1548]: ₹1,30,900
+                                - generic [aria-hidden] [ref=f4e1549]: ₹1,30,900
+                              - generic [ref=f4e1550]: "M.R.P: ₹1,34,900"
+                              - generic [ref=f4e1551]:
+                                - text: "M.R.P:"
+                                - generic [ref=f4e1552]:
+                                  - generic [ref=f4e1553]: ₹1,34,900
+                                  - text: ₹1,34,900
+                            - text: (3% off)
+                          - generic [ref=f4e1554]: Up to 5% back with Amazon Pay ICICI card
+                        - generic [ref=f4e1562]:
+                          - generic [ref=f4e1563]: FREE delivery Mon, 21 Dec
+                          - generic [ref=f4e1565]: Or fastest delivery Tomorrow 6 am - 10 am
+                        - generic [ref=f4e1580] [cursor=pointer]:
+                          - button "Add to cart" [ref=f4e1581]
+                          - generic [aria-hidden] [ref=f4e1582]: Add to cart
+                  - listitem "2 of 5" [ref=f4e1583]:
+                    - generic [ref=f4e1590]:
+                      - link [aria-hidden] [ref=f4e1593] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MToyMjcyNDA5MjE5MjE4Nzg3OjE3OTc2ODg5Nzk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTM1ODM3MTcxOTEzMjo6MTo6&url=%2FiPhone-18-Pro-256-ProMotion%2Fdp%2FB0HJ9W3ZND%2Fref%3Dsxin_20_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%253Aamzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%26crid%3D31ZVUJC2TS932%26cv_ct_cx%3DIphone%2B18%2BPro%26keywords%3DIphone%2B18%2BPro%26pd_rd_i%3DB0HJ9W3ZND%26pd_rd_r%3De54a41c6-e725-433f-adfe-c610e6a850f7%26pd_rd_w%3DfKL5p%26pd_rd_wg%3D5urc6%26pf_rd_p%3Dc0aab773-0319-4698-80e9-aa6aa69ab4cf%26pf_rd_r%3DHZFQDJR7N3MSPN7VB5EW%26qid%3D1797688978%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D1-2-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DluEYqVcLEi%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=luEYqVcLEi&sp_cr=ZAZ
+                      - generic [ref=f4e1596]:
+                        - group "colours available" [ref=f4e1598]:
+                          - list
+                          - link "+3 other colors/patterns" [ref=f4e1600] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MToyMjcyNDA5MjE5MjE4Nzg3OjE3OTc2ODg5Nzk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTM1ODM3MTcxOTEzMjo6MTo6&url=%2FiPhone-18-Pro-256-ProMotion%2Fdp%2FB0HJ9W3ZND%2Fref%3Dsxin_20_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%253Aamzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%26crid%3D31ZVUJC2TS932%26cv_ct_cx%3DIphone%2B18%2BPro%26keywords%3DIphone%2B18%2BPro%26pd_rd_i%3DB0HJ9W3ZND%26pd_rd_r%3De54a41c6-e725-433f-adfe-c610e6a850f7%26pd_rd_w%3DfKL5p%26pd_rd_wg%3D5urc6%26pf_rd_p%3Dc0aab773-0319-4698-80e9-aa6aa69ab4cf%26pf_rd_r%3DHZFQDJR7N3MSPN7VB5EW%26qid%3D1797688978%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D1-2-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DluEYqVcLEi%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=luEYqVcLEi&sp_cr=ZAZ
+                        - generic [ref=f4e1601]:
+                          - link [ref=f4e1602] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MToyMjcyNDA5MjE5MjE4Nzg3OjE3OTc2ODg5Nzk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTM1ODM3MTcxOTEzMjo6MTo6&url=%2FiPhone-18-Pro-256-ProMotion%2Fdp%2FB0HJ9W3ZND%2Fref%3Dsxin_20_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%253Aamzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%26crid%3D31ZVUJC2TS932%26cv_ct_cx%3DIphone%2B18%2BPro%26keywords%3DIphone%2B18%2BPro%26pd_rd_i%3DB0HJ9W3ZND%26pd_rd_r%3De54a41c6-e725-433f-adfe-c610e6a850f7%26pd_rd_w%3DfKL5p%26pd_rd_wg%3D5urc6%26pf_rd_p%3Dc0aab773-0319-4698-80e9-aa6aa69ab4cf%26pf_rd_r%3DHZFQDJR7N3MSPN7VB5EW%26qid%3D1797688978%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D1-2-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DluEYqVcLEi%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=luEYqVcLEi&sp_cr=ZAZ
+                            - heading "Sponsored Ad - iPhone 18 Pro (256 GB) - Burgundy" [level=2] [ref=f4e1603]: iPhone 18 Pro (256 GB) - Burgundy
+                          - generic "15.93 cm (6.3″) Super Retina XDR Display with ProMotion, A20 Pro Chip, 48MP Fusion Main Camera with Variable Aperture" [ref=f4e1605]
+                        - generic [ref=f4e1607]:
+                          - text: "4.8"
+                          - button "4.8 out of 5 stars, rating details" [ref=f4e1609] [cursor=pointer]:
+                            - generic [ref=f4e1611]: 4.8 out of 5 stars
+                          - link "119 ratings" [ref=f4e1613] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MToyMjcyNDA5MjE5MjE4Nzg3OjE3OTc2ODg5Nzk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTM1ODM3MTcxOTEzMjo6MTo6&url=%2FiPhone-18-Pro-256-ProMotion%2Fdp%2FB0HJ9W3ZND%2Fref%3Dsxin_20_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%253Aamzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%26crid%3D31ZVUJC2TS932%26cv_ct_cx%3DIphone%2B18%2BPro%26keywords%3DIphone%2B18%2BPro%26pd_rd_i%3DB0HJ9W3ZND%26pd_rd_r%3De54a41c6-e725-433f-adfe-c610e6a850f7%26pd_rd_w%3DfKL5p%26pd_rd_wg%3D5urc6%26pf_rd_p%3Dc0aab773-0319-4698-80e9-aa6aa69ab4cf%26pf_rd_r%3DHZFQDJR7N3MSPN7VB5EW%26qid%3D1797688978%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D1-2-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DluEYqVcLEi%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=luEYqVcLEi&sp_cr=ZAZ#customerReviews
+                            - text: (119)
+                        - generic [ref=f4e1614]:
+                          - generic [ref=f4e1616]:
+                            - generic [ref=f4e1617]: Price, product page
+                            - link "₹1,64,900" [ref=f4e1618] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MToyMjcyNDA5MjE5MjE4Nzg3OjE3OTc2ODg5Nzk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTM1ODM3MTcxOTEzMjo6MTo6&url=%2FiPhone-18-Pro-256-ProMotion%2Fdp%2FB0HJ9W3ZND%2Fref%3Dsxin_20_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%253Aamzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%26crid%3D31ZVUJC2TS932%26cv_ct_cx%3DIphone%2B18%2BPro%26keywords%3DIphone%2B18%2BPro%26pd_rd_i%3DB0HJ9W3ZND%26pd_rd_r%3De54a41c6-e725-433f-adfe-c610e6a850f7%26pd_rd_w%3DfKL5p%26pd_rd_wg%3D5urc6%26pf_rd_p%3Dc0aab773-0319-4698-80e9-aa6aa69ab4cf%26pf_rd_r%3DHZFQDJR7N3MSPN7VB5EW%26qid%3D1797688978%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D1-2-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DluEYqVcLEi%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=luEYqVcLEi&sp_cr=ZAZ
+                              - generic [ref=f4e1619]:
+                                - generic [ref=f4e1620]: ₹1,64,900
+                                - generic [aria-hidden] [ref=f4e1621]: ₹1,64,900
+                          - generic [ref=f4e1622]: Save extra with No Cost EMI
+                        - generic [ref=f4e1630]:
+                          - generic [ref=f4e1631]: FREE delivery Mon, 21 Dec
+                          - generic [ref=f4e1633]: Or fastest delivery Tomorrow 8 am - 12 pm
+                        - generic [ref=f4e1648] [cursor=pointer]:
+                          - button "Add to cart" [ref=f4e1649]
+                          - generic [aria-hidden] [ref=f4e1650]: Add to cart
+                  - listitem "3 of 5" [ref=f4e1651]:
+                    - generic [ref=f4e1658]:
+                      - link [aria-hidden] [ref=f4e1661] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MToyMjcyNDA5MjE5MjE4Nzg3OjE3OTc2ODg5Nzk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTM1ODM3MTcyMDgzMjo6Mjo6&url=%2FiPhone-18-Pro-Max-ProMotion%2Fdp%2FB0HJ9YRMZY%2Fref%3Dsxin_20_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%253Aamzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%26crid%3D31ZVUJC2TS932%26cv_ct_cx%3DIphone%2B18%2BPro%26keywords%3DIphone%2B18%2BPro%26pd_rd_i%3DB0HJ9YRMZY%26pd_rd_r%3De54a41c6-e725-433f-adfe-c610e6a850f7%26pd_rd_w%3DfKL5p%26pd_rd_wg%3D5urc6%26pf_rd_p%3Dc0aab773-0319-4698-80e9-aa6aa69ab4cf%26pf_rd_r%3DHZFQDJR7N3MSPN7VB5EW%26qid%3D1797688978%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D1-3-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3Duqd6BsnJqE%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=uqd6BsnJqE&sp_cr=ZAZ
+                      - generic [ref=f4e1664]:
+                        - group "colours available" [ref=f4e1666]:
+                          - list
+                          - link "+3 other colors/patterns" [ref=f4e1668] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MToyMjcyNDA5MjE5MjE4Nzg3OjE3OTc2ODg5Nzk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTM1ODM3MTcyMDgzMjo6Mjo6&url=%2FiPhone-18-Pro-Max-ProMotion%2Fdp%2FB0HJ9YRMZY%2Fref%3Dsxin_20_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%253Aamzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%26crid%3D31ZVUJC2TS932%26cv_ct_cx%3DIphone%2B18%2BPro%26keywords%3DIphone%2B18%2BPro%26pd_rd_i%3DB0HJ9YRMZY%26pd_rd_r%3De54a41c6-e725-433f-adfe-c610e6a850f7%26pd_rd_w%3DfKL5p%26pd_rd_wg%3D5urc6%26pf_rd_p%3Dc0aab773-0319-4698-80e9-aa6aa69ab4cf%26pf_rd_r%3DHZFQDJR7N3MSPN7VB5EW%26qid%3D1797688978%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D1-3-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3Duqd6BsnJqE%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=uqd6BsnJqE&sp_cr=ZAZ
+                        - generic [ref=f4e1669]:
+                          - link [ref=f4e1670] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MToyMjcyNDA5MjE5MjE4Nzg3OjE3OTc2ODg5Nzk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTM1ODM3MTcyMDgzMjo6Mjo6&url=%2FiPhone-18-Pro-Max-ProMotion%2Fdp%2FB0HJ9YRMZY%2Fref%3Dsxin_20_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%253Aamzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%26crid%3D31ZVUJC2TS932%26cv_ct_cx%3DIphone%2B18%2BPro%26keywords%3DIphone%2B18%2BPro%26pd_rd_i%3DB0HJ9YRMZY%26pd_rd_r%3De54a41c6-e725-433f-adfe-c610e6a850f7%26pd_rd_w%3DfKL5p%26pd_rd_wg%3D5urc6%26pf_rd_p%3Dc0aab773-0319-4698-80e9-aa6aa69ab4cf%26pf_rd_r%3DHZFQDJR7N3MSPN7VB5EW%26qid%3D1797688978%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D1-3-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3Duqd6BsnJqE%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=uqd6BsnJqE&sp_cr=ZAZ
+                            - heading "Sponsored Ad - iPhone 18 Pro Max (2 TB) - Burgundy" [level=2] [ref=f4e1671]: iPhone 18 Pro Max (2 TB) - Burgundy
+                          - generic "17.42 cm (6.9″) Super Retina XDR Display with ProMotion, A20 Pro Chip, 48MP Fusion Main Camera with Variable Aperture" [ref=f4e1673]
+                        - generic [ref=f4e1675]:
+                          - text: "4.7"
+                          - button "4.7 out of 5 stars, rating details" [ref=f4e1677] [cursor=pointer]:
+                            - generic [ref=f4e1679]: 4.7 out of 5 stars
+                          - link "98 ratings" [ref=f4e1681] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MToyMjcyNDA5MjE5MjE4Nzg3OjE3OTc2ODg5Nzk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTM1ODM3MTcyMDgzMjo6Mjo6&url=%2FiPhone-18-Pro-Max-ProMotion%2Fdp%2FB0HJ9YRMZY%2Fref%3Dsxin_20_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%253Aamzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%26crid%3D31ZVUJC2TS932%26cv_ct_cx%3DIphone%2B18%2BPro%26keywords%3DIphone%2B18%2BPro%26pd_rd_i%3DB0HJ9YRMZY%26pd_rd_r%3De54a41c6-e725-433f-adfe-c610e6a850f7%26pd_rd_w%3DfKL5p%26pd_rd_wg%3D5urc6%26pf_rd_p%3Dc0aab773-0319-4698-80e9-aa6aa69ab4cf%26pf_rd_r%3DHZFQDJR7N3MSPN7VB5EW%26qid%3D1797688978%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D1-3-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3Duqd6BsnJqE%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=uqd6BsnJqE&sp_cr=ZAZ#customerReviews
+                            - text: (98)
+                        - generic [ref=f4e1682]:
+                          - generic [ref=f4e1684]:
+                            - generic [ref=f4e1685]: Price, product page
+                            - 'link "₹3,14,990 M.R.P: ₹3,29,900 M.R.P: ₹3,29,900" [ref=f4e1686] [cursor=pointer]':
+                              - /url: /sspa/click?ie=UTF8&spc=MToyMjcyNDA5MjE5MjE4Nzg3OjE3OTc2ODg5Nzk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTM1ODM3MTcyMDgzMjo6Mjo6&url=%2FiPhone-18-Pro-Max-ProMotion%2Fdp%2FB0HJ9YRMZY%2Fref%3Dsxin_20_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%253Aamzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%26crid%3D31ZVUJC2TS932%26cv_ct_cx%3DIphone%2B18%2BPro%26keywords%3DIphone%2B18%2BPro%26pd_rd_i%3DB0HJ9YRMZY%26pd_rd_r%3De54a41c6-e725-433f-adfe-c610e6a850f7%26pd_rd_w%3DfKL5p%26pd_rd_wg%3D5urc6%26pf_rd_p%3Dc0aab773-0319-4698-80e9-aa6aa69ab4cf%26pf_rd_r%3DHZFQDJR7N3MSPN7VB5EW%26qid%3D1797688978%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D1-3-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3Duqd6BsnJqE%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=uqd6BsnJqE&sp_cr=ZAZ
+                              - generic [ref=f4e1687]:
+                                - generic [ref=f4e1688]: ₹3,14,990
+                                - generic [aria-hidden] [ref=f4e1689]: ₹3,14,990
+                              - generic [ref=f4e1690]: "M.R.P: ₹3,29,900"
+                              - generic [ref=f4e1691]:
+                                - text: "M.R.P:"
+                                - generic [ref=f4e1692]:
+                                  - generic [ref=f4e1693]: ₹3,29,900
+                                  - text: ₹3,29,900
+                            - text: (5% off)
+                          - generic [ref=f4e1694]: Save extra with No Cost EMI
+                        - generic [ref=f4e1699]: FREE delivery Fri, 25 Dec
+                        - generic [ref=f4e1718] [cursor=pointer]:
+                          - button "Add to cart" [ref=f4e1719]
+                          - generic [aria-hidden] [ref=f4e1720]: Add to cart
+                  - listitem "4 of 5" [ref=f4e1721]:
+                    - generic [ref=f4e1728]:
+                      - link [aria-hidden] [ref=f4e1731] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MToyMjcyNDA5MjE5MjE4Nzg3OjE3OTc2ODg5Nzk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcxNDEyOTAyNDMzMjo6Mzo6&url=%2FiPhone-Pro-Max-256-Promotion%2Fdp%2FB0FQFNQ5LX%2Fref%3Dsxin_20_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%253Aamzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%26crid%3D31ZVUJC2TS932%26cv_ct_cx%3DIphone%2B18%2BPro%26keywords%3DIphone%2B18%2BPro%26pd_rd_i%3DB0FQFNQ5LX%26pd_rd_r%3De54a41c6-e725-433f-adfe-c610e6a850f7%26pd_rd_w%3DfKL5p%26pd_rd_wg%3D5urc6%26pf_rd_p%3Dc0aab773-0319-4698-80e9-aa6aa69ab4cf%26pf_rd_r%3DHZFQDJR7N3MSPN7VB5EW%26qid%3D1797688978%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D1-4-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DJmXjg4b9yF%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=JmXjg4b9yF&sp_cr=ZAZ
+                      - generic [ref=f4e1734]:
+                        - group "colours available" [ref=f4e1736]:
+                          - list
+                          - link "+2 other colors/patterns" [ref=f4e1738] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MToyMjcyNDA5MjE5MjE4Nzg3OjE3OTc2ODg5Nzk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcxNDEyOTAyNDMzMjo6Mzo6&url=%2FiPhone-Pro-Max-256-Promotion%2Fdp%2FB0FQFNQ5LX%2Fref%3Dsxin_20_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%253Aamzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%26crid%3D31ZVUJC2TS932%26cv_ct_cx%3DIphone%2B18%2BPro%26keywords%3DIphone%2B18%2BPro%26pd_rd_i%3DB0FQFNQ5LX%26pd_rd_r%3De54a41c6-e725-433f-adfe-c610e6a850f7%26pd_rd_w%3DfKL5p%26pd_rd_wg%3D5urc6%26pf_rd_p%3Dc0aab773-0319-4698-80e9-aa6aa69ab4cf%26pf_rd_r%3DHZFQDJR7N3MSPN7VB5EW%26qid%3D1797688978%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D1-4-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DJmXjg4b9yF%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=JmXjg4b9yF&sp_cr=ZAZ
+                        - link [ref=f4e1740] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MToyMjcyNDA5MjE5MjE4Nzg3OjE3OTc2ODg5Nzk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcxNDEyOTAyNDMzMjo6Mzo6&url=%2FiPhone-Pro-Max-256-Promotion%2Fdp%2FB0FQFNQ5LX%2Fref%3Dsxin_20_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%253Aamzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%26crid%3D31ZVUJC2TS932%26cv_ct_cx%3DIphone%2B18%2BPro%26keywords%3DIphone%2B18%2BPro%26pd_rd_i%3DB0FQFNQ5LX%26pd_rd_r%3De54a41c6-e725-433f-adfe-c610e6a850f7%26pd_rd_w%3DfKL5p%26pd_rd_wg%3D5urc6%26pf_rd_p%3Dc0aab773-0319-4698-80e9-aa6aa69ab4cf%26pf_rd_r%3DHZFQDJR7N3MSPN7VB5EW%26qid%3D1797688978%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D1-4-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DJmXjg4b9yF%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=JmXjg4b9yF&sp_cr=ZAZ
+                          - 'heading "Sponsored Ad - Apple iPhone 17 Pro Max 256 GB: 17.42 cm (6.9″) Display with Promotion, A19 Pro Chip, Best Battery Life in Any iPhone Ever, Pro Fusion Camera System, Center Stage Front Camera; Cosmic Orange" [level=2] [ref=f4e1741]': "Apple iPhone 17 Pro Max 256 GB: 17.42 cm (6.9″) Display with Promotion, A19 Pro Chip, Best Battery Life in Any iPhone Ever, Pro Fusion Camera System, Center Stage Front Camera; Cosmic Orange"
+                        - generic [ref=f4e1743]:
+                          - text: "4.7"
+                          - button "4.7 out of 5 stars, rating details" [ref=f4e1745] [cursor=pointer]:
+                            - generic [ref=f4e1747]: 4.7 out of 5 stars
+                          - link "781 ratings" [ref=f4e1749] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MToyMjcyNDA5MjE5MjE4Nzg3OjE3OTc2ODg5Nzk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcxNDEyOTAyNDMzMjo6Mzo6&url=%2FiPhone-Pro-Max-256-Promotion%2Fdp%2FB0FQFNQ5LX%2Fref%3Dsxin_20_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%253Aamzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%26crid%3D31ZVUJC2TS932%26cv_ct_cx%3DIphone%2B18%2BPro%26keywords%3DIphone%2B18%2BPro%26pd_rd_i%3DB0FQFNQ5LX%26pd_rd_r%3De54a41c6-e725-433f-adfe-c610e6a850f7%26pd_rd_w%3DfKL5p%26pd_rd_wg%3D5urc6%26pf_rd_p%3Dc0aab773-0319-4698-80e9-aa6aa69ab4cf%26pf_rd_r%3DHZFQDJR7N3MSPN7VB5EW%26qid%3D1797688978%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D1-4-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DJmXjg4b9yF%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=JmXjg4b9yF&sp_cr=ZAZ#customerReviews
+                            - text: (781)
+                        - generic [ref=f4e1750]:
+                          - generic [ref=f4e1752]:
+                            - generic [ref=f4e1753]: Price, product page
+                            - 'link "₹1,45,900 M.R.P: ₹1,49,900 M.R.P: ₹1,49,900" [ref=f4e1754] [cursor=pointer]':
+                              - /url: /sspa/click?ie=UTF8&spc=MToyMjcyNDA5MjE5MjE4Nzg3OjE3OTc2ODg5Nzk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcxNDEyOTAyNDMzMjo6Mzo6&url=%2FiPhone-Pro-Max-256-Promotion%2Fdp%2FB0FQFNQ5LX%2Fref%3Dsxin_20_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%253Aamzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%26crid%3D31ZVUJC2TS932%26cv_ct_cx%3DIphone%2B18%2BPro%26keywords%3DIphone%2B18%2BPro%26pd_rd_i%3DB0FQFNQ5LX%26pd_rd_r%3De54a41c6-e725-433f-adfe-c610e6a850f7%26pd_rd_w%3DfKL5p%26pd_rd_wg%3D5urc6%26pf_rd_p%3Dc0aab773-0319-4698-80e9-aa6aa69ab4cf%26pf_rd_r%3DHZFQDJR7N3MSPN7VB5EW%26qid%3D1797688978%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D1-4-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DJmXjg4b9yF%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=JmXjg4b9yF&sp_cr=ZAZ
+                              - generic [ref=f4e1755]:
+                                - generic [ref=f4e1756]: ₹1,45,900
+                                - generic [aria-hidden] [ref=f4e1757]: ₹1,45,900
+                              - generic [ref=f4e1758]: "M.R.P: ₹1,49,900"
+                              - generic [ref=f4e1759]:
+                                - text: "M.R.P:"
+                                - generic [ref=f4e1760]:
+                                  - generic [ref=f4e1761]: ₹1,49,900
+                                  - text: ₹1,49,900
+                            - text: (3% off)
+                          - generic [ref=f4e1762]: Up to 5% back with Amazon Pay ICICI card
+                        - generic [ref=f4e1770]:
+                          - generic [ref=f4e1771]: FREE delivery Tue, 22 Dec
+                          - generic [ref=f4e1773]: Or fastest delivery Tomorrow 6 am - 10 am
+                        - generic [ref=f4e1788] [cursor=pointer]:
+                          - button "Add to cart" [ref=f4e1789]
+                          - generic [aria-hidden] [ref=f4e1790]: Add to cart
+                  - listitem "5 of 5" [ref=f4e1791]:
+                    - generic [ref=f4e1798]:
+                      - link [aria-hidden] [ref=f4e1801] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MToyMjcyNDA5MjE5MjE4Nzg3OjE3OTc2ODg5Nzk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcxNDEyOTAyNTIzMjo6NDo6&url=%2FiPhone-17-512-Promotion-Resistance%2Fdp%2FB0FQF9TJ65%2Fref%3Dsxin_20_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%253Aamzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%26crid%3D31ZVUJC2TS932%26cv_ct_cx%3DIphone%2B18%2BPro%26keywords%3DIphone%2B18%2BPro%26pd_rd_i%3DB0FQF9TJ65%26pd_rd_r%3De54a41c6-e725-433f-adfe-c610e6a850f7%26pd_rd_w%3DfKL5p%26pd_rd_wg%3D5urc6%26pf_rd_p%3Dc0aab773-0319-4698-80e9-aa6aa69ab4cf%26pf_rd_r%3DHZFQDJR7N3MSPN7VB5EW%26qid%3D1797688978%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D1-5-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DHDjkIpG2jY%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=HDjkIpG2jY&sp_cr=ZAZ
+                      - generic [ref=f4e1804]:
+                        - group "colours available" [ref=f4e1806]:
+                          - list
+                          - link "+1 other color/pattern" [ref=f4e1808] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MToyMjcyNDA5MjE5MjE4Nzg3OjE3OTc2ODg5Nzk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcxNDEyOTAyNTIzMjo6NDo6&url=%2FiPhone-17-512-Promotion-Resistance%2Fdp%2FB0FQF9TJ65%2Fref%3Dsxin_20_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%253Aamzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%26crid%3D31ZVUJC2TS932%26cv_ct_cx%3DIphone%2B18%2BPro%26keywords%3DIphone%2B18%2BPro%26pd_rd_i%3DB0FQF9TJ65%26pd_rd_r%3De54a41c6-e725-433f-adfe-c610e6a850f7%26pd_rd_w%3DfKL5p%26pd_rd_wg%3D5urc6%26pf_rd_p%3Dc0aab773-0319-4698-80e9-aa6aa69ab4cf%26pf_rd_r%3DHZFQDJR7N3MSPN7VB5EW%26qid%3D1797688978%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D1-5-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DHDjkIpG2jY%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=HDjkIpG2jY&sp_cr=ZAZ
+                        - link [ref=f4e1810] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MToyMjcyNDA5MjE5MjE4Nzg3OjE3OTc2ODg5Nzk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcxNDEyOTAyNTIzMjo6NDo6&url=%2FiPhone-17-512-Promotion-Resistance%2Fdp%2FB0FQF9TJ65%2Fref%3Dsxin_20_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%253Aamzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%26crid%3D31ZVUJC2TS932%26cv_ct_cx%3DIphone%2B18%2BPro%26keywords%3DIphone%2B18%2BPro%26pd_rd_i%3DB0FQF9TJ65%26pd_rd_r%3De54a41c6-e725-433f-adfe-c610e6a850f7%26pd_rd_w%3DfKL5p%26pd_rd_wg%3D5urc6%26pf_rd_p%3Dc0aab773-0319-4698-80e9-aa6aa69ab4cf%26pf_rd_r%3DHZFQDJR7N3MSPN7VB5EW%26qid%3D1797688978%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D1-5-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DHDjkIpG2jY%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=HDjkIpG2jY&sp_cr=ZAZ
+                          - 'heading "Sponsored Ad - Apple iPhone 17 512 GB: 15.93 cm (6.3″) Display with Promotion, A19 Chip, Center Stage Front Camera for Smarter Group Selfies, Improved Scratch Resistance, All-Day Battery Life; Lavender" [level=2] [ref=f4e1811]': "Apple iPhone 17 512 GB: 15.93 cm (6.3″) Display with Promotion, A19 Chip, Center Stage Front Camera for Smarter Group Selfies, Improved Scratch Resistance, All-Day Battery Life; Lavender"
+                        - generic [ref=f4e1812]:
+                          - generic [ref=f4e1813]: Number 1 Top-Rated
+                          - generic [ref=f4e1814]:
+                            - text: "4.7"
+                            - button "4.7 out of 5 stars, rating details" [ref=f4e1816] [cursor=pointer]:
+                              - generic [ref=f4e1818]: 4.7 out of 5 stars
+                            - link "884 ratings" [ref=f4e1820] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MToyMjcyNDA5MjE5MjE4Nzg3OjE3OTc2ODg5Nzk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcxNDEyOTAyNTIzMjo6NDo6&url=%2FiPhone-17-512-Promotion-Resistance%2Fdp%2FB0FQF9TJ65%2Fref%3Dsxin_20_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%253Aamzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%26crid%3D31ZVUJC2TS932%26cv_ct_cx%3DIphone%2B18%2BPro%26keywords%3DIphone%2B18%2BPro%26pd_rd_i%3DB0FQF9TJ65%26pd_rd_r%3De54a41c6-e725-433f-adfe-c610e6a850f7%26pd_rd_w%3DfKL5p%26pd_rd_wg%3D5urc6%26pf_rd_p%3Dc0aab773-0319-4698-80e9-aa6aa69ab4cf%26pf_rd_r%3DHZFQDJR7N3MSPN7VB5EW%26qid%3D1797688978%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D1-5-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DHDjkIpG2jY%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=HDjkIpG2jY&sp_cr=ZAZ#customerReviews
+                              - text: (884)
+                        - generic [ref=f4e1821]:
+                          - generic [ref=f4e1823]:
+                            - generic [ref=f4e1824]: Price, product page
+                            - 'link "₹1,19,990 M.R.P: ₹1,24,900 M.R.P: ₹1,24,900" [ref=f4e1825] [cursor=pointer]':
+                              - /url: /sspa/click?ie=UTF8&spc=MToyMjcyNDA5MjE5MjE4Nzg3OjE3OTc2ODg5Nzk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcxNDEyOTAyNTIzMjo6NDo6&url=%2FiPhone-17-512-Promotion-Resistance%2Fdp%2FB0FQF9TJ65%2Fref%3Dsxin_20_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%253Aamzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%26crid%3D31ZVUJC2TS932%26cv_ct_cx%3DIphone%2B18%2BPro%26keywords%3DIphone%2B18%2BPro%26pd_rd_i%3DB0FQF9TJ65%26pd_rd_r%3De54a41c6-e725-433f-adfe-c610e6a850f7%26pd_rd_w%3DfKL5p%26pd_rd_wg%3D5urc6%26pf_rd_p%3Dc0aab773-0319-4698-80e9-aa6aa69ab4cf%26pf_rd_r%3DHZFQDJR7N3MSPN7VB5EW%26qid%3D1797688978%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Diphone%2B18%2Bpro%252Caps%252C583%26sr%3D1-5-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DHDjkIpG2jY%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=HDjkIpG2jY&sp_cr=ZAZ
+                              - generic [ref=f4e1826]:
+                                - generic [ref=f4e1827]: ₹1,19,990
+                                - generic [aria-hidden] [ref=f4e1828]: ₹1,19,990
+                              - generic [ref=f4e1829]: "M.R.P: ₹1,24,900"
+                              - generic [ref=f4e1830]:
+                                - text: "M.R.P:"
+                                - generic [ref=f4e1831]:
+                                  - generic [ref=f4e1832]: ₹1,24,900
+                                  - text: ₹1,24,900
+                            - text: (4% off)
+                          - generic [ref=f4e1833]: Up to 5% back with Amazon Pay ICICI card
+                        - generic [ref=f4e1838]: FREE delivery 28 - 29 Dec
+                        - generic [ref=f4e1857] [cursor=pointer]:
+                          - button "Add to cart" [ref=f4e1858]
+                          - generic [aria-hidden] [ref=f4e1859]: Add to cart
+            - generic [ref=f4e1861]:
+              - heading "More results" [level=2] [ref=f4e1865]
+              - generic:
+                - list
+            - listitem [ref=f4e1866]:
+              - generic [ref=f4e1872]:
+                - link [aria-hidden] [ref=f4e1878] [cursor=pointer]:
+                  - /url: /iPhone-16-128-GB-Control/dp/B0DGJ8YZDF/ref=sr_1_12?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-12
+                - generic [ref=f4e1883]:
+                  - generic [ref=f4e1884]:
+                    - heading "Apple" [level=2] [ref=f4e1887]
+                    - link [ref=f4e1888] [cursor=pointer]:
+                      - /url: /iPhone-16-128-GB-Control/dp/B0DGJ8YZDF/ref=sr_1_12?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-12
+                      - 'heading "iPhone 16 128 GB: 5G Mobile Phone with Camera Control, A18 Chip and a Big Boost in Battery Life. Works with AirPods; Pink" [level=2] [ref=f4e1889]'
+                  - generic [ref=f4e1890]:
+                    - generic [ref=f4e1891]:
+                      - text: "4.5"
+                      - button "4.5 out of 5 stars, rating details" [ref=f4e1893] [cursor=pointer]:
+                        - generic [ref=f4e1895]: 4.5 out of 5 stars
+                      - link "3,224 ratings" [ref=f4e1897] [cursor=pointer]:
+                        - /url: /iPhone-16-128-GB-Control/dp/B0DGJ8YZDF/ref=sr_1_12?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-12#customerReviews
+                        - text: (3.2K)
+                    - generic [ref=f4e1898]: 1K+ bought in past month
+                  - generic [ref=f4e1901]:
+                    - generic [ref=f4e1902]:
+                      - generic [ref=f4e1904]:
+                        - generic [ref=f4e1905]: Price, product page
+                        - 'link "₹75,900 M.R.P: ₹89,900 M.R.P: ₹89,900" [ref=f4e1906] [cursor=pointer]':
+                          - /url: /iPhone-16-128-GB-Control/dp/B0DGJ8YZDF/ref=sr_1_12?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-12
+                          - generic [ref=f4e1907]:
+                            - generic [ref=f4e1908]: ₹75,900
+                            - generic [aria-hidden] [ref=f4e1909]: ₹75,900
+                          - generic [ref=f4e1910]: "M.R.P: ₹89,900"
+                          - generic [ref=f4e1911]:
+                            - text: "M.R.P:"
+                            - generic [ref=f4e1912]:
+                              - generic [ref=f4e1913]: ₹89,900
+                              - text: ₹89,900
+                        - text: (16% off)
+                      - generic [ref=f4e1914]: Save extra with No Cost EMI
+                    - generic [ref=f4e1921]:
+                      - generic [ref=f4e1922]: FREE delivery Mon, 21 Dec
+                      - generic [ref=f4e1924]: Or fastest delivery Tomorrow 6 am - 10 am
+                    - generic [ref=f4e1939] [cursor=pointer]:
+                      - button "Add to cart" [ref=f4e1940]
+                      - generic [aria-hidden] [ref=f4e1941]: Add to cart
+                    - group "colours available" [ref=f4e1943]:
+                      - list [ref=f4e1944]:
+                        - generic [ref=f4e1945]:
+                          - listitem:
+                            - link "Pink":
+                              - /url: /iPhone-16-128-GB-Control/dp/B0DGJ8YZDF/ref=cs_sr_dp_1?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-12
+                              - generic [ref=f4e1946] [cursor=pointer]
+                        - generic [ref=f4e1948]:
+                          - listitem:
+                            - link "Black":
+                              - /url: /iPhone-16-128-GB-Control/dp/B0HLX4GZPG/ref=cs_sr_dp_2?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-12
+                              - generic [ref=f4e1949] [cursor=pointer]
+                        - generic [ref=f4e1951]:
+                          - listitem:
+                            - link "Teal":
+                              - /url: /iPhone-16-128-GB-Control/dp/B0HLX94V75/ref=cs_sr_dp_3?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-12
+                              - generic [ref=f4e1952] [cursor=pointer]
+                        - generic [ref=f4e1954]:
+                          - listitem:
+                            - link "Ultramarine":
+                              - /url: /iPhone-16-128-GB-Control/dp/B0HLX6Z6XD/ref=cs_sr_dp_4?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-12
+                              - generic [ref=f4e1955] [cursor=pointer]
+                        - generic [ref=f4e1957]:
+                          - listitem:
+                            - link "White":
+                              - /url: /iPhone-16-128-GB-Control/dp/B0HLWZXZ31/ref=cs_sr_dp_5?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-12
+                              - generic [ref=f4e1958] [cursor=pointer]
+            - listitem [ref=f4e1962]:
+              - generic [ref=f4e1968]:
+                - link [aria-hidden] [ref=f4e1974] [cursor=pointer]:
+                  - /url: /iPhone-Duo-256-GB-Display/dp/B0HJB2N388/ref=sr_1_13?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-13
+                - generic [ref=f4e1979]:
+                  - generic [ref=f4e1980]:
+                    - link [ref=f4e1981] [cursor=pointer]:
+                      - /url: /iPhone-Duo-256-GB-Display/dp/B0HJB2N388/ref=sr_1_13?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-13
+                      - heading "iPhone Duo (256 GB) - Night Sky" [level=2] [ref=f4e1982]
+                    - generic "19.26 cm (7.6″) Inner Display, 13.62 cm (5.4″) Super Retina XDR Outer Display, A20 Pro Chip, 48MP Fusion Main Camera" [ref=f4e1984]
+                  - generic [ref=f4e1986]:
+                    - text: "3.1"
+                    - button "3.1 out of 5 stars, rating details" [ref=f4e1988] [cursor=pointer]:
+                      - generic [ref=f4e1990]: 3.1 out of 5 stars
+                    - link "13 ratings" [ref=f4e1992] [cursor=pointer]:
+                      - /url: /iPhone-Duo-256-GB-Display/dp/B0HJB2N388/ref=sr_1_13?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-13#customerReviews
+                      - text: (13)
+                  - generic [ref=f4e1995]:
+                    - generic [ref=f4e1998]:
+                      - generic [ref=f4e1999]: Price, product page
+                      - link "₹2,99,900" [ref=f4e2000] [cursor=pointer]:
+                        - /url: /iPhone-Duo-256-GB-Display/dp/B0HJB2N388/ref=sr_1_13?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-13
+                        - generic [ref=f4e2001]:
+                          - generic [ref=f4e2002]: ₹2,99,900
+                          - generic [aria-hidden] [ref=f4e2003]: ₹2,99,900
+                    - generic [ref=f4e2004]: FREE delivery Thu, 24 Dec
+                    - generic [ref=f4e2022] [cursor=pointer]:
+                      - button "Add to cart" [ref=f4e2023]
+                      - generic [aria-hidden] [ref=f4e2024]: Add to cart
+                    - group "colours available" [ref=f4e2026]:
+                      - list [ref=f4e2027]:
+                        - generic [ref=f4e2028]:
+                          - listitem:
+                            - link "Night Sky":
+                              - /url: /iPhone-Duo-256-GB-Display/dp/B0HJB2N388/ref=cs_sr_dp_1?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-13
+                              - generic [ref=f4e2029] [cursor=pointer]
+                        - generic [ref=f4e2031]:
+                          - listitem:
+                            - link "Star White":
+                              - /url: /iPhone-Duo-256-GB-Display/dp/B0HJB9LQCZ/ref=cs_sr_dp_2?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-13
+                              - generic [ref=f4e2032] [cursor=pointer]
+            - listitem [ref=f4e2036]:
+              - generic [ref=f4e2042]:
+                - link [aria-hidden] [ref=f4e2048] [cursor=pointer]:
+                  - /url: /Samsung-Smartphone-Titanium-Snapdragon-ProVisual/dp/B0DSKMV3ZC/ref=sr_1_14?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-14
+                - generic [ref=f4e2053]:
+                  - generic [ref=f4e2054]:
+                    - heading "Samsung" [level=2] [ref=f4e2057]
+                    - link [ref=f4e2058] [cursor=pointer]:
+                      - /url: /Samsung-Smartphone-Titanium-Snapdragon-ProVisual/dp/B0DSKMV3ZC/ref=sr_1_14?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-14
+                      - heading "Galaxy S25 Ultra 5G AI Smartphone (Titanium Gray, 12GB RAM, 256GB Storage), 200MP Camera, 5000mAh Ultra Long Battery, QHD+ Dynamic AMOLED 2X, Galaxy AI, Knox Security, S Pen Included" [level=2] [ref=f4e2059]
+                  - generic [ref=f4e2060]:
+                    - generic [ref=f4e2061]:
+                      - text: "4.5"
+                      - button "4.5 out of 5 stars, rating details" [ref=f4e2063] [cursor=pointer]:
+                        - generic [ref=f4e2065]: 4.5 out of 5 stars
+                      - link "5,749 ratings" [ref=f4e2067] [cursor=pointer]:
+                        - /url: /Samsung-Smartphone-Titanium-Snapdragon-ProVisual/dp/B0DSKMV3ZC/ref=sr_1_14?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-14#customerReviews
+                        - text: (5.7K)
+                    - generic [ref=f4e2068]: 300+ bought in past month
+                  - generic [ref=f4e2071]:
+                    - generic [ref=f4e2072]:
+                      - generic [ref=f4e2074]:
+                        - generic [ref=f4e2075]: Price, product page
+                        - 'link "₹1,04,999 M.R.P: ₹1,29,999 M.R.P: ₹1,29,999" [ref=f4e2076] [cursor=pointer]':
+                          - /url: /Samsung-Smartphone-Titanium-Snapdragon-ProVisual/dp/B0DSKMV3ZC/ref=sr_1_14?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-14
+                          - generic [ref=f4e2077]:
+                            - generic [ref=f4e2078]: ₹1,04,999
+                            - generic [aria-hidden] [ref=f4e2079]: ₹1,04,999
+                          - generic [ref=f4e2080]: "M.R.P: ₹1,29,999"
+                          - generic [ref=f4e2081]:
+                            - text: "M.R.P:"
+                            - generic [ref=f4e2082]:
+                              - generic [ref=f4e2083]: ₹1,29,999
+                              - text: ₹1,29,999
+                        - text: (19% off)
+                      - generic [ref=f4e2086]:
+                        - generic [ref=f4e2087]: You pay ₹94,999
+                        - text: with coupon
+                    - generic [ref=f4e2090]:
+                      - generic [ref=f4e2091]: FREE delivery Mon, 21 Dec
+                      - generic [ref=f4e2093]: Or fastest delivery Tomorrow 6 am - 10 am
+                    - generic [ref=f4e2108] [cursor=pointer]:
+                      - button "Add to cart" [ref=f4e2109]
+                      - generic [aria-hidden] [ref=f4e2110]: Add to cart
+                    - group "colours available" [ref=f4e2112]:
+                      - list [ref=f4e2113]:
+                        - generic [ref=f4e2114]:
+                          - listitem:
+                            - link "Titanium Gray":
+                              - /url: /Samsung-Smartphone-Titanium-Snapdragon-ProVisual/dp/B0DSKMV3ZC/ref=cs_sr_dp_1?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-14
+                              - generic [ref=f4e2115] [cursor=pointer]
+                        - generic [ref=f4e2117]:
+                          - listitem:
+                            - link "Titanium Black":
+                              - /url: /Samsung-Smartphone-Titanium-Snapdragon-ProVisual/dp/B0DSKNQW8F/ref=cs_sr_dp_2?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-14
+                              - generic [ref=f4e2118] [cursor=pointer]
+                        - generic [ref=f4e2120]:
+                          - listitem:
+                            - link "Titanium Silverblue":
+                              - /url: /Samsung-Smartphone-Titanium-Snapdragon-ProVisual/dp/B0DSKNKCYX/ref=cs_sr_dp_3?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-14
+                              - generic [ref=f4e2121] [cursor=pointer]
+                        - generic [ref=f4e2123]:
+                          - listitem:
+                            - link "Titanium Whitesilver":
+                              - /url: /Samsung-Smartphone-Titanium-Snapdragon-ProVisual/dp/B0DSKL9MQ8/ref=cs_sr_dp_4?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-14
+                              - generic [ref=f4e2124] [cursor=pointer]
+            - listitem [ref=f4e2128]:
+              - generic [ref=f4e2134]:
+                - link [aria-hidden] [ref=f4e2140] [cursor=pointer]:
+                  - /url: /OnePlus-Snapdragon%C2%AE-Smarter-Lifetime-Warranty/dp/B0HHR9DL2P/ref=sr_1_15?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-15
+                - generic [ref=f4e2145]:
+                  - generic [ref=f4e2146]:
+                    - heading "OnePlus" [level=2] [ref=f4e2149]
+                    - link [ref=f4e2150] [cursor=pointer]:
+                      - /url: /OnePlus-Snapdragon%C2%AE-Smarter-Lifetime-Warranty/dp/B0HHR9DL2P/ref=sr_1_15?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-15
+                      - heading "13s | Snapdragon® 8 Elite | Smarter with OnePlus AI | Lifetime Display Warranty | 16GB+512GB | Black Velvet" [level=2] [ref=f4e2151]
+                  - generic [ref=f4e2152]:
+                    - generic [ref=f4e2153]:
+                      - text: "4.4"
+                      - button "4.4 out of 5 stars, rating details" [ref=f4e2155] [cursor=pointer]:
+                        - generic [ref=f4e2157]: 4.4 out of 5 stars
+                      - link "93 ratings" [ref=f4e2159] [cursor=pointer]:
+                        - /url: /OnePlus-Snapdragon%C2%AE-Smarter-Lifetime-Warranty/dp/B0HHR9DL2P/ref=sr_1_15?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-15#customerReviews
+                        - text: (93)
+                    - generic [ref=f4e2160]: 200+ bought in past month
+                  - generic [ref=f4e2163]:
+                    - generic [ref=f4e2164]:
+                      - link "Limited time deal" [ref=f4e2166] [cursor=pointer]:
+                        - /url: /deals
+                      - generic [ref=f4e2172]:
+                        - generic [ref=f4e2173]: Price, product page
+                        - 'link "₹67,997 M.R.P: ₹89,999 M.R.P: ₹89,999" [ref=f4e2174] [cursor=pointer]':
+                          - /url: /OnePlus-Snapdragon%C2%AE-Smarter-Lifetime-Warranty/dp/B0HHR9DL2P/ref=sr_1_15?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-15
+                          - generic [ref=f4e2175]:
+                            - generic [ref=f4e2176]: ₹67,997
+                            - generic [aria-hidden] [ref=f4e2177]: ₹67,997
+                          - generic [ref=f4e2178]: "M.R.P: ₹89,999"
+                          - generic [ref=f4e2179]:
+                            - text: "M.R.P:"
+                            - generic [ref=f4e2180]:
+                              - generic [ref=f4e2181]: ₹89,999
+                              - text: ₹89,999
+                        - text: (24% off)
+                      - generic [ref=f4e2182]: Save extra with No Cost EMI
+                    - generic [ref=f4e2189]:
+                      - generic [ref=f4e2190]: FREE delivery Mon, 21 Dec
+                      - generic [ref=f4e2192]: Or fastest delivery Tomorrow 6 am - 10 am
+                    - generic [ref=f4e2207] [cursor=pointer]:
+                      - button "Add to cart" [ref=f4e2208]
+                      - generic [aria-hidden] [ref=f4e2209]: Add to cart
+                    - group "colours available" [ref=f4e2211]:
+                      - list [ref=f4e2212]:
+                        - generic [ref=f4e2213]:
+                          - listitem:
+                            - link "Black Velvet":
+                              - /url: /OnePlus-Snapdragon%C2%AE-Smarter-Lifetime-Warranty/dp/B0HHR9DL2P/ref=cs_sr_dp_1?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-15
+                              - generic [ref=f4e2214] [cursor=pointer]
+                        - generic [ref=f4e2216]:
+                          - listitem:
+                            - link "Green Silk":
+                              - /url: /OnePlus-Snapdragon%C2%AE-Smarter-Lifetime-Warranty/dp/B0HHRM5FW8/ref=cs_sr_dp_2?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-15
+                              - generic [ref=f4e2217] [cursor=pointer]
+            - listitem [ref=f4e2221]:
+              - generic [ref=f4e2227]:
+                - link [aria-hidden] [ref=f4e2233] [cursor=pointer]:
+                  - /url: /Apple-iPhone-17e-256-GB/dp/B0GQVQY8B7/ref=sr_1_16?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-16
+                - generic [ref=f4e2238]:
+                  - generic [ref=f4e2239]:
+                    - heading "Apple" [level=2] [ref=f4e2242]
+                    - link [ref=f4e2243] [cursor=pointer]:
+                      - /url: /Apple-iPhone-17e-256-GB/dp/B0GQVQY8B7/ref=sr_1_16?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-16
+                      - 'heading "iPhone 17e 256 GB: 15.40 cm (6.1″) Super Retina XDR Display, A19 Chip, All-Day Battery Life, 48MP Fusion Camera, 256GB Starting Storage; Soft Pink" [level=2] [ref=f4e2244]'
+                  - generic [ref=f4e2245]:
+                    - generic [ref=f4e2246]:
+                      - text: "4.3"
+                      - button "4.3 out of 5 stars, rating details" [ref=f4e2248] [cursor=pointer]:
+                        - generic [ref=f4e2250]: 4.3 out of 5 stars
+                      - link "290 ratings" [ref=f4e2252] [cursor=pointer]:
+                        - /url: /Apple-iPhone-17e-256-GB/dp/B0GQVQY8B7/ref=sr_1_16?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-16#customerReviews
+                        - text: (290)
+                    - generic [ref=f4e2253]: 200+ bought in past month
+                  - generic [ref=f4e2256]:
+                    - generic [ref=f4e2257]:
+                      - generic [ref=f4e2259]:
+                        - generic [ref=f4e2260]: Price, product page
+                        - 'link "₹74,990 M.R.P: ₹79,900 M.R.P: ₹79,900" [ref=f4e2261] [cursor=pointer]':
+                          - /url: /Apple-iPhone-17e-256-GB/dp/B0GQVQY8B7/ref=sr_1_16?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-16
+                          - generic [ref=f4e2262]:
+                            - generic [ref=f4e2263]: ₹74,990
+                            - generic [aria-hidden] [ref=f4e2264]: ₹74,990
+                          - generic [ref=f4e2265]: "M.R.P: ₹79,900"
+                          - generic [ref=f4e2266]:
+                            - text: "M.R.P:"
+                            - generic [ref=f4e2267]:
+                              - generic [ref=f4e2268]: ₹79,900
+                              - text: ₹79,900
+                        - text: (6% off)
+                      - generic [ref=f4e2269]: Up to 5% back with Amazon Pay ICICI card
+                    - generic [ref=f4e2276]:
+                      - generic [ref=f4e2277]: FREE delivery Fri, 25 Dec
+                      - generic [ref=f4e2279]: Or fastest delivery Tomorrow 6 am - 10 am
+                    - generic [ref=f4e2294] [cursor=pointer]:
+                      - button "Add to cart" [ref=f4e2295]
+                      - generic [aria-hidden] [ref=f4e2296]: Add to cart
+                    - group "colours available" [ref=f4e2298]:
+                      - list [ref=f4e2299]:
+                        - generic [ref=f4e2300]:
+                          - listitem:
+                            - link "Soft Pink":
+                              - /url: /Apple-iPhone-17e-256-GB/dp/B0GQVQY8B7/ref=cs_sr_dp_1?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-16
+                              - generic [ref=f4e2301] [cursor=pointer]
+                        - generic [ref=f4e2303]:
+                          - listitem:
+                            - link "Black":
+                              - /url: /Apple-iPhone-17e-256-GB/dp/B0H4W16NKC/ref=cs_sr_dp_2?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-16
+                              - generic [ref=f4e2304] [cursor=pointer]
+                        - generic [ref=f4e2306]:
+                          - listitem:
+                            - link "White":
+                              - /url: /Apple-iPhone-17e-256-GB/dp/B0H4VM1XLD/ref=cs_sr_dp_3?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-16
+                              - generic [ref=f4e2307] [cursor=pointer]
+            - listitem [ref=f4e2311]:
+              - generic [ref=f4e2317]:
+                - link [aria-hidden] [ref=f4e2323] [cursor=pointer]:
+                  - /url: /OnePlus-Segments-Dimensity-Processor-Recording/dp/B0GVYGLNH7/ref=sr_1_17?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-17
+                - generic [ref=f4e2328]:
+                  - generic [ref=f4e2329]:
+                    - heading "OnePlus" [level=2] [ref=f4e2332]
+                    - link [ref=f4e2333] [cursor=pointer]:
+                      - /url: /OnePlus-Segments-Dimensity-Processor-Recording/dp/B0GVYGLNH7/ref=sr_1_17?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-17
+                      - heading "Nord CE6 Lite | 8GB+128GB | Vivid Mint | Segment's Fastest Dimensity 7400 Apex Processor | 7000mAh Battery | Segment's Highest 144Hz Refresh Rate | 50MP Main Camera, 4K Video Recording" [level=2] [ref=f4e2334]
+                  - generic [ref=f4e2335]:
+                    - generic [ref=f4e2336]:
+                      - text: "4.3"
+                      - button "4.3 out of 5 stars, rating details" [ref=f4e2338] [cursor=pointer]:
+                        - generic [ref=f4e2340]: 4.3 out of 5 stars
+                      - link "1,895 ratings" [ref=f4e2342] [cursor=pointer]:
+                        - /url: /OnePlus-Segments-Dimensity-Processor-Recording/dp/B0GVYGLNH7/ref=sr_1_17?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-17#customerReviews
+                        - text: (1.8K)
+                    - generic [ref=f4e2343]: 500+ bought in past month
+                  - generic [ref=f4e2346]:
+                    - generic [ref=f4e2347]:
+                      - generic [ref=f4e2349]:
+                        - generic [ref=f4e2350]: Price, product page
+                        - 'link "₹30,997 M.R.P: ₹33,999 M.R.P: ₹33,999" [ref=f4e2351] [cursor=pointer]':
+                          - /url: /OnePlus-Segments-Dimensity-Processor-Recording/dp/B0GVYGLNH7/ref=sr_1_17?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-17
+                          - generic [ref=f4e2352]:
+                            - generic [ref=f4e2353]: ₹30,997
+                            - generic [aria-hidden] [ref=f4e2354]: ₹30,997
+                          - generic [ref=f4e2355]: "M.R.P: ₹33,999"
+                          - generic [ref=f4e2356]:
+                            - text: "M.R.P:"
+                            - generic [ref=f4e2357]:
+                              - generic [ref=f4e2358]: ₹33,999
+                              - text: ₹33,999
+                        - text: (9% off)
+                      - generic [ref=f4e2359]: Up to 5% back with Amazon Pay ICICI card
+                    - generic [ref=f4e2366]:
+                      - generic [ref=f4e2367]: FREE delivery Mon, 21 Dec
+                      - generic [ref=f4e2369]: Or fastest delivery Tomorrow 6 am - 10 am
+                    - generic [ref=f4e2384] [cursor=pointer]:
+                      - button "Add to cart" [ref=f4e2385]
+                      - generic [aria-hidden] [ref=f4e2386]: Add to cart
+                    - group "colours available" [ref=f4e2388]:
+                      - list [ref=f4e2389]:
+                        - generic [ref=f4e2390]:
+                          - listitem:
+                            - link "Vivid Mint":
+                              - /url: /OnePlus-Segments-Dimensity-Processor-Recording/dp/B0GVYGLNH7/ref=cs_sr_dp_1?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-17
+                              - generic [ref=f4e2391] [cursor=pointer]
+                        - generic [ref=f4e2393]:
+                          - listitem:
+                            - link "Hyper Black":
+                              - /url: /OnePlus-Segments-Dimensity-Processor-Recording/dp/B0GVYXPZBS/ref=cs_sr_dp_2?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-17
+                              - generic [ref=f4e2394] [cursor=pointer]
+            - listitem [ref=f4e2398]:
+              - generic [ref=f4e2404]:
+                - generic [ref=f4e2406]:
+                  - group "Best sellerin Smartphones" [ref=f4e2412]:
+                    - generic "Best seller" [ref=f4e2414]
+                  - link [aria-hidden] [ref=f4e2418] [cursor=pointer]:
+                    - /url: /OnePlus-48-Months-Smoothness-Military-Grade-Durability/dp/B0H7SCVXYP/ref=sr_1_18?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-18
+                - generic [ref=f4e2423]:
+                  - generic [ref=f4e2424]:
+                    - heading "OnePlus" [level=2] [ref=f4e2427]
+                    - link [ref=f4e2428] [cursor=pointer]:
+                      - /url: /OnePlus-48-Months-Smoothness-Military-Grade-Durability/dp/B0H7SCVXYP/ref=sr_1_18?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-18
+                      - heading "N6x | 4GB+128GB | Ice Blue | 7000mAh Battery | Power for Days | 48-Months Smoothness | Smooth 120Hz Display | Largest 5300mm2 Cooling System | Military-Grade Durability" [level=2] [ref=f4e2429]
+                  - generic [ref=f4e2430]:
+                    - generic [ref=f4e2431]:
+                      - text: "3.8"
+                      - button "3.8 out of 5 stars, rating details" [ref=f4e2433] [cursor=pointer]:
+                        - generic [ref=f4e2435]: 3.8 out of 5 stars
+                      - link "747 ratings" [ref=f4e2437] [cursor=pointer]:
+                        - /url: /OnePlus-48-Months-Smoothness-Military-Grade-Durability/dp/B0H7SCVXYP/ref=sr_1_18?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-18#customerReviews
+                        - text: (747)
+                    - generic [ref=f4e2438]: 3K+ bought in past month
+                  - generic [ref=f4e2441]:
+                    - generic [ref=f4e2442]:
+                      - link "Limited time deal" [ref=f4e2444] [cursor=pointer]:
+                        - /url: /deals
+                      - generic [ref=f4e2450]:
+                        - generic [ref=f4e2451]: Price, product page
+                        - 'link "₹19,997 M.R.P: ₹28,999 M.R.P: ₹28,999" [ref=f4e2452] [cursor=pointer]':
+                          - /url: /OnePlus-48-Months-Smoothness-Military-Grade-Durability/dp/B0H7SCVXYP/ref=sr_1_18?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-18
+                          - generic [ref=f4e2453]:
+                            - generic [ref=f4e2454]: ₹19,997
+                            - generic [aria-hidden] [ref=f4e2455]: ₹19,997
+                          - generic [ref=f4e2456]: "M.R.P: ₹28,999"
+                          - generic [ref=f4e2457]:
+                            - text: "M.R.P:"
+                            - generic [ref=f4e2458]:
+                              - generic [ref=f4e2459]: ₹28,999
+                              - text: ₹28,999
+                        - text: (31% off)
+                      - generic [ref=f4e2460]: Up to 5% back with Amazon Pay ICICI card
+                    - generic [ref=f4e2467]:
+                      - generic [ref=f4e2468]: FREE delivery Mon, 21 Dec
+                      - generic [ref=f4e2470]: Or fastest delivery Tomorrow 6 am - 10 am
+                    - generic [ref=f4e2485] [cursor=pointer]:
+                      - button "Add to cart" [ref=f4e2486]
+                      - generic [aria-hidden] [ref=f4e2487]: Add to cart
+                    - group "colours available" [ref=f4e2489]:
+                      - list [ref=f4e2490]:
+                        - generic [ref=f4e2491]:
+                          - listitem:
+                            - link "Ice Blue":
+                              - /url: /OnePlus-48-Months-Smoothness-Military-Grade-Durability/dp/B0H7SCVXYP/ref=cs_sr_dp_1?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-18
+                              - generic [ref=f4e2492] [cursor=pointer]
+                        - generic [ref=f4e2494]:
+                          - listitem:
+                            - link "Burgundy Red":
+                              - /url: /OnePlus-48-Months-Smoothness-Military-Grade-Durability/dp/B0H7SB1JH7/ref=cs_sr_dp_2?crid=31ZVUJC2TS932&dib=eyJ2IjoiMSJ9.M5hGqm3bbg_bwIhJDU664R-mwWaDLLifGmhuuDDRCEd5FUmiL5VYM_hU49ZhH8YyJm-Epq7oz6fkL6B-pnKFR17dfKpPVnl-S9NEdMbvgs4dIvgzvASN204cM1Fx0UnuagJ8-Xh2ijWzK3CGyo-adRts-vl23zXGzqElKJz563C7QKHZHxiw8nlTUiOiIl8hPUTTF1GPyw7f23YBF_jXSzfi0GSPskEyeEu2QWQYBFU.9IDEuG_X0p_Eqkd9-FKXfZyWRH_2SN_LUkXaFlxUjYs&dib_tag=se&keywords=Iphone+18+Pro&qid=1797688978&sprefix=iphone+18+pro%2Caps%2C583&sr=8-18
+                              - generic [ref=f4e2495] [cursor=pointer]
+            - generic [ref=f4e2504]:
+              - generic "Related searches in Iphone 18 Pro" [ref=f4e2505]:
+                - heading "Related searches" [level=2] [ref=f4e2508]
+              - list [ref=f4e2510]:
+                - generic [ref=f4e2511]:
+                  - listitem [ref=f4e2512]:
+                    - link "iphone 14 pro" [ref=f4e2514] [cursor=pointer]:
+                      - /url: /s?k=iphone+14+pro&ref=rsl_sug_0_0&pd_rd_w=uvgkL&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=vMKyE&pd_rd_r=ccedcc08-837e-4762-9878-59ec484ff8b9&qid=1797688978
+                  - listitem [ref=f4e2520]:
+                    - link "iphone 15" [ref=f4e2522] [cursor=pointer]:
+                      - /url: /s?k=iphone+15&ref=rsl_sug_0_3&pd_rd_w=uvgkL&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=vMKyE&pd_rd_r=ccedcc08-837e-4762-9878-59ec484ff8b9&qid=1797688978
+                - generic [ref=f4e2528]:
+                  - listitem [ref=f4e2529]:
+                    - link "iphone 14" [ref=f4e2531] [cursor=pointer]:
+                      - /url: /s?k=iphone+14&ref=rsl_sug_0_1&pd_rd_w=uvgkL&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=vMKyE&pd_rd_r=ccedcc08-837e-4762-9878-59ec484ff8b9&qid=1797688978
+                  - listitem [ref=f4e2537]:
+                    - link "iphone 18 pro max" [ref=f4e2539] [cursor=pointer]:
+                      - /url: /s?k=iphone+18+pro+max&ref=rsl_sug_0_4&pd_rd_w=uvgkL&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=vMKyE&pd_rd_r=ccedcc08-837e-4762-9878-59ec484ff8b9&qid=1797688978
+                - generic [ref=f4e2545]:
+                  - listitem [ref=f4e2546]:
+                    - link "iphone 13" [ref=f4e2548] [cursor=pointer]:
+                      - /url: /s?k=iphone+13&ref=rsl_sug_0_2&pd_rd_w=uvgkL&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=vMKyE&pd_rd_r=ccedcc08-837e-4762-9878-59ec484ff8b9&qid=1797688978
+                  - listitem [ref=f4e2554]:
+                    - link "iphone 8 pro" [ref=f4e2556] [cursor=pointer]:
+                      - /url: /s?k=iphone+8+pro&ref=rsl_sug_0_5&pd_rd_w=uvgkL&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=HZFQDJR7N3MSPN7VB5EW&pd_rd_wg=vMKyE&pd_rd_r=ccedcc08-837e-4762-9878-59ec484ff8b9&qid=1797688978
+            - navigation "pagination" [ref=f4e2564]:
+              - list [ref=f4e2566]:
+                - listitem [ref=f4e2567]:
+                  - button "Previous" [disabled] [ref=f4e2569]
+                - listitem [ref=f4e2572]:
+                  - button "Page 1" [ref=f4e2574]: "1"
+                - listitem [ref=f4e2575]:
+                  - button "Go to page 2" [ref=f4e2577] [cursor=pointer]: "2"
+                - listitem [ref=f4e2578]:
+                  - button "Go to page 3" [ref=f4e2580] [cursor=pointer]: "3"
+                - listitem [aria-hidden] [ref=f4e2581]:
+                  - img [aria-hidden] [ref=f4e2584]: ...
+                - listitem [ref=f4e2586]:
+                  - button "20" [disabled] [ref=f4e2588]
+                - listitem [ref=f4e2589]:
+                  - button "Go to next page, page 2" [ref=f4e2591] [cursor=pointer]: Next
+            - generic [ref=f4e2599]:
+              - heading "Need help?" [level=2] [ref=f4e2602]
+              - generic [ref=f4e2603]:
+                - link "Visit the help section" [ref=f4e2604] [cursor=pointer]:
+                  - /url: /gp/help/customer/display.html?nodeId=201889520
+                - text: or
+                - link "contact us" [ref=f4e2605] [cursor=pointer]:
+                  - /url: /gp/help/customer/contact-us
+          - link "Go back to filtering menu" [ref=f4e2606] [cursor=pointer]:
+            - /url: "#s-skipLinkTargetForFilterOptions"
+        - dialog "Filters" [ref=f4e2607]:
+          - generic [ref=f4e2608]:
+            - link "Skip to main search results" [ref=f4e2609] [cursor=pointer]:
+              - /url: "#s-skipLinkTargetForMainSearchResults"
+            - generic [ref=f4e2615]:
+              - group [ref=f4e2616]:
+                - heading "Delivery Day" [level=2] [ref=f4e2617]
+                - list "Delivery Day" [ref=f4e2618]:
+                  - listitem [ref=f4e2619]:
+                    - link "Apply the filter Get It by Tomorrow to narrow results" [ref=f4e2621] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_90%3A6741118031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=6741116031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_90_1&ds=v1%3ArZ9Z%2FBYB6J%2BC0F%2FnehuCa4DYvpfFqX2FyXU9VvXdJow
+                      - checkbox [aria-hidden] [ref=f4e2624]
+                      - text: Get It by Tomorrow
+                  - listitem [ref=f4e2626]:
+                    - link "Apply the filter Get It in 2 Days to narrow results" [ref=f4e2628] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_90%3A20912642031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=6741116031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_90_2&ds=v1%3AIXtVf6tptdIvaOovT2u%2BZkOqn2l7UJ3Uz6vd7zLtWUQ
+                      - checkbox [aria-hidden] [ref=f4e2631]
+                      - text: Get It in 2 Days
+                - heading "Eligible for Free Delivery" [level=2] [ref=f4e2633]
+                - list "Eligible for Free Delivery" [ref=f4e2634]:
+                  - listitem [ref=f4e2635]:
+                    - link "Apply the filter Free Shipping to narrow results" [ref=f4e2637] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_free_shipping_eligible%3A205563695031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=205563694031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3A1eqIB8%2FDzl3wBIrpzutxg8c9v2%2Fa47eDLvAvSaxZ%2F5o
+                      - checkbox [aria-hidden] [ref=f4e2640]
+                      - text: Free Shipping
+                      - generic [ref=f4e2642]: Get FREE Shipping on eligible orders shipped by Amazon
+              - group [ref=f4e2643]:
+                - heading "Brands" [level=2] [ref=f4e2644]
+                - list "Brands" [ref=f4e2645]:
+                  - listitem [ref=f4e2646]:
+                    - link "Apply the filter Apple to narrow results" [ref=f4e2648] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_123%3A110955&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=91049095031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_123_1&ds=v1%3A7WJCplNewrl7xqR3qPiE0kUMUp2XSBf6OtvbIT%2FHQAY
+                      - checkbox [aria-hidden] [ref=f4e2651]
+                      - text: Apple
+                  - listitem [ref=f4e2653]:
+                    - link "Apply the filter OPPO to narrow results" [ref=f4e2655] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_123%3A559198&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=91049095031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_123_2&ds=v1%3A%2Bqy%2FOlI%2FPfeuDJin1lPgA2hFvayoEj%2Fh7%2B61S7nbGy0
+                      - checkbox [aria-hidden] [ref=f4e2658]
+                      - text: OPPO
+                  - listitem [ref=f4e2660]:
+                    - link "Apply the filter Xiaomi to narrow results" [ref=f4e2662] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_123%3A338933&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=91049095031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_123_3&ds=v1%3AT%2FYTpbH7NS4f%2FqnQfjhEbUHgQj7WdHlU4u%2FE2RkFxFs
+                      - checkbox [aria-hidden] [ref=f4e2665]
+                      - text: Xiaomi
+                  - listitem [ref=f4e2667]:
+                    - link "Apply the filter Redmi to narrow results" [ref=f4e2669] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_123%3A339703&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=91049095031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_123_4&ds=v1%3AXUlkF2X%2BJePIVKSZqbJaSAtAo6bh0BdzJEojV39%2Bw2o
+                      - checkbox [aria-hidden] [ref=f4e2672]
+                      - text: Redmi
+                  - listitem [ref=f4e2674]:
+                    - link "Apply the filter realme to narrow results" [ref=f4e2676] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_123%3A568349&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=91049095031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_123_5&ds=v1%3AGGzcmtVVfIxKfkWE%2Fu1yOiJeHYIwZqP1hPIscolpn5U
+                      - checkbox [aria-hidden] [ref=f4e2679]
+                      - text: realme
+                  - listitem [ref=f4e2681]:
+                    - link "Apply the filter Karbonn to narrow results" [ref=f4e2683] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_123%3A149338&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=91049095031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_123_6&ds=v1%3AJW9pinuS3QGOLpTLJZeUcEW7oa5jqjpis2YAYmhT%2BVg
+                      - checkbox [aria-hidden] [ref=f4e2686]
+                      - text: Karbonn
+              - group [ref=f4e2688]:
+                - heading "Storage Capacity" [level=2] [ref=f4e2689]
+                - list "Storage Capacity" [ref=f4e2690]:
+                  - listitem [ref=f4e2691]:
+                    - link "Apply the filter 128 GB to narrow results" [ref=f4e2693] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-1003492455111%3A81332994031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=44349045031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-1003492455111_1&ds=v1%3AKfjwisr%2BKbUCW32cu9Dpl%2FeDOEGF%2BQPyRhB2q9pSgq4
+                      - checkbox [aria-hidden] [ref=f4e2696]
+                      - text: 128 GB
+                  - listitem [ref=f4e2698]:
+                    - link "Apply the filter 256 GB to narrow results" [ref=f4e2700] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-1003492455111%3A81332996031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=44349045031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-1003492455111_2&ds=v1%3AoW8GGfA6OzGW7vNDaFP1K6U%2F0QlD4RhEAOS3TEitIFU
+                      - checkbox [aria-hidden] [ref=f4e2703]
+                      - text: 256 GB
+                  - listitem [ref=f4e2705]:
+                    - link "Apply the filter 512 GB & above to narrow results" [ref=f4e2707] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-1003492455111%3A92070749031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=44349045031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-1003492455111_3&ds=v1%3ASRJ2KBqZFlaRtvD2v93hMpiAz7mdf546vJG5Xr6Bz2c
+                      - checkbox [aria-hidden] [ref=f4e2710]
+                      - text: 512 GB & above
+              - group [ref=f4e2712]:
+                - heading "Customer Reviews" [level=2] [ref=f4e2713]
+                - list "Customer Reviews" [ref=f4e2714]:
+                  - listitem [ref=f4e2715]:
+                    - link "Apply the filter 4 Stars & Up to narrow results" [ref=f4e2718] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_72%3A1318476031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=1318475031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_72_1&ds=v1%3AkfjmlgaBXuE%2FhpzPH30eWnCoZ2qwE9NJdGWNlqeP6vA
+                      - generic [ref=f4e2719]: 4 Stars
+                      - text: "& Up"
+              - group [ref=f4e2721]:
+                - heading "Item Condition" [level=2] [ref=f4e2722]
+                - list "Item Condition" [ref=f4e2723]:
+                  - listitem [ref=f4e2724]:
+                    - link "Apply the filter New to narrow results" [ref=f4e2726] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_condition-type%3A8609960031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=8609959031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_condition-type_1&ds=v1%3AkF2zXe6TdZosREirRGslnlnnaITN%2B8JJlipkvro4OcQ
+                      - checkbox [aria-hidden] [ref=f4e2729]
+                      - text: New
+              - group [ref=f4e2731]:
+                - heading "Discount" [level=2] [ref=f4e2732]
+                - list "Discount" [ref=f4e2733]:
+                  - listitem [ref=f4e2734]:
+                    - link "10% Off or more" [ref=f4e2736] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_pct-off-with-tax%3A2665399031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=2665398031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_pct-off-with-tax_1&ds=v1%3ApRapuZ7hu8V8D2qiYT0YgZTSSO2Bn7Oj4aTboeWl4dk
+                  - listitem [ref=f4e2737]:
+                    - link "25% Off or more" [ref=f4e2739] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_pct-off-with-tax%3A2665400031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=2665398031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_pct-off-with-tax_2&ds=v1%3Af1x4KEXE61b7hiGk8X6mVSF6Ke4CCglVt2Ti3tSwCr8
+                  - listitem [ref=f4e2740]:
+                    - link "35% Off or more" [ref=f4e2742] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_pct-off-with-tax%3A2665402031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=2665398031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_pct-off-with-tax_3&ds=v1%3AfcwxC%2Fo%2FozBz%2BNcCQG%2B4e6H7gPTCU7bROoVssjSQX0Q
+                  - listitem [ref=f4e2743]:
+                    - generic [ref=f4e2744]: 50% Off or more
+                  - listitem [ref=f4e2745]:
+                    - generic [ref=f4e2746]: 60% Off or more
+                  - listitem [ref=f4e2747]:
+                    - generic [ref=f4e2748]: 70% Off or more
+              - group [ref=f4e2749]:
+                - heading "Cellular Technology" [level=2] [ref=f4e2750]
+                - list "Cellular Technology" [ref=f4e2751]:
+                  - listitem [ref=f4e2752]:
+                    - link "Apply the filter 5G to narrow results" [ref=f4e2754] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-1003469290111%3A33962382031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=33962288031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-1003469290111_1&ds=v1%3AYrHEfm1P8SYXxje4%2F6eP8rAppaWQxEfDHPGeFrzI9XQ
+                      - checkbox [aria-hidden] [ref=f4e2757]
+                      - text: 5G
+              - group [ref=f4e2759]:
+                - generic [ref=f4e2760]:
+                  - generic [ref=f4e2761]: Price
+                  - generic [ref=f4e2764]:
+                    - generic [ref=f4e2765]:
+                      - generic [ref=f4e2766]: ₹12,400
+                      - generic [aria-hidden] [ref=f4e2767]: –
+                      - generic [ref=f4e2768]: ₹292,300+
+                    - generic [ref=f4e2771]:
+                      - generic:
+                        - slider "Minimum price": "0"
+                      - generic [ref=f4e2772]:
+                        - slider "Maximum price": "180"
+                - list [ref=f4e2773]:
+                  - listitem [ref=f4e2774]:
+                    - link "Up to ₹85,000" [ref=f4e2776] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_36%3A-8500000&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=1318502031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_36_1&ds=v1%3AxwMXJTNXG8ZA9xZ9z4imgreBwfoydLLmczQrBKgZ4xA
+                  - listitem [ref=f4e2777]:
+                    - link "₹85,000 - ₹185,000" [ref=f4e2779] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_36%3A8500000-18500000&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=1318502031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_36_2&ds=v1%3A1ww56aUP0NkNyDW1TO0WnOxYqoukDp0Rxu%2FRtkNIXy0
+                  - listitem [ref=f4e2780]:
+                    - link "Over ₹185,000" [ref=f4e2782] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_36%3A18500000-&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=1318502031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_36_3&ds=v1%3ARx33vKjzhsZmH7rDplLMQ%2F10KAXermTSKZPukTtFN88
+              - group [ref=f4e2783]:
+                - heading "RAM Size" [level=2] [ref=f4e2784]
+                - list "RAM Size" [ref=f4e2785]:
+                  - listitem [ref=f4e2786]:
+                    - link "Apply the filter 4 to 5.9 GB to narrow results" [ref=f4e2788] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-1003495121111%3A44897296031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=44897277031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-1003495121111_1&ds=v1%3Abp7URng2vpbfvsjZ6JJMefg6Xam4fYxrMZkEgxRO%2BWU
+                      - checkbox [aria-hidden] [ref=f4e2791]
+                      - text: 4 to 5.9 GB
+                  - listitem [ref=f4e2793]:
+                    - link "Apply the filter 8 to 9.9 GB to narrow results" [ref=f4e2795] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-1003495121111%3A44897288031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=44897277031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-1003495121111_2&ds=v1%3A8g8m91r%2FOSdQA1W%2BILOae6buL7x%2BWaDQkh3oDDHTdm0
+                      - checkbox [aria-hidden] [ref=f4e2798]
+                      - text: 8 to 9.9 GB
+                  - listitem [ref=f4e2800]:
+                    - link "Apply the filter 10 GB & Above to narrow results" [ref=f4e2802] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-1003495121111%3A44897292031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=44897277031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-1003495121111_3&ds=v1%3AgD9jz6ZmYq509uDd7v855kVe5YZU%2Fg3JooIiSuZ7ykw
+                      - checkbox [aria-hidden] [ref=f4e2805]
+                      - text: 10 GB & Above
+              - group [ref=f4e2807]:
+                - heading "Availability" [level=2] [ref=f4e2808]
+                - list "Availability" [ref=f4e2809]:
+                  - listitem [ref=f4e2810]:
+                    - link "Apply the filter Include Out of Stock to narrow results" [ref=f4e2812] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_availability%3A1318485031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=1318483031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_availability_2&ds=v1%3AH0JvHAMPP3kFAfkP%2B4FNky%2F%2FHC8Lr7gbk81JibGbTLU
+                      - checkbox [aria-hidden] [ref=f4e2815]
+                      - text: Include Out of Stock
+              - group [ref=f4e2817]:
+                - heading "Battery Capacity" [level=2] [ref=f4e2818]
+                - list "Battery Capacity" [ref=f4e2819]:
+                  - listitem [ref=f4e2820]:
+                    - link "Apply the filter Up to 2,999 mAh to narrow results" [ref=f4e2822] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101015098008111%3A91805328031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=91805324031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101015098008111_1&ds=v1%3AecOUg6HJmT0yiXiIU9FUpaq3WaO2NBC5k8k8TO1j0QA
+                      - checkbox [aria-hidden] [ref=f4e2825]
+                      - text: Up to 2,999 mAh
+                  - listitem [ref=f4e2827]:
+                    - link "Apply the filter 6,000 mAh & Above to narrow results" [ref=f4e2829] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101015098008111%3A92071917031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=91805324031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101015098008111_2&ds=v1%3AY%2BgvIop23PtVKygYnowzksU3%2FLt%2FlMDEebqn1utUMcE
+                      - checkbox [aria-hidden] [ref=f4e2832]
+                      - text: 6,000 mAh & Above
+              - group [ref=f4e2834]:
+                - heading "Screen Size" [level=2] [ref=f4e2835]
+                - list "Screen Size" [ref=f4e2836]:
+                  - listitem [ref=f4e2837]:
+                    - link "Apply the filter 15 to 17.9 cm to narrow results" [ref=f4e2839] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_feature_browse-bin%3A212266964031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=212266959031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_feature_browse-bin_1&ds=v1%3ASmUNKn7DCSe5lkkTSOCuc%2BQBl4Go8UhGjwxX29SywG4
+                      - checkbox [aria-hidden] [ref=f4e2842]
+                      - text: 15 to 17.9 cm
+              - group [ref=f4e2844]:
+                - heading "Pay On Delivery" [level=2] [ref=f4e2845]
+                - list "Pay On Delivery" [ref=f4e2846]:
+                  - listitem [ref=f4e2847]:
+                    - link "Apply the filter Eligible for Pay On Delivery to narrow results" [ref=f4e2849] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_is_cod_eligible%3A4931671031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=4931670031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_is_cod_eligible_1&ds=v1%3AbvQ4sicB1VX30OLLkYi7hPse8G3hIhxl6rfwingqzd0
+                      - checkbox [aria-hidden] [ref=f4e2852]
+                      - text: Eligible for Pay On Delivery
+              - group [ref=f4e2854]:
+                - heading "Colour" [level=2] [ref=f4e2855]
+                - list "Colour" [ref=f4e2856]:
+                  - listitem [ref=f4e2857]:
+                    - generic:
+                      - link "Apply the filter Black to narrow results":
+                        - /url: /s?k=Iphone+18+Pro&rh=p_n_size_two_browse-vebin%3A15563995031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=15563994031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_size_two_browse-vebin_1&ds=v1%3AUEJ3OT%2BEg5ZerFQCSNTKr5aYAGxT5ViIQn2qNgKDxBY
+                        - generic [ref=f4e2858] [cursor=pointer]
+                  - listitem [ref=f4e2859]:
+                    - generic:
+                      - link "Apply the filter Green to narrow results":
+                        - /url: /s?k=Iphone+18+Pro&rh=p_n_size_two_browse-vebin%3A15564005031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=15563994031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_size_two_browse-vebin_2&ds=v1%3AQj2210qvEWTIt3HFV7aTxXPHq77Xb7HWjRa%2FOADh5%2BE
+                        - generic [ref=f4e2860] [cursor=pointer]
+                  - listitem [ref=f4e2861]:
+                    - generic:
+                      - link "Apply the filter Gold to narrow results":
+                        - /url: /s?k=Iphone+18+Pro&rh=p_n_size_two_browse-vebin%3A15564009031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=15563994031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_size_two_browse-vebin_3&ds=v1%3AOizx%2F191KypbyAJpma7zPaPMdm%2B0PfqOIHIfHqXOixw
+                        - generic [ref=f4e2862] [cursor=pointer]
+                  - listitem [ref=f4e2863]:
+                    - generic:
+                      - link "Apply the filter Grey to narrow results":
+                        - /url: /s?k=Iphone+18+Pro&rh=p_n_size_two_browse-vebin%3A15563996031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=15563994031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_size_two_browse-vebin_4&ds=v1%3AkyJYH6wIaXP%2F65NZ4WoucucPubG8yfdTMGyTUYqAocE
+                        - generic [ref=f4e2864] [cursor=pointer]
+                  - listitem [ref=f4e2865]:
+                    - generic:
+                      - link "Apply the filter Orange to narrow results":
+                        - /url: /s?k=Iphone+18+Pro&rh=p_n_size_two_browse-vebin%3A15564002031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=15563994031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_size_two_browse-vebin_5&ds=v1%3AiEY9RQu%2FhaFlmp7ClNATY5rQgnKV%2BSN6vppHrhwoRYI
+                        - generic [ref=f4e2866] [cursor=pointer]
+                  - listitem [ref=f4e2867]:
+                    - generic:
+                      - link "Apply the filter Purple to narrow results":
+                        - /url: /s?k=Iphone+18+Pro&rh=p_n_size_two_browse-vebin%3A15564008031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=15563994031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_size_two_browse-vebin_6&ds=v1%3ABCHaUcv7Z6UZ9z5cKJNwMX5mKxwpieamQCa6FOBIeLs
+                        - generic [ref=f4e2868] [cursor=pointer]
+                  - listitem [ref=f4e2869]:
+                    - generic:
+                      - link "Apply the filter Silver to narrow results":
+                        - /url: /s?k=Iphone+18+Pro&rh=p_n_size_two_browse-vebin%3A15564010031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=15563994031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_size_two_browse-vebin_7&ds=v1%3AZmcH1wtbbmEBhrAMDC3sJLyZu3DGN%2F7MmxVPf1UQaqM
+                        - generic [ref=f4e2870] [cursor=pointer]
+              - group [ref=f4e2871]:
+                - heading "Mobile Phone Primary Camera Resolution" [level=2] [ref=f4e2872]
+                - list "Mobile Phone Primary Camera Resolution" [ref=f4e2873]:
+                  - listitem [ref=f4e2874]:
+                    - link "Apply the filter Up to 3.9 MP to narrow results" [ref=f4e2876] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_feature_fourteen_browse-bin%3A21329551031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=21345983031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_feature_fourteen_browse-bin_1&ds=v1%3ANC2Is1qSgNJOQlU9AGBoEg3faZlHMUGNQkiNR11k9Jc
+                      - checkbox [aria-hidden] [ref=f4e2879]
+                      - text: Up to 3.9 MP
+                  - listitem [ref=f4e2881]:
+                    - link "Apply the filter 32 MP & Above to narrow results" [ref=f4e2883] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_feature_fourteen_browse-bin%3A21329559031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=21345983031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_feature_fourteen_browse-bin_2&ds=v1%3Avb03QiQPbp9pmTxbhsAQhuJjcHlMsrwl4wZAEqj5hXI
+                      - checkbox [aria-hidden] [ref=f4e2886]
+                      - text: 32 MP & Above
+              - group [ref=f4e2888]:
+                - heading "Camera Resolution" [level=2] [ref=f4e2889]
+                - list "Camera Resolution" [ref=f4e2890]:
+                  - listitem [ref=f4e2891]:
+                    - link "Apply the filter Up to 2.9 MP to narrow results" [ref=f4e2893] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-1004151207091%3A1898703031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=1898694031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-1004151207091_1&ds=v1%3ATLYGqOvMNKEmk67PbqcTjatCiCw1zkMjOxT%2F%2FAb8n4s
+                      - checkbox [aria-hidden] [ref=f4e2896]
+                      - text: Up to 2.9 MP
+                  - listitem [ref=f4e2898]:
+                    - link "Apply the filter 20 MP & above to narrow results" [ref=f4e2900] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-1004151207091%3A1898707031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=1898694031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-1004151207091_2&ds=v1%3Aw0j8z7ihNdKofw7kz2bXWowpbdBHEChEpkRpRFGzFK0
+                      - checkbox [aria-hidden] [ref=f4e2903]
+                      - text: 20 MP & above
+              - group [ref=f4e2905]:
+                - heading "Display Type" [level=2] [ref=f4e2906]
+                - list "Display Type" [ref=f4e2907]:
+                  - listitem [ref=f4e2908]:
+                    - link "Apply the filter AMOLED to narrow results" [ref=f4e2910] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101013595158111%3A66009619031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=66009617031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101013595158111_1&ds=v1%3AalyXDdu713%2B1sTZXVL3nnwFetO6IFPDXnNUPEgHcOgk
+                      - checkbox [aria-hidden] [ref=f4e2913]
+                      - text: AMOLED
+              - group [ref=f4e2915]:
+                - heading "Processor Speed" [level=2] [ref=f4e2916]
+                - list "Processor Speed" [ref=f4e2917]:
+                  - listitem [ref=f4e2918]:
+                    - link "Apply the filter 2 - 2.4 GHz to narrow results" [ref=f4e2920] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_feature_nine_browse-bin%3A8561126031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=8561123031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_feature_nine_browse-bin_1&ds=v1%3AcTSXkGVXZJ4vQZwuDpvmiibENtlu%2BJwX8OmKF001GO0
+                      - checkbox [aria-hidden] [ref=f4e2923]
+                      - text: 2 - 2.4 GHz
+                  - listitem [ref=f4e2925]:
+                    - link "Apply the filter 2.5 GHz & Above to narrow results" [ref=f4e2927] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_feature_nine_browse-bin%3A8561127031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=8561123031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_feature_nine_browse-bin_2&ds=v1%3A0gQ4TF3qth0vsziPP2y0XcI8XzG9K0bltXjq9AWUQ4o
+                      - checkbox [aria-hidden] [ref=f4e2930]
+                      - text: 2.5 GHz & Above
+              - group [ref=f4e2932]:
+                - heading "Seller" [level=2] [ref=f4e2933]
+                - list "Seller" [ref=f4e2934]:
+                  - listitem [ref=f4e2935]:
+                    - link "Apply the filter Clicktech Retail Private Ltd to narrow results" [ref=f4e2937] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_6%3AAJ6SIZC8YQDZX&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=1318474031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_6_1&ds=v1%3AuOYgt9mpwH8KehyZ8Mp28LlnXGn0aPxtUrZ%2F9aNnXss
+                      - checkbox [aria-hidden] [ref=f4e2940]
+                      - text: Clicktech Retail Private Ltd
+                  - listitem [ref=f4e2942]:
+                    - link "Apply the filter Dawntech Etel! to narrow results" [ref=f4e2944] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_6%3AAQUYM0O99MFUT&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=1318474031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_6_2&ds=v1%3AVNHgsEMUmmqlOKS1LpG5F01D2ogenjV4ZMmLuRhw8RA
+                      - checkbox [aria-hidden] [ref=f4e2947]
+                      - text: Dawntech Etel!
+                  - listitem [ref=f4e2949]:
+                    - button "See more, Seller" [ref=f4e2952] [cursor=pointer]: See more
+              - group [ref=f4e2954]:
+                - heading "SIM Card Slot Count" [level=2] [ref=f4e2955]
+                - list "SIM Card Slot Count" [ref=f4e2956]:
+                  - listitem [ref=f4e2957]:
+                    - link "Apply the filter Dual SIM to narrow results" [ref=f4e2959] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-1002989427111%3A27179459031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=27179439031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-1002989427111_1&ds=v1%3A9AxIfn%2BoHQ6gMnG0fDgjBEgEZ133XX4gGhiH5k6oUbg
+                      - checkbox [aria-hidden] [ref=f4e2962]
+                      - text: Dual SIM
+              - group [ref=f4e2964]:
+                - heading "Connectivity" [level=2] [ref=f4e2965]
+                - list "Connectivity" [ref=f4e2966]:
+                  - listitem [ref=f4e2967]:
+                    - link "Apply the filter Bluetooth to narrow results" [ref=f4e2969] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-1002112230111%3A27363277031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=27363274031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-1002112230111_1&ds=v1%3ALLxTQBnN4lq5%2FoasYL7Y1rbRvxyVRXidXtJbyTdZoUA
+                      - checkbox [aria-hidden] [ref=f4e2972]
+                      - text: Bluetooth
+                  - listitem [ref=f4e2974]:
+                    - link "Apply the filter Infrared to narrow results" [ref=f4e2976] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-1002112230111%3A27363275031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=27363274031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-1002112230111_2&ds=v1%3ALEoyMqR9KMp1VlRuE5cL7GsMjk63h7%2FMT1QWK%2FJqKZc
+                      - checkbox [aria-hidden] [ref=f4e2979]
+                      - text: Infrared
+                  - listitem [ref=f4e2981]:
+                    - link "Apply the filter NFC to narrow results" [ref=f4e2983] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-1002112230111%3A27363279031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=27363274031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-1002112230111_3&ds=v1%3As9MJS8ujSQCkllGiMyNNemtb9rxAMSt7eo3CywFKvJw
+                      - checkbox [aria-hidden] [ref=f4e2986]
+                      - text: NFC
+                  - listitem [ref=f4e2988]:
+                    - link "Apply the filter USB to narrow results" [ref=f4e2990] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-1002112230111%3A27363276031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=27363274031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-1002112230111_4&ds=v1%3AYNDF7e%2BiYFxH2NXOL0ZxdJ%2F3pmBl9qyxZygNEcPMdwE
+                      - checkbox [aria-hidden] [ref=f4e2993]
+                      - text: USB
+                  - listitem [ref=f4e2995]:
+                    - link "Apply the filter Wi-Fi to narrow results" [ref=f4e2997] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-1002112230111%3A27363278031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=27363274031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-1002112230111_5&ds=v1%3Ao2EgfqOfemXeLWoPEVN4kn7hQGlZqGYr5vyIpbrUoHM
+                      - checkbox [aria-hidden] [ref=f4e3000]
+                      - text: Wi-Fi
+              - group [ref=f4e3002]:
+                - heading "Front Camera Resolution" [level=2] [ref=f4e3003]
+                - list "Front Camera Resolution" [ref=f4e3004]:
+                  - listitem [ref=f4e3005]:
+                    - link "Apply the filter 13.0 MP & above to narrow results" [ref=f4e3007] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-1003565058111%3A61505197031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=61505195031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-1003565058111_1&ds=v1%3AZmyuYBH0AgTTHSbFbPWlEgV8mhSBvE5KaZVYjbNn0Sc
+                      - checkbox [aria-hidden] [ref=f4e3010]
+                      - text: 13.0 MP & above
+              - group [ref=f4e3012]:
+                - heading "Weight" [level=2] [ref=f4e3013]
+                - list "Weight" [ref=f4e3014]:
+                  - listitem [ref=f4e3015]:
+                    - link "Apply the filter 142 to 197.9 g to narrow results" [ref=f4e3017] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-1003491669111%3A42659588031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=42659587031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-1003491669111_1&ds=v1%3AckFGeyAP6RTYv%2FIv%2BK7i9gS%2FQ2NAyDAfXFXinFcpg1k
+                      - checkbox [aria-hidden] [ref=f4e3020]
+                      - text: 142 to 197.9 g
+                  - listitem [ref=f4e3022]:
+                    - link "Apply the filter 198 to 254.9 g to narrow results" [ref=f4e3024] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-1003491669111%3A42659589031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=42659587031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-1003491669111_2&ds=v1%3A0KNt9lLLr2lhJPgYFb%2Fjpd2HMUTTvE8O2apmGEQU9zg
+                      - checkbox [aria-hidden] [ref=f4e3027]
+                      - text: 198 to 254.9 g
+                  - listitem [ref=f4e3029]:
+                    - link "Apply the filter 255 g & Above to narrow results" [ref=f4e3031] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-1003491669111%3A42659591031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=42659587031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-1003491669111_3&ds=v1%3A4QOU00ovOwWcRzHSRR6YhbL8l0J5F5E6OHjUVQLEDPs
+                      - checkbox [aria-hidden] [ref=f4e3034]
+                      - text: 255 g & Above
+              - group [ref=f4e3036]:
+                - heading "Security Feature" [level=2] [ref=f4e3037]
+                - list "Security Feature" [ref=f4e3038]:
+                  - listitem [ref=f4e3039]:
+                    - link "Apply the filter Fingerprint Recognition to narrow results" [ref=f4e3041] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-1002085472111%3A27355812031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=27355796031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-1002085472111_1&ds=v1%3ArBh8Vjip74Z6XLUQPCG6fQiAyyDFa7OBT0y7xR2x3gE
+                      - checkbox [aria-hidden] [ref=f4e3044]
+                      - text: Fingerprint Recognition
+              - group [ref=f4e3046]:
+                - heading "Input" [level=2] [ref=f4e3047]
+                - list "Input" [ref=f4e3048]:
+                  - listitem [ref=f4e3049]:
+                    - link "Apply the filter Touchscreen to narrow results" [ref=f4e3051] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-1002097072111%3A27362061031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=27362059031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-1002097072111_1&ds=v1%3AsFYhi81xQD3CtpqoDpBjEgVnzPs2vn7B0q5D1OQ8OKk
+                      - checkbox [aria-hidden] [ref=f4e3054]
+                      - text: Touchscreen
+              - group [ref=f4e3056]:
+                - heading "Video Capture Resolution" [level=2] [ref=f4e3057]
+                - list "Video Capture Resolution" [ref=f4e3058]:
+                  - listitem [ref=f4e3059]:
+                    - link "Apply the filter 4k to narrow results" [ref=f4e3061] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-1003305462111%3A28430294031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=28430291031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-1003305462111_1&ds=v1%3AL%2B0HdhfGOVn%2BfGNMQYsJG6iF8Elwz%2BMq4feVHNh6G3Y
+                      - checkbox [aria-hidden] [ref=f4e3064]
+                      - text: 4k
+                  - listitem [ref=f4e3066]:
+                    - link "Apply the filter 8k to narrow results" [ref=f4e3068] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-1003305462111%3A28430296031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=28430291031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-1003305462111_2&ds=v1%3Ay2afRdrRlP8umiuX4gaPNWz%2BAyPDoVBQrXw8aAYozro
+                      - checkbox [aria-hidden] [ref=f4e3071]
+                      - text: 8k
+              - group [ref=f4e3073]:
+                - heading "New Arrivals" [level=2] [ref=f4e3074]
+                - list "New Arrivals" [ref=f4e3075]:
+                  - listitem [ref=f4e3076]:
+                    - link "Last 90 days" [ref=f4e3078] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_date_first_available_absolute%3A1318488031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=1318486031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_date_first_available_absolute_1&ds=v1%3AKX3VFJGeWEF31HvRgPAwXm1%2FqU%2FwZjZEvi4jimuCtGc
+              - group [ref=f4e3079]:
+                - heading "Rear Camera Photo Sensor Resolution" [level=2] [ref=f4e3080]
+                - list "Rear Camera Photo Sensor Resolution" [ref=f4e3081]:
+                  - listitem [ref=f4e3082]:
+                    - link "Apply the filter 16 MP & Above to narrow results" [ref=f4e3084] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-1003477899111%3A42253778031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=42253749031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-1003477899111_1&ds=v1%3AYocE0x810eEVtChYgYURvM19eqYaJWGV6luaPU83YrY
+                      - checkbox [aria-hidden] [ref=f4e3087]
+                      - text: 16 MP & Above
+              - group [ref=f4e3089]:
+                - heading "Length" [level=2] [ref=f4e3090]
+                - list "Length" [ref=f4e3091]:
+                  - listitem [ref=f4e3092]:
+                    - link "Apply the filter 15 cm & above to narrow results" [ref=f4e3094] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101015506536111%3A100445398031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=100445361031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101015506536111_1&ds=v1%3AWOaJLdXihQaQwYet4iVUtaAZvmyMjrvWmwKJQAeyz6A
+                      - checkbox [aria-hidden] [ref=f4e3097]
+                      - text: 15 cm & above
+              - group [ref=f4e3099]:
+                - heading "Display Refresh Rate in Hertz" [level=2] [ref=f4e3100]
+                - list "Display Refresh Rate in Hertz" [ref=f4e3101]:
+                  - listitem [ref=f4e3102]:
+                    - link "Apply the filter 120 to narrow results" [ref=f4e3104] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101017397158111%3A214852071031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=214852064031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101017397158111_1&ds=v1%3AfRv1ojt31zHbnz9z3mzdVfg1eVEFjByORWJrA7EyOBo
+                      - checkbox [aria-hidden] [ref=f4e3107]
+                      - text: "120"
+                  - listitem [ref=f4e3109]:
+                    - link "Apply the filter 144 to narrow results" [ref=f4e3111] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101017397158111%3A214852068031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=214852064031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101017397158111_2&ds=v1%3Ah7cF4g2FLc95N0k2Gi3wxqViPNhp%2BNba%2FCSvu4nfzNc
+                      - checkbox [aria-hidden] [ref=f4e3114]
+                      - text: "144"
+              - group [ref=f4e3116]:
+                - heading "Sim Card Size" [level=2] [ref=f4e3117]
+                - list "Sim Card Size" [ref=f4e3118]:
+                  - listitem [ref=f4e3119]:
+                    - link "Apply the filter Nano to narrow results" [ref=f4e3121] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-1002989370111%3A27179455031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=27179438031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-1002989370111_1&ds=v1%3AfW0Kw03j6R2IIl1WORzP98XoDWd7sC2RBnnlEoU75Ec
+                      - checkbox [aria-hidden] [ref=f4e3124]
+                      - text: Nano
+              - group [ref=f4e3126]:
+                - heading "Country of Origin" [level=2] [ref=f4e3127]
+                - list "Country of Origin" [ref=f4e3128]:
+                  - listitem [ref=f4e3129]:
+                    - link "Apply the filter India to narrow results" [ref=f4e3131] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_country_of_origin-bin%3AIN&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=215263484031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_country_of_origin-bin_1&ds=v1%3A4BEYm84LcHJbvJWPufEw30yq%2BFDtkh%2B535vpP%2BfU0Jg
+                      - checkbox [aria-hidden] [ref=f4e3134]
+                      - text: India
+              - group [ref=f4e3136]:
+                - heading "Included Components" [level=2] [ref=f4e3137]
+                - list "Included Components" [ref=f4e3138]:
+                  - listitem [ref=f4e3139]:
+                    - link "Apply the filter USB Cable to narrow results" [ref=f4e3141] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101013594324111%3A66008618031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=66008593031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101013594324111_1&ds=v1%3Ac4lP9FpQ3flz1pZCe7hX3TFn3NRefwNK9HnnkHFvhUM
+                      - checkbox [aria-hidden] [ref=f4e3144]
+                      - text: USB Cable
+                  - listitem [ref=f4e3146]:
+                    - link "Apply the filter Phone Case to narrow results" [ref=f4e3148] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101013594324111%3A66008623031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=66008593031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101013594324111_2&ds=v1%3AnMJQqHV2mP2%2BuJ0IOWX29oPT3PRgikwEG09Y8INtQnM
+                      - checkbox [aria-hidden] [ref=f4e3151]
+                      - text: Phone Case
+                  - listitem [ref=f4e3153]:
+                    - link "Apply the filter Power Adapter to narrow results" [ref=f4e3155] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101013594324111%3A66008624031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=66008593031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101013594324111_3&ds=v1%3AaRxrLE7aJk9N8VGyHQaQHIBz4jTe6MbQ%2BQj9szFN8Vg
+                      - checkbox [aria-hidden] [ref=f4e3158]
+                      - text: Power Adapter
+                  - listitem [ref=f4e3160]:
+                    - link "Apply the filter SIM Tray Ejector to narrow results" [ref=f4e3162] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101013594324111%3A66008617031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=66008593031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101013594324111_4&ds=v1%3Akw5qHKfTst7UIbsvwB1RUZC5GiVGVy3I%2Bbxv1Sxv8DU
+                      - checkbox [aria-hidden] [ref=f4e3165]
+                      - text: SIM Tray Ejector
+                  - listitem [ref=f4e3167]:
+                    - link "Apply the filter Quick Start Guide to narrow results" [ref=f4e3169] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101013594324111%3A213480632031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=66008593031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101013594324111_5&ds=v1%3Ap5mnBcnAgs%2B5z%2FgR0E0OlCgnGeAdSy01%2BAZVmdynk1A
+                      - checkbox [aria-hidden] [ref=f4e3172]
+                      - text: Quick Start Guide
+              - group [ref=f4e3174]:
+                - heading "Display Resolution" [level=2] [ref=f4e3175]
+                - list "Display Resolution" [ref=f4e3176]:
+                  - listitem [ref=f4e3177]:
+                    - link "Apply the filter 1080 x 2400 to narrow results" [ref=f4e3179] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-1002090229111%3A27345186031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=27345181031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-1002090229111_1&ds=v1%3AXhMm2319bxM2a4iFV%2BdURmhTLHQwkFbgW%2FVmxYufizc
+                      - checkbox [aria-hidden] [ref=f4e3182]
+                      - text: 1080 x 2400
+              - group [ref=f4e3184]:
+                - heading "Market Version" [level=2] [ref=f4e3185]
+                - list "Market Version" [ref=f4e3186]:
+                  - listitem [ref=f4e3187]:
+                    - link "Apply the filter Indian Version to narrow results" [ref=f4e3189] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101018080644111%3A222422521031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=222422518031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101018080644111_1&ds=v1%3A7mLCgB8cFE17bBi3qCdoU6EGwapdyZILiNehfof31xM
+                      - checkbox [aria-hidden] [ref=f4e3192]
+                      - text: Indian Version
+              - group [ref=f4e3194]:
+                - heading "Purpose" [level=2] [ref=f4e3195]
+                - list "Purpose" [ref=f4e3196]:
+                  - listitem [ref=f4e3197]:
+                    - link "Apply the filter Photography to narrow results" [ref=f4e3199] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101016756045111%3A207854437031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=207854435031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101016756045111_1&ds=v1%3AqDP0dA5m7FNb%2BGK0ErM%2FMwK1Jki9BtUqy4Ui8EdaDwo
+                      - checkbox [aria-hidden] [ref=f4e3202]
+                      - text: Photography
+                  - listitem [ref=f4e3204]:
+                    - link "Apply the filter Gaming to narrow results" [ref=f4e3206] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101016756045111%3A207854436031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=207854435031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101016756045111_2&ds=v1%3Af6XWhPaAAeAQz%2BvXd9ZGPHF2W%2F43BsvtKMIEQwOI8UU
+                      - checkbox [aria-hidden] [ref=f4e3209]
+                      - text: Gaming
+                  - listitem [ref=f4e3211]:
+                    - link "Apply the filter Streaming to narrow results" [ref=f4e3213] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101016756045111%3A207854438031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=207854435031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101016756045111_3&ds=v1%3AvxE%2BGEbOEusdGhEO4nSA7KlG8qFlvn0gyblybE%2FQdLw
+                      - checkbox [aria-hidden] [ref=f4e3216]
+                      - text: Streaming
+                  - listitem [ref=f4e3218]:
+                    - link "Apply the filter Video Conferencing to narrow results" [ref=f4e3220] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101016756045111%3A207854439031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=207854435031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101016756045111_4&ds=v1%3Atj06e1KUTx9K9sit%2BKwUkVNb4jX2C8VGlAMBfnSzJ2Y
+                      - checkbox [aria-hidden] [ref=f4e3223]
+                      - text: Video Conferencing
+              - group [ref=f4e3225]:
+                - heading "GPS Navigation" [level=2] [ref=f4e3226]
+                - list "GPS Navigation" [ref=f4e3227]:
+                  - listitem [ref=f4e3228]:
+                    - link "Apply the filter False to narrow results" [ref=f4e3230] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101015364874111%3A96329644031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=96329629031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101015364874111_1&ds=v1%3AzAXYrW%2B%2FLY3ojNbf%2BAgx4bw5vcClE5O6mk3ijnaVV48
+                      - checkbox [aria-hidden] [ref=f4e3233]
+                      - text: "False"
+                  - listitem [ref=f4e3235]:
+                    - link "Apply the filter True to narrow results" [ref=f4e3237] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101015364874111%3A96329643031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=96329629031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101015364874111_2&ds=v1%3Auem6YDIuX9qeq3o%2BZB%2Be8e%2Ftdm2d4rw4EX1PaOQB7HI
+                      - checkbox [aria-hidden] [ref=f4e3240]
+                      - text: "True"
+              - group [ref=f4e3242]:
+                - heading "Width" [level=2] [ref=f4e3243]
+                - list "Width" [ref=f4e3244]:
+                  - listitem [ref=f4e3245]:
+                    - link "Apply the filter 5 to 7.9 cm to narrow results" [ref=f4e3247] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101015506639111%3A100445394031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=100445360031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101015506639111_1&ds=v1%3A90gabR8CIkP5sIbltBwcwfLtHQEtNdP6UurbRky8oS4
+                      - checkbox [aria-hidden] [ref=f4e3250]
+                      - text: 5 to 7.9 cm
+                  - listitem [ref=f4e3252]:
+                    - link "Apply the filter 8 cm & above to narrow results" [ref=f4e3254] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101015506639111%3A100445391031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=100445360031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101015506639111_2&ds=v1%3AI%2FGVtOk%2BMtvIFn9r9EeKM87tbGJBk4KPT1mMXLT7HAA
+                      - checkbox [aria-hidden] [ref=f4e3257]
+                      - text: 8 cm & above
+              - group [ref=f4e3259]:
+                - heading "Camera Feature" [level=2] [ref=f4e3260]
+                - list "Camera Feature" [ref=f4e3261]:
+                  - listitem [ref=f4e3262]:
+                    - link "Apply the filter AI Enhanced HDR to narrow results" [ref=f4e3264] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101017335955111%3A214313440031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=214313432031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101017335955111_1&ds=v1%3AJmQwH1CGOkBEDCYaDR5Qu5fx1WWLa24Jo24g1QzvC3s
+                      - checkbox [aria-hidden] [ref=f4e3267]
+                      - text: AI Enhanced HDR
+                  - listitem [ref=f4e3269]:
+                    - link "Apply the filter AI Enhanced Zoom to narrow results" [ref=f4e3271] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101017335955111%3A214313436031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=214313432031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101017335955111_2&ds=v1%3A9YNDP%2BW73WhT3qCyrhSw5mlozdk6yE7MoCnfzj78Tiw
+                      - checkbox [aria-hidden] [ref=f4e3274]
+                      - text: AI Enhanced Zoom
+                  - listitem [ref=f4e3276]:
+                    - link "Apply the filter Best Shot Selection to narrow results" [ref=f4e3278] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101017335955111%3A214313437031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=214313432031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101017335955111_3&ds=v1%3A%2FSCr9uzaSqFuU3jtKhwG1anihSJfaxycAnvrlVGi%2BFg
+                      - checkbox [aria-hidden] [ref=f4e3281]
+                      - text: Best Shot Selection
+                  - listitem [ref=f4e3283]:
+                    - link "Apply the filter Face Detection to narrow results" [ref=f4e3285] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101017335955111%3A214313438031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=214313432031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101017335955111_4&ds=v1%3AWg0gR5Uzsa7GHSPRyMJp%2B5OOyH3K7oWW3wpUkkn8UsI
+                      - checkbox [aria-hidden] [ref=f4e3288]
+                      - text: Face Detection
+                  - listitem [ref=f4e3290]:
+                    - link "Apply the filter Optical Zoom to narrow results" [ref=f4e3292] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101017335955111%3A214313435031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=214313432031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101017335955111_5&ds=v1%3AciIbeGizlBp%2FoFXCb4r4wSv6PWjAAeSTyy3p12Ivwws
+                      - checkbox [aria-hidden] [ref=f4e3295]
+                      - text: Optical Zoom
+                  - listitem [ref=f4e3297]:
+                    - link "Apply the filter Portrait Enhancement to narrow results" [ref=f4e3299] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101017335955111%3A214313445031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=214313432031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101017335955111_6&ds=v1%3AcRwW4StH2HdGMuC5XO5WsJ8t%2B%2BUC%2BpYYZZXBideVa8M
+                      - checkbox [aria-hidden] [ref=f4e3302]
+                      - text: Portrait Enhancement
+                  - listitem [ref=f4e3304]:
+                    - link "Apply the filter Scene Optimization to narrow results" [ref=f4e3306] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101017335955111%3A214313441031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=214313432031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101017335955111_7&ds=v1%3AB3CxMjiHVhqyJiK7aOmAPqjEQn2SWJCVR8EBXuh5Mlk
+                      - checkbox [aria-hidden] [ref=f4e3309]
+                      - text: Scene Optimization
+              - group [ref=f4e3311]:
+                - heading "Supported Satellite Navigation System" [level=2] [ref=f4e3312]
+                - list "Supported Satellite Navigation System" [ref=f4e3313]:
+                  - listitem [ref=f4e3314]:
+                    - link "Apply the filter GPS to narrow results" [ref=f4e3316] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101015498432111%3A100424905031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=100424895031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101015498432111_1&ds=v1%3AyChROWfnleogxa1tzCrGwQKhJk%2F8Bq9O37EEjbWhs90
+                      - checkbox [aria-hidden] [ref=f4e3319]
+                      - text: GPS
+                  - listitem [ref=f4e3321]:
+                    - link "Apply the filter GLONASS to narrow results" [ref=f4e3323] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101015498432111%3A100424903031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=100424895031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101015498432111_2&ds=v1%3ABocMr9DkoV9kkU%2Frf%2ByYa2OOwa%2FuZKSOJk9ijH0xbGU
+                      - checkbox [aria-hidden] [ref=f4e3326]
+                      - text: GLONASS
+                  - listitem [ref=f4e3328]:
+                    - link "Apply the filter Galileo to narrow results" [ref=f4e3330] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101015498432111%3A100424904031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=100424895031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101015498432111_3&ds=v1%3AgKrC3C%2BLoA5LcekXMxa%2Be5FHGBien10z%2BkJ5jTleiYU
+                      - checkbox [aria-hidden] [ref=f4e3333]
+                      - text: Galileo
+                  - listitem [ref=f4e3335]:
+                    - link "Apply the filter BeiDou to narrow results" [ref=f4e3337] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101015498432111%3A100424900031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=100424895031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101015498432111_4&ds=v1%3AkhgwyqbRSRhiHV0g%2FynSZZampWf2xB%2FW6Ed7abKm9w8
+                      - checkbox [aria-hidden] [ref=f4e3340]
+                      - text: BeiDou
+                  - listitem [ref=f4e3342]:
+                    - link "Apply the filter QZSS to narrow results" [ref=f4e3344] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101015498432111%3A100424902031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=100424895031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101015498432111_5&ds=v1%3AVCR3GVmNL1li6O6QZZmi9Gtex%2BOoVnwCs%2BudOulAp2Y
+                      - checkbox [aria-hidden] [ref=f4e3347]
+                      - text: QZSS
+              - group [ref=f4e3349]:
+                - heading "Wireless Network Technology" [level=2] [ref=f4e3350]
+                - list "Wireless Network Technology" [ref=f4e3351]:
+                  - listitem [ref=f4e3352]:
+                    - link "Apply the filter Bluetooth to narrow results" [ref=f4e3354] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101015498571111%3A207962825031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=100436133031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101015498571111_1&ds=v1%3AsTCychZpa7382dTA%2BPYBvgh6y1tiOfUrD0jtKei7fhI
+                      - checkbox [aria-hidden] [ref=f4e3357]
+                      - text: Bluetooth
+                  - listitem [ref=f4e3359]:
+                    - link "Apply the filter LTE to narrow results" [ref=f4e3361] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101015498571111%3A100436153031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=100436133031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101015498571111_2&ds=v1%3Ap10KsJwnGNJg4PJGyggeqHGy8gk4%2BxEkLpJyOM8ltN0
+                      - checkbox [aria-hidden] [ref=f4e3364]
+                      - text: LTE
+                  - listitem [ref=f4e3366]:
+                    - link "Apply the filter Wi-Fi to narrow results" [ref=f4e3368] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101015498571111%3A100436151031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=100436133031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101015498571111_3&ds=v1%3AhYLJeF1xYTHlScNpf9oFepGDXEvERnfJBGWaSjI%2FPAE
+                      - checkbox [aria-hidden] [ref=f4e3371]
+                      - text: Wi-Fi
+                  - listitem [ref=f4e3373]:
+                    - link "Apply the filter GSM to narrow results" [ref=f4e3375] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101015498571111%3A100436155031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=100436133031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101015498571111_4&ds=v1%3A4figfpzgHVE2f0GXx1s%2FvsBjdkTBVQMg9vTV7q2Pir0
+                      - checkbox [aria-hidden] [ref=f4e3378]
+                      - text: GSM
+              - group [ref=f4e3380]:
+                - heading "Battery Life" [level=2] [ref=f4e3381]
+                - list "Battery Life" [ref=f4e3382]:
+                  - listitem [ref=f4e3383]:
+                    - link "Apply the filter 19 h & above to narrow results" [ref=f4e3385] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-1003486052111%3A42062130031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=42062008031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-1003486052111_1&ds=v1%3AilX2oxYtCWWGvv9j1XP93TT4fDiMuy68QJAOSX2aEqg
+                      - checkbox [aria-hidden] [ref=f4e3388]
+                      - text: 19 h & above
+              - group [ref=f4e3390]:
+                - heading "Phone Talk Time" [level=2] [ref=f4e3391]
+                - list "Phone Talk Time" [ref=f4e3392]:
+                  - listitem [ref=f4e3393]:
+                    - link "Apply the filter 25 h & above to narrow results" [ref=f4e3395] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101015498402111%3A100424911031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=100424897031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101015498402111_1&ds=v1%3AlEOuJ%2F8b7pKMflEr4e1PcFUfgMN1gXn5C6D%2Bm6CnElA
+                      - checkbox [aria-hidden] [ref=f4e3398]
+                      - text: 25 h & above
+              - group [ref=f4e3400]:
+                - heading "GenAI Model" [level=2] [ref=f4e3401]
+                - list "GenAI Model" [ref=f4e3402]:
+                  - listitem [ref=f4e3403]:
+                    - link "Apply the filter Xiaomi HyperAI to narrow results" [ref=f4e3405] [cursor=pointer]:
+                      - /url: /s?k=Iphone+18+Pro&rh=p_n_g-101016978070111%3A211735164031&dc&crid=31ZVUJC2TS932&qid=1797688978&rnid=211735163031&sprefix=iphone+18+pro%2Caps%2C583&ref=sr_nr_p_n_g-101016978070111_1&ds=v1%3AytFY4SU9YyG2JD39IQ75nACACgB5oejpNnPrq9ELadE
+                      - checkbox [aria-hidden] [ref=f4e3408]
+                      - text: Xiaomi HyperAI
+    - complementary "Your recently viewed items and featured recommendations"
+    - generic [ref=f4e3410]:
+      - button "Back to top" [ref=f4e3411] [cursor=pointer]
+      - generic [ref=f4e3413]:
+        - generic [ref=f4e3414]:
+          - heading "Get to Know Us" [level=6] [ref=f4e3415]
+          - list [ref=f4e3416]:
+            - listitem [ref=f4e3417]:
+              - link "About Amazon" [ref=f4e3418] [cursor=pointer]:
+                - /url: https://www.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+            - listitem [ref=f4e3419]:
+              - link "Careers" [ref=f4e3420] [cursor=pointer]:
+                - /url: https://amazon.jobs
+            - listitem [ref=f4e3421]:
+              - link "Press Releases" [ref=f4e3422] [cursor=pointer]:
+                - /url: https://press.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+            - listitem [ref=f4e3423]:
+              - link "Amazon Science" [ref=f4e3424] [cursor=pointer]:
+                - /url: https://www.amazon.science
+        - generic [ref=f4e3426]:
+          - heading "Connect with Us" [level=6] [ref=f4e3427]
+          - list [ref=f4e3428]:
+            - listitem [ref=f4e3429]:
+              - link "Facebook" [ref=f4e3430] [cursor=pointer]:
+                - /url: https://www.facebook.com/AmazonIN
+            - listitem [ref=f4e3431]:
+              - link "Twitter" [ref=f4e3432] [cursor=pointer]:
+                - /url: https://x.com/AmazonIN
+            - listitem [ref=f4e3433]:
+              - link "Instagram" [ref=f4e3434] [cursor=pointer]:
+                - /url: https://www.instagram.com/amazondotin
+        - generic [ref=f4e3436]:
+          - heading "Make Money with Us" [level=6] [ref=f4e3437]
+          - list [ref=f4e3438]:
+            - listitem [ref=f4e3439]:
+              - link "Sell on Amazon" [ref=f4e3440] [cursor=pointer]:
+                - /url: /b/?node=2838698031&ld=AZINSOANavDesktopFooter_C&ref_=nav_footer_sell_C
+            - listitem [ref=f4e3441]:
+              - link "Sell under Amazon Accelerator" [ref=f4e3442] [cursor=pointer]:
+                - /url: https://accelerator.amazon.in/?ref_=map_1_b2b_GW_FT
+            - listitem [ref=f4e3443]:
+              - link "Protect and Build Your Brand" [ref=f4e3444] [cursor=pointer]:
+                - /url: https://brandservices.amazon.in/?ref=AOINABRLGNRFOOT&ld=AOINABRLGNRFOOT
+            - listitem [ref=f4e3445]:
+              - link "Amazon Global Selling" [ref=f4e3446] [cursor=pointer]:
+                - /url: https://sell.amazon.in/grow-your-business/amazon-global-selling.html?ld=AZIN_Footer_V1&ref=AZIN_Footer_V1
+            - listitem [ref=f4e3447]:
+              - link "Supply to Amazon" [ref=f4e3448] [cursor=pointer]:
+                - /url: https://supply.amazon.com/?ref_=footer_sta&lang=en-IN
+            - listitem [ref=f4e3449]:
+              - link "Become an Affiliate" [ref=f4e3450] [cursor=pointer]:
+                - /url: https://affiliate-program.amazon.in/?utm_campaign=assocshowcase&utm_medium=footer&utm_source=GW&ref_=footer_assoc
+            - listitem [ref=f4e3451]:
+              - link "Fulfilment by Amazon" [ref=f4e3452] [cursor=pointer]:
+                - /url: https://services.amazon.in/services/fulfilment-by-amazon/benefits.html/ref=az_footer_fba?ld=AWRGINFBAfooter
+            - listitem [ref=f4e3453]:
+              - link "Advertise Your Products" [ref=f4e3454] [cursor=pointer]:
+                - /url: https://advertising.amazon.in/?ref=Amz.in
+            - listitem [ref=f4e3455]:
+              - link "Amazon Pay on Merchants" [ref=f4e3456] [cursor=pointer]:
+                - /url: https://www.amazonpay.in/merchant?ref_=footer_mm_apay
+        - generic [ref=f4e3458]:
+          - heading "Let Us Help You" [level=6] [ref=f4e3459]
+          - list [ref=f4e3460]:
+            - listitem [ref=f4e3461]:
+              - link "Your Account" [ref=f4e3462] [cursor=pointer]:
+                - /url: /gp/css/homepage.html?ref_=footer_ya
+            - listitem [ref=f4e3463]:
+              - link "Returns Centre" [ref=f4e3464] [cursor=pointer]:
+                - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+            - listitem [ref=f4e3465]:
+              - link "Recalls and Product Safety Alerts" [ref=f4e3466] [cursor=pointer]:
+                - /url: https://www.amazon.in/your-product-safety-alerts?ref_=footer_bsx_ypsa
+            - listitem [ref=f4e3467]:
+              - link "100% Purchase Protection" [ref=f4e3468] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=201083470&ref_=footer_swc
+            - listitem [ref=f4e3469]:
+              - link "Amazon App Download" [ref=f4e3470] [cursor=pointer]:
+                - /url: /gp/browse.html?node=6967393031&ref_=footer_mobapp
+            - listitem [ref=f4e3471]:
+              - link "Help" [ref=f4e3472] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=footer_gw_m_b_he
+      - generic [ref=f4e3474]:
+        - link "Amazon India Home" [ref=f4e3477] [cursor=pointer]:
+          - /url: /ref=footer_logo
+        - generic [ref=f4e3480]:
+          - generic [ref=f4e3481]:
+            - link "Choose a language for shopping. Current selection is English." [ref=f4e3482] [cursor=pointer]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+              - generic [ref=f4e3484]: English
+            - button "Expand to Change Language or Country" [ref=f4e3485] [cursor=pointer]
+          - button "Choose a country/region for shopping. The current selection is India." [ref=f4e3486] [cursor=pointer]:
+            - generic [ref=f4e3488]: India
+      - generic "More on Amazon" [ref=f4e3489]:
+        - generic "More on Amazon" [ref=f4e3490]:
+          - list [ref=f4e3491]:
+            - listitem [ref=f4e3492]:
+              - link [ref=f4e3493] [cursor=pointer]:
+                - /url: https://www.abebooks.com/
+                - heading "AbeBooks" [level=5] [ref=f4e3494]
+                - generic [ref=f4e3495]: Books, art& collectibles
+            - listitem [aria-hidden] [ref=f4e3496]
+            - listitem [ref=f4e3497]:
+              - link [ref=f4e3498] [cursor=pointer]:
+                - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=IN_amazonfooter
+                - heading "Amazon Web Services" [level=5] [ref=f4e3499]
+                - generic [ref=f4e3500]: Scalable CloudComputing Services
+            - listitem [aria-hidden] [ref=f4e3501]
+            - listitem [ref=f4e3502]:
+              - link [ref=f4e3503] [cursor=pointer]:
+                - /url: https://www.audible.in/
+                - heading "Audible" [level=5] [ref=f4e3504]
+                - generic [ref=f4e3505]: DownloadAudio Books
+            - listitem [aria-hidden] [ref=f4e3506]
+            - listitem [ref=f4e3507]:
+              - link [ref=f4e3508] [cursor=pointer]:
+                - /url: https://www.imdb.com/
+                - heading "IMDb" [level=5] [ref=f4e3509]
+                - generic [ref=f4e3510]: Movies, TV& Celebrities
+          - list [ref=f4e3511]:
+            - listitem [ref=f4e3512]:
+              - link [ref=f4e3513] [cursor=pointer]:
+                - /url: https://www.shopbop.com/
+                - heading "Shopbop" [level=5] [ref=f4e3514]
+                - generic [ref=f4e3515]: DesignerFashion Brands
+            - listitem [aria-hidden] [ref=f4e3516]
+            - listitem [ref=f4e3517]:
+              - link [ref=f4e3518] [cursor=pointer]:
+                - /url: /business?ref=footer_aingw
+                - heading "Amazon Business" [level=5] [ref=f4e3519]
+                - generic [ref=f4e3520]: Everything ForYour Business
+            - listitem [aria-hidden] [ref=f4e3521]
+            - listitem [ref=f4e3522]:
+              - link "Amazon Music Stream millions of songs" [ref=f4e3523] [cursor=pointer]:
+                - /url: /music/player?ref=footer_apm
+                - heading "Amazon Music" [level=5] [ref=f4e3524]
+                - generic [ref=f4e3525]: Stream millions of songs
+            - listitem [aria-hidden] [ref=f4e3526]
+            - listitem [aria-hidden] [ref=f4e3527]
+      - generic [ref=f4e3528]:
+        - list [ref=f4e3529]:
+          - listitem [ref=f4e3530]:
+            - link "Conditions of Use & Sale" [ref=f4e3531] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200545940&ref_=footer_cou
+          - listitem [ref=f4e3532]:
+            - link "Privacy Notice" [ref=f4e3533] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200534380&ref_=footer_privacy
+          - listitem [ref=f4e3534]:
+            - link "Interest-Based Ads" [ref=f4e3535] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=202075050&ref_=footer_iba
+        - generic [ref=f4e3536]: © 1996-2026, Amazon.com, Inc. or its affiliates
+  - status
+```
+
+# Test source
+
+```ts
+  1  | import {test, expect} from '@playwright/test'
+  2  | import { Agent } from 'node:http'
+  3  | 
+  4  | test('product count ', async({page})=>{
+  5  | 
+  6  |     await page.goto('https://www.myntra.com/boy-tshirts')
+  7  | 
+  8  |     //total no of products 50
+  9  |     const product_count=await page.locator('//ul[@class="results-base"]/li[@class="product-base"]')
+  10 |     console.log('No of products:',await product_count.count())
+  11 | 
+  12 |     //min price from 50 products
+  13 |     async function lowestPrice(page){
+  14 |     const nondiscountprice=await page.locator('//ul[@class="results-base"]/li[@class="product-base"]//div[@class="product-price"]/span[@class="product-discountedPrice" or not(@class)]')
+  15 |     const M=nondiscountprice.allInnerTexts()
+  16 |     const Mprice=(await M).map(q=>{
+  17 |         return Number(q.match(/Rs\.\s*(\d+)/)[1])
+  18 |     })
+  19 |     console.log("All price:",await Mprice)
+  20 |     const minprice=Math.min(...Mprice)
+  21 |     console.log("Lowest price:",minprice)
+  22 |     return {Mprice,minprice};
+  23 | }
+  24 |     //product name of the min price
+  25 |     async function product_name_price(page,Mprice,minprice){
+  26 |     const prod_name=await page.locator(`//ul[@class="results-base"]//div[@class="product-price"][contains(.,"Rs. ${minprice}")]/ancestor::li[@class="product-base"]//h4[@class="product-product"]`).
+  27 |     first().innerText()
+  28 |     console.log(prod_name)
+  29 |     }
+  30 |     const {Mprice,minprice}=await lowestPrice(page)
+  31 |     await product_name_price(page,Mprice,minprice)
+  32 | })
+  33 | 
+  34 | async function findHighestRating(page){
+  35 |     const allrating=page.locator('//div[@data-component-type="s-search-result"]//div[@class="a-section"]//div[@class="a-section a-spacing-none a-spacing-top-micro"]//span[@class="a-size-small a-color-base"]')
+> 36 |     const allratingList=await allRating.allInnerTexts()
+     |                         ^ ReferenceError: allRating is not defined
+  37 |     console.log(allratingList)
+  38 |     const ratings=allratingList.map(r=>Number(r))
+  39 |     console.log(await ratings)
+  40 |     // const maxRating=Math.max(...ratings)
+  41 |     // const prodName= await getProdName(page,maxRating)
+  42 |     // console.log('Max Rating:',maxRating)
+  43 |     // console.log('Product Name:',prodName)
+  44 | }
+  45 | 
+  46 | async function getProdName(page,maxRating){
+  47 |     const productName=page.locator(
+  48 |         `//div[@data-cy="reviews-block"]//div[@class="a-row a-size-small"]/span[@class="a-size-small a-color-base"][contains(.,"${maxRating}")]/ancestor::div[@role="listitem"]//div[@data-cy="title-recipe"]/a//h2/span`).allInnerTexts()
+  49 |     return productName;
+  50 | }
+  51 | 
+  52 | test.only('find prod name and highest rating', async({page})=>{
+  53 |     await page.goto('https://www.amazon.in/')
+  54 |     await page.getByPlaceholder('Search Amazon.in').fill('Iphone 18 Pro')
+  55 |     await page.locator('#nav-search-submit-button').click()
+  56 |     await page.waitForTimeout(2000)
+  57 |     await findHighestRating(page)
+  58 | })
+```

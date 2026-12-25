@@ -1,0 +1,9 @@
+Number of colums: 4
+Number of rows: 7
+[]
+[ 'Learn Selenium' ]
+[ 'Learn Java' ]
+[ 'Learn JS' ]
+[ 'Master In Selenium' ]
+[ 'Master In Java' ]
+[ 'Master In JS' ]

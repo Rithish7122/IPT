@@ -1,0 +1,8 @@
+Number of rows: 7
+Number of columns: 4
+Total price of all subject: 300300300300300300
+Total price of all subject: 500500500500500500
+Total price of all subject: 300300300300300300
+Total price of all subject: 300030003000300030003000
+Total price of all subject: 200020002000200020002000
+Total price of all subject: 100010001000100010001000

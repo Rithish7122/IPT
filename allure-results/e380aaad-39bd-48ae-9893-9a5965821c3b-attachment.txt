@@ -1,0 +1,2 @@
+No of products: 50
+locator('//ul[@class="results-base"]/li[@class="product-base"]//span[@class="product-discountedPrice"]|//ul[@class="results-base"]/li[@class="product-base"]//div[@class="product-price"][not.//span[@class="product-discountedPrice"]')
