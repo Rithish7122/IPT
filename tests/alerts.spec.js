@@ -54,7 +54,7 @@ test('dialog', async({page})=>{
         }else if(dialog.type()==="prompt"){
             console.log(dialog.message());
             await page.waitForTimeout(2000);
-            await dialog.accept("Ravi");
+            await dialog.accept("Rahul");
         };
     });
     await page.goto('https://demoqa.com/alerts');
