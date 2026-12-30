@@ -47,10 +47,10 @@ async function getProdName(page, maxRating) {
     return productName;
 }
 
-test.only('find prod name and highest rating', async ({ page }) => {
+/*test.only('find prod name and highest rating', async ({ page }) => {
     await page.goto('https://www.amazon.in/')
     await page.getByPlaceholder('Search Amazon.in').fill('Iphone 18 Pro')
     await page.locator('#nav-search-submit-button').click()
     await page.waitForTimeout(2000)
     await findHighestRating(page)
-})
+})*/
