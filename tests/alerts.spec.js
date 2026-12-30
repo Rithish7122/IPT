@@ -63,4 +63,5 @@ test('dialog', async({page})=>{
     await page.locator('#confirmButton').click();
     await page.waitForTimeout(2000);
     await page.locator('#promtButton').click();
+    await page.waitForTimeout(2000);
 });
