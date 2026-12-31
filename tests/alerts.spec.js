@@ -50,7 +50,7 @@ test('dialog', async({page})=>{
         }else if(dialog.type()==="confirm"){
             console.log(dialog.message());
             await page.waitForTimeout(2000);
-            await dialog.accept();
+            await dialog.dismiss();
         }else if(dialog.type()==="prompt"){
             console.log(dialog.message());
             await page.waitForTimeout(2000);
