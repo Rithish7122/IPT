@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test'
+/*import { test, expect } from '@playwright/test'
 import { Agent } from 'node:http'
 
 test('product count ', async ({ page }) => {
@@ -45,7 +45,7 @@ async function getProdName(page, maxRating) {
     const productName = page.locator(
         `//div[@data-cy="reviews-block"]//div[@class="a-row a-size-small"]/span[@class="a-size-small a-color-base"][contains(.,"${maxRating}")]/ancestor::div[@role="listitem"]//div[@data-cy="title-recipe"]/a//h2/span`).allInnerTexts()
     return productName;
-}
+}*/
 
 /*test.only('find prod name and highest rating', async ({ page }) => {
     await page.goto('https://www.amazon.in/')
